@@ -1,0 +1,2043 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ngữ văn 6 học kì 1 trong 60 phút</title>
+<meta name="claude:search" content="Trang ôn tập Ngữ văn lớp 6 học kì 1 theo sách Kết nối tri thức với cuộc sống tập 1, gồm 6 chặng trong 60 phút. Học sinh đọc thẻ tóm tắt 15 văn bản, kiến thức thể loại truyện đồng thoại, thơ, lục bát, kí, kiến thức tiếng Việt như từ láy, so sánh, nhân hoá, ẩn dụ, hoán dụ, rồi làm trắc nghiệm, ghép cặp, sắp xếp được chấm ngay và bài kiểm tra cuối chấm thang 10. Còn gọi là bài giảng tương tác, đề cương ôn thi học kì 1 Ngữ văn 6.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
+<style>
+/* Lớp học: vở ô li, mực tím, bảng xanh phấn trắng, giấy nhớ vàng, bút đỏ chấm bài.
+   Bố cục: học từng thẻ. Điện thoại: một cột, nút Trước/Tiếp sát đáy. Màn hình rộng: cột lộ trình bên trái. */
+:root{
+  --giay:#F4F6FB; --mat:#fff; --muc:#2C2A72; --chu:#22223A; --mo:#55577A; --ke:#D9DEF2; --le:#F2A3B3;
+  --bang:#1E4A3B; --go:#A8744B; --phan:#F7F5E6; --phan-vang:#FFE27A;
+  --do:#CF2338; --dung:#157F4B; --dung-nen:#E1F5E9; --sai-nen:#FDE8EB; --nho:#FFE98A; --sao:#E2A100;
+  --accent:#1B5FD0; --accent-nen:#E6EEFC; --ben:304px;
+  --tay:"Patrick Hand","Mali","Comic Sans MS","Trebuchet MS",sans-serif;
+  --than:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{font-size:100%;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.co-1{font-size:112.5%}
+html.co-2{font-size:125%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--giay);color:var(--chu);font:400 1.0625rem/1.6 var(--than)}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{text-wrap:balance;line-height:1.15}
+h1,h2{font-family:var(--tay);font-weight:400;color:var(--muc)}
+a{color:var(--accent)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+svg{max-width:100%;height:auto;display:block}
+svg text{font-family:var(--than)}
+sup{font-size:.7em;line-height:0}
+.khung{max-width:860px;margin-inline:auto;padding-inline:18px}
+.an{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* ---------- Khung ứng dụng ---------- */
+.app{display:flex;flex-direction:column}
+.chinh{order:1;min-width:0}
+.ben{order:2}
+.chan{order:3}
+.man{display:none}
+@media(min-width:1100px){
+  .app{display:grid;grid-template-columns:var(--ben) minmax(0,1fr);grid-template-areas:"ben chinh" "ben chan";align-items:start}
+  .chinh{grid-area:chinh}.chan{grid-area:chan}
+  .ben{grid-area:ben;position:sticky;top:0;max-height:100vh;overflow:auto;border-right:2px solid var(--ke);min-height:100vh}
+  .nut-ben,.ben-dong{display:none!important}
+}
+@media(max-width:1099.98px){
+  .ben{position:fixed;top:0;bottom:0;left:0;width:min(88vw,340px);transform:translateX(-105%);transition:transform .2s;z-index:60;overflow:auto;box-shadow:6px 0 0 rgba(44,42,114,.12)}
+  .mo-ben .ben{transform:none}
+  .mo-ben .man{display:block;position:fixed;inset:0;background:rgba(34,34,58,.45);z-index:55}
+  .che-the.o-nha .ben{position:static;transform:none;width:auto;box-shadow:none;overflow:visible}
+  .che-the.o-nha .ben-dong{display:none}
+}
+/* trạng thái: ở nhà / đang học thẻ / xem cả trang */
+.che-the.o-nha main,.che-the.o-nha .thanh,.che-the.o-nha .day{display:none}
+.che-the.o-the .mo-dau,.che-the.o-the .chan{display:none}
+.che-the section.chang{display:none}
+.che-the section.chang.dang{display:block}
+.che-the .buoc-the{display:none}
+.che-the .buoc-the.dang{display:grid}
+.che-the .chang-dau{display:none}
+.che-the .dau-chang .chang-dau{display:grid}
+.che-the.o-the main{padding-bottom:104px}
+.che-cuon .day,.che-cuon .vach{display:none}
+.buoc-the.bo{display:none!important}
+
+/* ---------- Cột lộ trình ---------- */
+.ben{background:#fff}
+.ben-trong{padding:16px 14px 22px;display:grid;gap:14px}
+.ben-dau{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ben-mon{font:400 1.7rem/1.1 var(--tay);color:var(--muc);text-decoration:none}
+.ben-dong{border:2px solid var(--ke);background:#fff;border-radius:10px;min-height:44px;padding:4px 14px;font-weight:700}
+.lo-trinh{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lo-trinh a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 10px;align-items:center;padding:8px 10px;border:2px solid var(--ke);border-radius:12px;text-decoration:none;color:var(--chu);background:#fff;min-height:60px}
+.lo-trinh a:hover{border-color:var(--accent)}
+.lo-trinh a>b{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font:400 1.5rem/1 var(--tay)}
+.lo-trinh a.kt>b{background:var(--do);font-size:1.15rem}
+.lo-trinh .lt-ten{font-weight:700;line-height:1.25;color:var(--muc)}
+.lo-trinh .lt-phu{font-size:.85rem;color:var(--mo);line-height:1.3}
+.lo-trinh a.dang{border-color:var(--accent);background:var(--accent-nen)}
+.lo-trinh a.xong>b{background:var(--dung)}
+.sao{letter-spacing:1px;color:#C9CCDD;white-space:nowrap}
+.sao b{color:var(--sao)}
+.cong-cu{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cong-cu button{border:2px solid var(--ke);background:#fff;border-radius:10px;min-height:46px;padding:4px 8px;font-size:.9rem;font-weight:600;line-height:1.2}
+.cong-cu button:hover{border-color:var(--accent)}
+.cong-cu .dong-ho{grid-column:1/-1;font-size:1rem;font-variant-numeric:tabular-nums}
+.dong-ho.chay{background:var(--phan-vang)!important;color:#3a3200!important;border-color:var(--phan-vang)!important}
+.dong-ho.het{background:var(--do)!important;color:#fff!important;border-color:var(--do)!important}
+
+/* ---------- Trang mở đầu: trang vở ô li ---------- */
+.mo-dau{background-color:#fff;background-image:linear-gradient(#E6EAF7 1px,transparent 1px),linear-gradient(90deg,#E6EAF7 1px,transparent 1px);background-size:26px 26px;border-bottom:2px solid var(--ke)}
+.mo-dau .khung{padding-block:30px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:start;border-left:2px solid var(--le);padding-left:22px}
+.mo-dau .lop{font-weight:600;color:var(--mo);font-size:.95rem}
+.mo-dau h1{font-size:clamp(2.1rem,7vw,3.4rem);margin-top:4px}
+.mo-dau .gt{max-width:56ch;margin-top:10px}
+.md-nut{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:16px}
+.md-nut span{font-size:.92rem;color:var(--mo);max-width:34ch;line-height:1.4}
+.nut.to{min-height:58px;font-size:1.15rem;padding-inline:28px;border-radius:14px}
+.so-diem{display:grid;justify-items:center;gap:6px;text-align:center;font-size:.85rem;color:var(--mo);max-width:130px}
+.diem-do{width:100px;height:100px;border:3px solid var(--do);border-radius:50%;color:var(--do);display:grid;place-items:center;align-content:center;font:400 2.1rem/1 var(--tay);transform:rotate(-7deg);background:#fff}
+.diem-do small{display:block;font:600 .7rem/1 var(--than);margin-top:2px}
+.vach60{grid-column:1/-1;display:flex;gap:3px;border-radius:10px;overflow:hidden}
+.vach60 a{flex:var(--p) 1 0;min-width:0;background:var(--muc);color:#fff;text-decoration:none;text-align:center;padding:5px 0;font-size:.8rem;line-height:1.2}
+.vach60 a b{display:block;font:400 1.25rem/1 var(--tay)}
+.vach60 a.xong{background:var(--dung)}
+.vach60 a.kt{background:var(--do)}
+.cach-hoc{grid-column:1/-1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;counter-reset:ch}
+.cach-hoc li{counter-increment:ch;background:#fff;border:1.5px solid var(--ke);border-radius:12px;padding:10px 14px 10px 50px;position:relative;font-size:.95rem;line-height:1.4}
+.cach-hoc li::before{content:counter(ch);position:absolute;left:12px;top:10px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:grid;place-items:center}
+.cach-hoc b{display:block;color:var(--muc)}
+@media(max-width:560px){.mo-dau .khung{grid-template-columns:1fr}.so-diem{grid-auto-flow:column;max-width:none;justify-content:start;text-align:left;align-items:center}.diem-do{width:74px;height:74px;font-size:1.6rem}.nut.to{width:100%}}
+
+/* ---------- Thanh trên và thanh dưới khi học từng thẻ ---------- */
+.thanh{position:sticky;top:0;z-index:30;background:var(--muc);color:#fff}
+.thanh .khung{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 10px;align-items:center;padding-block:7px}
+.nut-ben{width:46px;height:46px;border-radius:10px;border:2px solid rgba(255,255,255,.55);background:transparent;display:grid;place-items:center;padding:0}
+.nut-ben span,.nut-ben span::before,.nut-ben span::after{content:"";display:block;width:20px;height:2.5px;background:#fff;border-radius:2px}
+.nut-ben span{position:relative}
+.nut-ben span::before{position:absolute;top:-7px}
+.nut-ben span::after{position:absolute;top:7px}
+.nut-ben{grid-column:1}.thanh-chu{grid-column:2;min-width:0;line-height:1.25;display:grid}.thanh .dong-ho{grid-column:3}
+@media(min-width:1100px){.thanh .dong-ho{display:none}.thanh .khung{grid-template-columns:0 minmax(0,1fr) 0;column-gap:0}}
+.thanh-chu span{font-size:.8rem;opacity:.9}
+.thanh-chu b{font-size:.98rem;font-weight:700}
+.thanh .dong-ho{border:2px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:10px;min-height:46px;padding:2px 10px;font-weight:700;font-variant-numeric:tabular-nums}
+.vach{grid-column:1/-1;display:flex;gap:4px}
+.vach i{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.28)}
+.vach i.qua{background:#fff}
+.vach i.dang{background:var(--phan-vang)}
+.day{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:2px solid var(--ke);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(min-width:1100px){.day{left:var(--ben)}}
+.day .khung{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.5fr);gap:10px;align-items:center;padding-block:8px}
+.day .nut{min-height:52px;width:100%;padding-inline:10px;line-height:1.2}
+.day #vi-tri{font-size:.9rem;color:var(--mo);font-weight:600;white-space:nowrap;text-align:center}
+.day .nghe{border:2px solid var(--ke);background:#fff;border-radius:10px;min-height:52px;padding:2px 12px;font-weight:700;font-size:.9rem;display:grid;line-height:1.15;color:var(--muc)}
+.day .nghe small{font-weight:600;color:var(--mo)}
+.bao-nho{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(82px + env(safe-area-inset-bottom,0px));z-index:45;background:var(--muc);color:#fff;border-radius:12px;padding:10px 16px;max-width:min(92vw,520px);font-weight:600;line-height:1.4;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+@media(min-width:1100px){.bao-nho{left:calc(50% + var(--ben) / 2)}}
+
+/* ---------- Chặng và thẻ ---------- */
+.chang{padding-block:22px 6px;scroll-margin-top:76px}
+.che-cuon .chang{padding-top:44px}
+.chang-dau{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:center;margin-bottom:18px}
+.chang-so{grid-row:span 2;width:60px;height:60px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font:400 36px/1 var(--tay)}
+.chang-dau h2{font-size:clamp(1.6rem,5vw,2.3rem)}
+.chang-phu{color:var(--mo);font-size:.95rem}
+.chang-phu b{color:var(--chu)}
+.khoi{display:grid;gap:18px}
+.khoi>*{min-width:0}
+.buoc-the{display:grid;gap:18px;align-content:start;scroll-margin-top:84px}
+.buoc-the>*{min-width:0}
+.hai-cot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.hai-cot>*{min-width:0}
+
+.the{background:var(--mat);border:1.5px solid var(--ke);border-radius:14px;padding:18px 20px;display:grid;gap:10px;align-content:start}
+.the h3{font-size:1.15rem;font-weight:700;color:var(--muc)}
+.the h3 small{font-weight:500;color:var(--mo);font-size:.85rem;margin-left:6px;white-space:nowrap}
+.the.co-hinh{grid-template-columns:minmax(0,1fr) minmax(0,270px);column-gap:22px;align-items:center}
+.the.co-hinh>h3{grid-column:1/-1}
+.the.co-hinh>.chu{display:grid;gap:10px}
+.the.co-hinh>svg{justify-self:center}
+@media(max-width:640px){.the{padding:16px 16px}.the.co-hinh{grid-template-columns:1fr}.the.co-hinh>svg{max-width:300px}}
+.the ul,.the ol{margin:0;padding-left:1.2em;display:grid;gap:6px}
+.the li::marker{color:var(--accent);font-weight:700}
+.nhan{display:inline-block;background:var(--accent-nen);color:var(--muc);border-radius:6px;padding:0 7px;font-weight:700}
+.to{font-size:1.25em;font-weight:700;color:var(--muc)}
+mark{background:#FFF1A8;color:inherit;padding:0 3px;border-radius:3px}
+.hinh-vua{max-width:520px;width:100%}
+
+.bang{background:var(--bang);color:var(--phan);border:7px solid var(--go);border-radius:8px;padding:14px 20px 16px;font:400 1.4rem/1.45 var(--tay);box-shadow:inset 0 0 0 2px rgba(0,0,0,.2)}
+.bang h3{font:600 .95rem/1.3 var(--than);color:var(--phan-vang);margin-bottom:6px}
+.bang .v{color:var(--phan-vang)}
+.bang ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.bang small{font:400 .95rem/1.4 var(--than);opacity:.9}
+@media(max-width:480px){.bang{font-size:1.2rem;padding-inline:14px}}
+
+.nho{background:var(--nho);padding:12px 18px 14px;transform:rotate(-.7deg);box-shadow:3px 4px 0 rgba(44,42,114,.2);font:400 1.3rem/1.35 var(--tay);color:#3B3300;max-width:62ch;justify-self:start}
+.nho>b:first-child{display:block;font:700 .82rem/1.3 var(--than);margin-bottom:2px}
+
+.vidu{background-color:#fff;background-image:linear-gradient(#EDF0FA 1px,transparent 1px),linear-gradient(90deg,#EDF0FA 1px,transparent 1px);background-size:22px 22px;border:1.5px solid var(--ke);border-left:3px solid var(--le);border-radius:4px 14px 14px 4px;padding:16px 20px;display:grid;gap:8px}
+.vidu h3{font-size:1.05rem;font-weight:700;color:var(--muc)}
+.vidu .de{font-weight:600}
+.buoc{margin:2px 0 0;padding:0;list-style:none;counter-reset:b;display:grid;gap:8px}
+.buoc li{counter-increment:b;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.buoc li::before{content:counter(b);width:26px;height:26px;border-radius:50%;background:var(--muc);color:#fff;font-weight:700;font-size:.85rem;display:grid;place-items:center;margin-top:1px}
+.hay-sai{border:2px dashed var(--do);border-radius:12px;padding:12px 16px;background:#fff;display:grid;gap:4px}
+.hay-sai h3{font-size:1rem;color:var(--do);font-weight:700}
+.hay-sai .x{color:var(--do);text-decoration:line-through;text-decoration-thickness:2px}
+.hay-sai .d{color:var(--dung);font-weight:700}
+
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
+@media(max-width:420px){.luoi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.o{background:#fff;border:1.5px solid var(--ke);border-radius:12px;padding:10px;display:grid;gap:2px;justify-items:center;text-align:center;line-height:1.3;min-height:92px;align-content:center}
+.o .hinh{font-size:2rem;line-height:1.2}
+.o b{color:var(--muc)}
+.o span{font-size:.9rem;color:var(--mo)}
+button.o{position:relative}
+button.o:hover{border-color:var(--accent)}
+:root{--loa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z'/%3E%3C/svg%3E")}
+.co-loa button.o::after{content:"";position:absolute;top:6px;right:6px;width:16px;height:16px;background:var(--accent);-webkit-mask:var(--loa) center/contain no-repeat;mask:var(--loa) center/contain no-repeat;opacity:.75}
+.noi-duoc{border:0;background:none;padding:6px 2px;margin:-6px 0;min-height:44px;font-weight:700;color:var(--accent);text-decoration:underline dotted;text-underline-offset:3px;text-align:left}
+body:not(.co-loa) .noi-duoc{color:inherit;text-decoration:none;cursor:text}
+.them{line-height:1.5}
+
+/* bảng: trên điện thoại tự xếp thành từng thẻ dọc */
+.cuon{overflow-x:auto}
+table.bs{border-collapse:collapse;width:100%;font-size:.97rem}
+table.bs th,table.bs td{border:1.5px solid var(--ke);padding:7px 10px;text-align:left;vertical-align:top}
+table.bs th{background:var(--accent-nen);color:var(--muc)}
+table.bs td.so,table.bs th.so{text-align:center;font-variant-numeric:tabular-nums}
+table.bs.gon{width:auto}
+table.bs.gon td,table.bs.gon th{text-align:center;min-width:54px;font-weight:700;font-size:1.1rem}
+@media(max-width:640px){
+  table.bs.giu{font-size:.82rem}
+  table.bs.giu th,table.bs.giu td{padding:6px 4px}
+  table.bs.xep,table.bs.xep tbody{display:grid;gap:10px;border:0}
+  table.bs.xep tr{display:grid;border:1.5px solid var(--ke);border-radius:12px;overflow:hidden;background:#fff}
+  table.bs.xep tr.dau{display:none}
+  table.bs.xep td{display:grid;grid-template-columns:minmax(86px,34%) minmax(0,1fr);gap:8px;border:0;border-top:1px solid var(--ke);padding:8px 12px}
+  table.bs.xep td:first-child{border-top:0}
+  table.bs.xep td[data-th]::before{content:attr(data-th);font-weight:700;color:var(--muc);font-size:.88rem;line-height:1.35}
+  table.bs.xep td:not([data-th]){grid-template-columns:1fr;background:var(--accent-nen);font-weight:700;color:var(--muc)}
+  table.bs.xep td:empty{display:none}
+  table.bs.xep-o,table.bs.xep-o tbody{display:grid;gap:8px;border:0}
+  table.bs.xep-o tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  table.bs.xep-o tr.dau{grid-template-columns:1fr}
+  table.bs.xep-o th{border-radius:10px;border:0}
+  table.bs.xep-o td{border-radius:10px;background:#fff}
+  table.bs.xep-o td:empty{display:none}
+}
+
+/* ---------- Câu hỏi ---------- */
+.thu,.quiz{background:var(--accent-nen);border-radius:18px;padding:16px;display:grid;gap:12px}
+.thu>h4,.quiz-dau h3{font:400 1.6rem/1.1 var(--tay);color:var(--muc)}
+.quiz-dau p{font-size:.95rem;color:var(--mo)}
+.quiz-ds{display:grid;gap:12px}
+.cho{display:grid}
+.cau{background:#fff;border-radius:12px;padding:14px 16px;border:2px solid transparent;display:grid;gap:12px}
+.cau.dung{border-color:var(--dung)}
+.cau.sai{border-color:var(--do)}
+.cau.thu-lai{border-color:var(--sao)}
+.cau.thieu{border-color:var(--phan-vang);box-shadow:0 0 0 3px #FFF1A8}
+.cau-de{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start}
+.cau-so{width:30px;height:30px;border-radius:8px;background:var(--muc);color:#fff;font-weight:700;font-size:.9rem;display:grid;place-items:center}
+.cau-hoi{font-weight:600;padding-top:1px}
+.cau-hoi .phu-de{display:block;font-weight:400;color:var(--mo);font-size:.92rem}
+.cau-hoi svg{width:110px;margin-top:8px}
+.cau-than{display:grid;gap:10px}
+.cau-than>.nut{justify-self:start}
+.da-lam-chu{font-weight:600}
+.cau.da-lam.dung .da-lam-chu{color:var(--dung)}
+.cau.da-lam.sai .da-lam-chu{color:var(--do)}
+.chon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:520px){.chon{grid-template-columns:1fr}}
+.lua{display:flex;gap:10px;align-items:center;text-align:left;min-height:50px;padding:8px 12px;background:#fff;border:2px solid var(--ke);border-radius:10px;line-height:1.35}
+.lua:hover:not(:disabled){border-color:var(--accent)}
+.lua.da-chon{border-color:var(--accent);background:var(--accent-nen)}
+.lua.la-dung{border-color:var(--dung);background:var(--dung-nen)}
+.lua.la-sai{border-color:var(--do);background:var(--sai-nen)}
+.lua:disabled{cursor:default;color:var(--chu)}
+.chu-cai{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--mo);color:var(--mo);display:grid;place-items:center;font-size:.78rem;font-weight:700}
+.lua.da-chon .chu-cai{border-color:var(--accent);background:var(--accent);color:#fff}
+.lua.la-dung .chu-cai{border-color:var(--dung);background:var(--dung);color:#fff}
+.lua.la-sai .chu-cai{border-color:var(--do);background:var(--do);color:#fff}
+.dien{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dien input{font-weight:600;width:min(100%,230px);min-height:50px;padding:6px 12px;border:2px solid var(--ke);border-radius:10px;background:#fff}
+.dien input:disabled{background:#F6F7FB;color:var(--chu);-webkit-text-fill-color:var(--chu);opacity:1}
+.nut{min-height:48px;padding:8px 18px;border-radius:10px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.nut.phu{background:#fff;color:var(--accent)}
+.nut.nho-hon{min-height:44px;padding:4px 14px;font-size:.92rem;justify-self:start}
+.nut:disabled{opacity:.45;cursor:not-allowed}
+.nut-hang{display:flex;flex-wrap:wrap;gap:8px}
+.nut-hang.ba{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}.nut-hang.ba .nut{padding-inline:6px;min-width:0;width:100%}
+.goi-y{border:0;background:none;padding:8px 0;min-height:44px;color:var(--accent);text-decoration:underline;font-size:.95rem;justify-self:start}
+.goi-y-nd{font-size:.95rem;background:#FFF8D6;border-radius:8px;padding:8px 12px}
+.kq{border-radius:10px;padding:10px 14px;background:var(--sai-nen);line-height:1.5}
+.cau.dung .kq{background:var(--dung-nen)}
+.cau.thu-lai .kq{background:#FFF4CC}
+.kq strong{color:var(--do)}
+.cau.dung .kq strong{color:var(--dung)}
+.cau.thu-lai .kq strong{color:#8A6100}
+.vi-sao{margin-top:4px}
+.kho,.dong{display:flex;flex-wrap:wrap;gap:8px;min-height:60px;padding:8px;border-radius:10px;align-items:center}
+.dong{border:2px dashed #AEB6DC;background:#FAFBFF}
+.dong:empty::before{content:"Bấm lần lượt vào các ô bên dưới theo đúng thứ tự";color:var(--mo);font-size:.9rem}
+.manh{min-height:46px;padding:6px 14px;border-radius:8px;border:2px solid var(--muc);background:#fff;font-weight:600}
+.manh:disabled{cursor:default;color:var(--chu)}
+.noi{display:grid;gap:8px}
+.noi-hang{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:10px;align-items:center}
+.noi-hang label{font-weight:600}
+.noi-hang select{min-height:48px;border:2px solid var(--ke);border-radius:10px;padding:4px 8px;background:#fff;width:100%}
+.noi-hang select.la-dung{border-color:var(--dung);background:var(--dung-nen)}
+.noi-hang select.la-sai{border-color:var(--do);background:var(--sai-nen)}
+@media(max-width:520px){.noi-hang{grid-template-columns:1fr;gap:4px}}
+.xep-hang{display:grid;gap:10px}
+.xep-dong{display:grid;gap:6px;padding:8px 10px;border:1.5px solid var(--ke);border-radius:10px}
+.xep-dong>b{line-height:1.35}
+.xep-dong.la-dung{border-color:var(--dung);background:var(--dung-nen)}
+.xep-dong.la-sai{border-color:var(--do);background:var(--sai-nen)}
+.khuc{display:flex;flex-wrap:wrap;gap:6px}
+.khuc button{flex:1 1 auto;min-height:44px;padding:4px 12px;border:2px solid var(--ke);border-radius:999px;background:#fff;font-weight:600;font-size:.93rem}
+.khuc button[aria-pressed="true"]{background:var(--muc);border-color:var(--muc);color:#fff}
+.khuc button:disabled{cursor:default}
+.tong{background:#fff;border-radius:12px;padding:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;align-items:center}
+.tong .diem-do{width:88px;height:88px;font-size:1.9rem}
+.tong p{font-weight:600}
+.tong .nut-hang,.tong ul{grid-column:1/-1}
+.tong ul{margin:0;padding-left:1.2em}
+.bao{background:#FFF1A8;border-radius:10px;padding:10px 14px;font-weight:600}
+
+/* tổng kết chặng */
+.tong-ket{background:#fff;border:2px solid var(--muc);border-radius:18px;padding:20px;display:grid;gap:14px}
+.tong-ket h3{font:400 1.9rem/1.1 var(--tay);color:var(--muc)}
+.tk-sao{font-size:2.6rem;line-height:1;letter-spacing:6px;color:#C9CCDD}
+.tk-sao b{color:var(--sao)}
+.tk-chu{font-weight:600;font-size:1.05rem}
+.tk-lai{display:grid;gap:12px}
+.tk-lai h4{font-size:1.05rem;color:var(--muc)}
+
+/* ---------- Đồ dùng trực quan ---------- */
+.tq,.may{background:#fff;border:2px solid var(--muc);border-radius:16px;padding:16px 18px;display:grid;gap:12px}
+.tq>h3,.may>h3{font:400 1.6rem/1.15 var(--tay);color:var(--muc)}
+.tq .mo-ta,.may .mo-ta{font-size:.95rem;color:var(--mo)}
+.tq svg{justify-self:center;width:100%;max-width:520px;margin-inline:auto}
+.tq .ra{background:var(--accent-nen);border-radius:12px;padding:10px 14px;display:grid;gap:4px;line-height:1.5}
+.tq .ra .lon{font-size:1.45rem;font-weight:700;color:var(--muc)}
+.tq .dem,.may .dem{font-size:.92rem;color:var(--mo)}
+.tq .dem b,.may .dem b{color:var(--dung);font-size:1.1em}
+.hop-dk{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.dem-so{display:inline-grid;grid-template-columns:auto auto auto;align-items:center;gap:6px;font-weight:700}
+.dem-so>span:first-child{grid-column:1/-1;font-size:.85rem;color:var(--mo);font-weight:600}
+.dem-so button{width:46px;height:46px;border-radius:50%;border:2px solid var(--muc);background:#fff;font-size:1.4rem;font-weight:700;line-height:1;padding:0}
+.dem-so output{min-width:2.6em;text-align:center;font-size:1.3rem;font-variant-numeric:tabular-nums}
+.truot{display:grid;gap:2px;flex:1 1 200px;font-weight:600;font-size:.92rem}
+.truot input{width:100%;min-height:44px;accent-color:var(--accent)}
+.may .loai{display:flex;flex-wrap:wrap;gap:6px}
+.may .loai button{border:2px solid var(--ke);background:#fff;border-radius:999px;padding:4px 14px;font-weight:600;min-height:44px}
+.may .loai button[aria-pressed="true"]{background:var(--muc);border-color:var(--muc);color:#fff}
+.may .de{font-size:1.2rem;font-weight:700;min-height:1.6em}
+.may .kq{background:var(--sai-nen)}
+.may .kq.ok{background:var(--dung-nen)}
+.may .kq.ok strong{color:var(--dung)}
+/* thẻ lật */
+.tl-the{border:2px solid var(--muc);border-radius:16px;background:#fff;min-height:190px;width:100%;display:grid;place-items:center;align-content:center;gap:6px;padding:16px;text-align:center}
+.tl-the .hinh{font-size:3.2rem;line-height:1.1}
+.tl-the svg{width:120px}
+.tl-the b{font-size:1.5rem;color:var(--muc);line-height:1.25}
+.tl-the span{color:var(--mo);font-size:.9rem}
+.tl-the.lat{background:var(--nho);border-color:#D9A800}
+.tl-the.lat b{color:#3B3300}
+.tl-the b.dai{font-size:1.08rem;font-weight:600;line-height:1.5}
+@keyframes lat{from{transform:rotateY(90deg)}to{transform:none}}
+.tl-the.vua-lat{animation:lat .22s ease-out}
+/* phân loại */
+.pl-the{border:2px solid var(--muc);border-radius:14px;padding:18px 14px;text-align:center;font-size:1.25rem;font-weight:700;color:var(--muc);background:#fff;line-height:1.4;min-height:92px;display:grid;place-items:center}
+.pl-the.ok{background:var(--dung-nen);border-color:var(--dung)}
+.pl-the.ko{background:var(--sai-nen);border-color:var(--do)}
+.pl-ro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px}
+.pl-ro button{min-height:54px;border:2px solid var(--accent);border-radius:12px;background:var(--accent-nen);font-weight:700;color:var(--muc);padding:6px 10px;line-height:1.25}
+.pl-ro button:disabled{opacity:.55;cursor:default}
+.pl-tien{height:8px;border-radius:4px;background:var(--ke);overflow:hidden}
+.pl-tien i{display:block;height:100%;background:var(--dung);width:0;transition:width .2s}
+
+/* ---------- Sơ đồ, hình, thẻ tác phẩm ---------- */
+.the .luong,.luong{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;counter-reset:l}
+.luong li{counter-increment:l;position:relative;background:var(--accent-nen);border:2px solid var(--accent);border-radius:10px;padding:7px 14px 7px 42px;font-weight:700;color:var(--muc);line-height:1.35}
+.luong li small{font-weight:500}
+.luong li::before{content:counter(l);position:absolute;left:9px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:.8rem}
+.luong li:not(:last-child)::after{content:"";position:absolute;right:-21px;top:50%;transform:translateY(-50%);border:7px solid transparent;border-left:10px solid var(--accent)}
+@media(max-width:560px){.the .luong,.luong{flex-direction:column;gap:18px}.luong li:not(:last-child)::after{right:auto;left:20px;top:auto;bottom:-17px;transform:none;border:7px solid transparent;border-top:10px solid var(--accent)}}
+.hinh-luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.hinh-o{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;align-items:start;font-size:.95rem;line-height:1.45}
+.hinh-o b{display:block;color:var(--muc);font-size:1.02rem}
+.nhom{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.nhom>div{background:var(--accent-nen);border-radius:12px;padding:12px 14px;display:grid;gap:6px;align-content:start}
+.nhom h4{font-size:.95rem;color:var(--muc)}
+.nhom .bieu{font-size:1.9rem;line-height:1}
+.nhom p b.to{display:inline-block;min-width:1.6em}
+.vb-luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.vb{background:#fff;border:1.5px solid var(--ke);border-top:6px solid var(--accent);border-radius:12px;padding:14px 16px;display:grid;gap:7px;align-content:start;min-width:0}
+.vb h4{font:400 1.5rem/1.15 var(--tay);color:var(--muc)}
+.vb .vb-hinh{font-size:2.4rem;line-height:1}
+.vb .tg{font-weight:600;font-size:.92rem;color:var(--mo);line-height:1.4}
+.vb p{font-size:.97rem;line-height:1.5}
+.vb .cot-loi{background:var(--accent-nen);border-radius:8px;padding:7px 10px}
+.vb .cot-loi b{color:var(--muc)}
+.so-do{display:grid;gap:8px}
+.so-do .goc{justify-self:start;background:var(--muc);color:#fff;border-radius:8px;padding:4px 16px;font-weight:700}
+.so-do .nhanh{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;border-left:3px solid var(--muc);padding-left:12px}
+.so-do .la{background:var(--accent-nen);border-radius:10px;padding:10px 12px;display:grid;gap:4px;align-content:start;line-height:1.4}
+.so-do .la>b{color:var(--muc)}
+.so-do .la>i{font-style:normal;color:var(--mo);font-size:.95rem}
+.so-do .la .nhanh{margin-top:4px}
+.so-do .la .la{background:#fff}
+
+/* ---------- Chân trang ---------- */
+.chan{background:#fff;border-top:2px solid var(--ke);font-size:.92rem;color:var(--mo)}
+.chan .khung{padding-block:20px 28px;display:grid;gap:8px}
+.chan h2{font-size:1.4rem}
+.chan ul{margin:0;padding-left:1.2em}
+
+:root{--accent:#A5306A;--accent-nen:#FBE7F0}
+.luc-bat{display:grid;grid-template-columns:repeat(8,minmax(0,1fr));gap:4px;max-width:600px}.luc-bat div{border:1.5px solid var(--ke);border-radius:8px;text-align:center;padding:3px 0 2px;display:grid;background:#fff;line-height:1.25}.luc-bat small{color:var(--mo);font-size:.68rem}.luc-bat b{font-size:clamp(.7rem,3vw,1.05rem)}.luc-bat em{font-style:normal;font-size:.72rem;font-weight:700;color:var(--accent);min-height:1.2em}.luc-bat .van{background:#FFF1A8;border-color:#D9A800}.luc-bat .trong{visibility:hidden}.cum td{vertical-align:middle}
+.lb-o{display:grid;gap:4px;font-weight:600;font-size:.92rem}
+.lb-o input{min-height:50px;padding:6px 12px;border:2px solid var(--ke);border-radius:10px;font-weight:600;width:100%;background:#fff}
+.lb-ra{display:grid;gap:10px}
+.lb-dong p{font-weight:700;font-size:.9rem;color:var(--mo)}
+.lb-tieng{display:flex;flex-wrap:wrap;gap:5px}
+.lb-tieng span{display:grid;justify-items:center;border:2px solid var(--ke);border-radius:9px;padding:4px 7px;min-width:44px;background:#fff}
+.lb-tieng small{font-size:.72rem;color:var(--mo)}
+.lb-tieng .ok{border-color:var(--dung);background:var(--dung-nen)}
+.lb-tieng .ko{border-color:var(--do);background:var(--sai-nen)}
+.tq .ra i{font-style:normal;background:#fff;border:1.5px dashed var(--accent);border-radius:6px;padding:0 5px}
+
+
+.ben-menu{display:grid;gap:6px;padding-bottom:10px;border-bottom:1.5px solid var(--ke)}
+.ben-nha{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:.92rem;color:var(--muc);text-decoration:none;padding:4px 6px;border-radius:8px}
+.ben-nha:hover,.ben-nha:focus-visible{background:var(--accent-nen)}
+.ben-mon-ds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.ben-mon-ds a{display:block;text-align:center;padding:6px;border:1.5px solid var(--ke);border-radius:8px;font-size:.82rem;font-weight:600;color:var(--chu);text-decoration:none;background:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ben-mon-ds a:hover,.ben-mon-ds a:focus-visible{border-color:var(--accent)}
+.ben-mon-ds a[aria-current="page"]{background:var(--muc);border-color:var(--muc);color:#fff}
+.menu-mon{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding-bottom:10px;border-bottom:1.5px dashed var(--ke)}
+.menu-mon a{font-size:.88rem;font-weight:600;color:var(--muc);text-decoration:none;padding:5px 11px;border-radius:9px;border:1.5px solid var(--ke);background:#fff}
+.menu-mon a:hover,.menu-mon a:focus-visible{border-color:var(--accent)}
+.menu-mon a[aria-current="page"]{background:var(--muc);border-color:var(--muc);color:#fff}
+</style>
+</head>
+<body>
+<script>try{var m=JSON.parse(localStorage.getItem("lop6hk1-van6-v1")||"{}")||{};document.body.className=(m.mode==="cuon"?"che-cuon":"che-the")+" o-nha";if(m.co)document.documentElement.className="co-"+m.co}catch(e){document.body.className="che-the o-nha"}</script>
+<div class="app">
+<aside class="ben" id="ben" aria-label="Lộ trình 60 phút"><div class="ben-trong"><nav class="ben-menu" aria-label="Chuyển môn Lớp 6"><a class="ben-nha" href="./">← Trang chủ (4 môn)</a><div class="ben-mon-ds"><a href="Toan6_HK1.html">Toán 6</a><a href="TiengAnh6_HK1.html">Tiếng Anh 6</a><a href="NguVan6_HK1.html" aria-current="page">Ngữ văn 6</a><a href="LichSu_DiaLi6_HK1.html">Sử & Địa 6</a></div></nav>
+<div class="ben-dau"><a class="ben-mon" href="#nha">Ngữ văn 6</a><button type="button" class="ben-dong">Đóng</button></div>
+<ol class="lo-trinh"><li><a href="#chang-1" data-id="c1" data-phut="10"><b>1</b><span class="lt-ten">Bài 1. Tôi và các bạn</span><span class="lt-phu">10 phút</span></a></li><li><a href="#chang-2" data-id="c2" data-phut="9"><b>2</b><span class="lt-ten">Bài 2. Gõ cửa trái tim</span><span class="lt-phu">9 phút</span></a></li><li><a href="#chang-3" data-id="c3" data-phut="9"><b>3</b><span class="lt-ten">Bài 3. Yêu thương và chia sẻ</span><span class="lt-phu">9 phút</span></a></li><li><a href="#chang-4" data-id="c4" data-phut="10"><b>4</b><span class="lt-ten">Bài 4. Quê hương yêu dấu</span><span class="lt-phu">10 phút</span></a></li><li><a href="#chang-5" data-id="c5" data-phut="9"><b>5</b><span class="lt-ten">Bài 5. Những nẻo đường xứ sở</span><span class="lt-phu">9 phút</span></a></li><li><a href="#chang-6" data-id="c6" data-phut="6"><b>6</b><span class="lt-ten">Viết, nói và nghe</span><span class="lt-phu">6 phút</span></a></li><li><a class="kt" href="#kiem-tra" data-id="kt" data-phut="7"><b>KT</b><span class="lt-ten">Bài kiểm tra cuối giờ</span><span class="lt-phu">7 phút</span></a></li></ol>
+<div class="cong-cu">
+<button type="button" class="dong-ho" aria-label="Đồng hồ 60 phút. Bấm để bắt đầu.">Đồng hồ 60:00</button>
+<button type="button" id="co-chu">Cỡ chữ: vừa</button>
+<button type="button" id="che-do">Xem cả trang</button>
+</div></div></aside>
+<div class="chinh">
+<header class="mo-dau" id="nha"><div class="khung"><nav class="menu-mon" aria-label="Chọn môn học Lớp 6"><a href="./">← Trang chủ</a><a href="Toan6_HK1.html">Toán 6</a><a href="TiengAnh6_HK1.html">Tiếng Anh 6</a><a href="NguVan6_HK1.html" aria-current="page">Ngữ văn 6</a><a href="LichSu_DiaLi6_HK1.html">Sử & Địa 6</a></nav>
+<div><p class="lop">Lớp 6, học kì 1. Sách Kết nối tri thức với cuộc sống, tập 1</p>
+<h1>Ngữ văn 6: ôn 5 bài học lớn trong 60 phút</h1>
+<p class="gt">Năm chặng ứng với năm bài học của sách Ngữ văn 6 tập 1, thêm một chặng về viết và nói. Mỗi chặng có ba phần: thể loại cần nắm, ba văn bản tóm gọn trong một thẻ, và kiến thức tiếng Việt kèm ví dụ dễ hiểu.</p>
+<div class="md-nut"><a class="nut to" id="bat-dau" href="#chang-1">Bắt đầu học</a><span id="tien-do">Em đã xong 0/6 chặng.</span></div></div>
+<div class="so-diem"><div class="diem-do" id="diem-kt">?<small>điểm</small></div><span>Điểm bài kiểm tra cuối giờ</span></div>
+<div class="vach60" aria-label="60 phút chia theo các chặng"><a href="#chang-1" data-id="c1" style="--p:10" title="Chặng 1: Bài 1. Tôi và các bạn, 10 phút"><b>1</b>10′</a><a href="#chang-2" data-id="c2" style="--p:9" title="Chặng 2: Bài 2. Gõ cửa trái tim, 9 phút"><b>2</b>9′</a><a href="#chang-3" data-id="c3" style="--p:9" title="Chặng 3: Bài 3. Yêu thương và chia sẻ, 9 phút"><b>3</b>9′</a><a href="#chang-4" data-id="c4" style="--p:10" title="Chặng 4: Bài 4. Quê hương yêu dấu, 10 phút"><b>4</b>10′</a><a href="#chang-5" data-id="c5" style="--p:9" title="Chặng 5: Bài 5. Những nẻo đường xứ sở, 9 phút"><b>5</b>9′</a><a href="#chang-6" data-id="c6" style="--p:6" title="Chặng 6: Viết, nói và nghe, 6 phút"><b>6</b>6′</a><a class="kt" href="#kiem-tra" data-id="kt" style="--p:7" title="Bài kiểm tra cuối giờ, 7 phút"><b>KT</b>7′</a></div>
+<ol class="cach-hoc">
+<li><b>Xem một thẻ</b>Mỗi thẻ một ý, có hình, có đồ dùng để tự tay thử.</li>
+<li><b>Thử ngay một câu</b>Sai lần đầu thì có gợi ý và được làm lại.</li>
+<li><b>Tổng kết chặng</b>Nhận sao, làm lại các câu sai rồi đi tiếp.</li>
+</ol>
+</div></header>
+<div class="thanh" id="thanh"><div class="khung">
+<button type="button" class="nut-ben" id="mo-ben" aria-label="Mở lộ trình các chặng"><span></span></button>
+<div class="thanh-chu"><span id="t-chang"></span><b id="t-ten"></b></div>
+<button type="button" class="dong-ho" aria-label="Đồng hồ 60 phút. Bấm để bắt đầu.">60:00</button>
+<div class="vach" id="vach" aria-hidden="true"></div>
+</div></div>
+<main>
+<section class="chang" id="chang-1" data-ten="Bài 1. Tôi và các bạn"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">1</span><h2><span class="an">Chặng 1: </span>Bài 1. Tôi và các bạn</h2>
+<p class="chang-phu"><b>10 phút</b>. Trong sách: Bài 1 (truyện đồng thoại; từ đơn, từ phức; so sánh).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c1-1" data-ten="Thể loại cần nắm: truyện và truyện đồng thoại">
+<div class="the">
+  <h3>Thể loại cần nắm: truyện và truyện đồng thoại</h3>
+  <ul>
+    <li><b>Truyện</b> kể lại một câu chuyện, có cốt truyện, nhân vật, thời gian và nơi diễn ra sự việc.</li>
+    <li><b>Truyện đồng thoại</b> là truyện viết cho trẻ em. Nhân vật thường là <mark>loài vật hoặc đồ vật được nhân cách hoá</mark>: biết nói, biết nghĩ như người, nhưng vẫn giữ đặc điểm của loài mình.</li>
+    <li><b>Cốt truyện</b> là chuỗi các sự việc chính, xếp theo một trình tự và liên quan chặt chẽ với nhau.</li>
+    <li><b>Nhân vật</b> là người, con vật, đồ vật… được nhà văn khắc hoạ qua hình dáng, hành động, lời nói, suy nghĩ.</li>
+  </ul>
+  <div class="nhom">
+    <div><h4>Người kể chuyện ngôi thứ nhất</h4><p>Người kể xưng <b>“tôi”</b> và có mặt trong câu chuyện. Người đọc biết rõ suy nghĩ của “tôi”.</p></div>
+    <div><h4>Người kể chuyện ngôi thứ ba</h4><p>Người kể <b>không xưng “tôi”</b>, đứng ngoài câu chuyện, gọi nhân vật bằng tên hoặc “nó”, “họ”, “cô bé”…</p></div>
+  </div>
+  <p><b>Lời người kể chuyện</b> thuật lại sự việc, tả cảnh, tả người. <b>Lời nhân vật</b> là lời nói trực tiếp của nhân vật, thường đứng sau dấu gạch đầu dòng hoặc trong dấu ngoặc kép.</p>
+</div>
+</div>
+<div class="buoc-the" id="c1-2" data-ten="Ba văn bản">
+<div class="vb-luoi">
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🦗</span>
+    <h4>Bài học đường đời đầu tiên</h4>
+    <p class="tg">Tô Hoài. Trích truyện “Dế Mèn phiêu lưu kí”. Truyện đồng thoại, kể theo ngôi thứ nhất (Dế Mèn xưng “tôi”).</p>
+    <p>Dế Mèn khoẻ mạnh, đẹp mã nhưng kiêu căng, coi thường mọi người. Mèn bày trò trêu chị Cốc. Chị Cốc tưởng Dế Choắt trêu nên mổ Choắt đến chết.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> Mèn hối hận và hiểu ra: kiêu căng, hung hăng, nghịch dại sẽ gây hoạ cho người khác và cho chính mình.</p>
+  </div>
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🦊</span>
+    <h4>Nếu cậu muốn có một người bạn</h4>
+    <p class="tg">Ăng-toan đơ Xanh-tơ Ê-xu-pe-ri, nhà văn Pháp. Trích truyện “Hoàng tử bé”. Truyện đồng thoại.</p>
+    <p>Hoàng tử bé gặp một con cáo. Cáo mong được hoàng tử bé “cảm hoá”, tức là kiên nhẫn làm quen từng ngày để hai bên trở nên gắn bó. Lúc chia tay, cáo tặng cậu một bí mật về tình bạn.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> muốn có bạn phải dành thời gian, kiên nhẫn và có trách nhiệm với bạn. Điều quý nhất phải cảm nhận bằng trái tim.</p>
+  </div>
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🤝</span>
+    <h4>Bắt nạt</h4>
+    <p class="tg">Nguyễn Thế Hoàng Linh. Thơ năm chữ, in trong tập “Ra vườn nhặt nắng”.</p>
+    <p>Bài thơ nói chuyện bắt nạt bằng giọng hồn nhiên, dí dỏm, như một người bạn đang trò chuyện.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> bắt nạt là xấu. Đừng bắt nạt ai. Thấy bạn bị bắt nạt thì bênh vực và giúp bạn.</p>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c1-3" data-ten="Tiếng Việt: từ đơn và từ phức">
+<div class="the">
+  <h3>Tiếng Việt: từ đơn và từ phức</h3>
+  <div class="so-do">
+    <div class="goc">Từ</div>
+    <div class="nhanh">
+      <div class="la"><b>Từ đơn</b>Chỉ có một tiếng.<i>nhà, đi, đẹp</i></div>
+      <div class="la"><b>Từ phức</b>Có từ hai tiếng trở lên.
+        <div class="nhanh">
+          <div class="la"><b>Từ ghép</b>Các tiếng có quan hệ với nhau về nghĩa.<i>sách vở, xe đạp, học sinh</i></div>
+          <div class="la"><b>Từ láy</b>Các tiếng có âm thanh lặp lại nhau.<i>long lanh, lao xao, xinh xắn</i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+  <p><b>Nghĩa của từ:</b> muốn hiểu nghĩa một từ, em tra từ điển, hoặc đoán nghĩa dựa vào các từ đứng xung quanh nó trong câu.</p>
+  <p><b>So sánh</b> là đối chiếu sự vật này với sự vật khác có nét giống nhau, thường có từ “như”. Ví dụ: <span class="nhan">Mặt hồ phẳng lặng như một tấm gương.</span> So sánh giúp câu văn có hình ảnh, dễ hình dung.</p>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Từ láy thì “láy” âm: đọc lên nghe các tiếng na ná nhau (lung linh, rì rào). Từ ghép thì “ghép” nghĩa: mỗi tiếng đều có nghĩa (sách + vở).</div>
+</div>
+<div class="buoc-the" id="c1-4" data-ten="Trò chơi: từ đơn, từ ghép, từ láy">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: từ đơn, từ ghép, từ láy" data-bo="tu"></div>
+</div>
+<div class="buoc-the luyen" id="c1-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c1"></div></div>
+<div class="buoc-the tk" id="c1-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c1"></div></div>
+</div></div></section><section class="chang" id="chang-2" data-ten="Bài 2. Gõ cửa trái tim"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">2</span><h2><span class="an">Chặng 2: </span>Bài 2. Gõ cửa trái tim</h2>
+<p class="chang-phu"><b>9 phút</b>. Trong sách: Bài 2 (thơ; nhân hoá, điệp ngữ, ẩn dụ; dấu ngoặc kép; đại từ nhân xưng).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c2-1" data-ten="Thể loại cần nắm: thơ">
+<div class="the">
+  <h3>Thể loại cần nắm: thơ</h3>
+  <ul>
+    <li>Mỗi bài thơ thuộc một <b>thể thơ</b> (năm chữ, lục bát, tự do…). Thể thơ quy định số tiếng trong dòng, cách gieo vần, ngắt nhịp.</li>
+    <li><b>Ngôn ngữ thơ</b> cô đọng, giàu nhạc điệu và hình ảnh, hay dùng biện pháp tu từ.</li>
+    <li>Thơ chủ yếu bộc lộ <b>tình cảm, cảm xúc</b> của người viết.</li>
+    <li>Thơ có thể có <b>yếu tố tự sự</b> (kể lại sự việc) và <b>yếu tố miêu tả</b> (tả người, tả cảnh). Kể và tả trong thơ cũng là để bộc lộ cảm xúc.</li>
+  </ul>
+</div>
+</div>
+<div class="buoc-the" id="c2-2" data-ten="Ba văn bản">
+<div class="vb-luoi">
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">👶</span>
+    <h4>Chuyện cổ tích về loài người</h4>
+    <p class="tg">Xuân Quỳnh. Thơ năm chữ, in trong tập “Lời ru trên mặt đất”.</p>
+    <p>Bài thơ kể theo cách riêng: trẻ con được sinh ra trước tiên. Rồi mặt trời, cây cỏ, mẹ, bà, bố, thầy giáo, trường lớp lần lượt xuất hiện để chăm sóc và dạy dỗ trẻ.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> mọi điều tốt đẹp sinh ra vì trẻ em. Hãy yêu thương trẻ em, và trẻ em biết ơn những người chăm sóc mình.</p>
+  </div>
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🌊</span>
+    <h4>Mây và sóng</h4>
+    <p class="tg">Ra-bin-đra-nát Ta-go, nhà thơ Ấn Độ. Thơ tự do (thơ văn xuôi), in trong tập “Trăng non”.</p>
+    <p>Em bé kể với mẹ: những người trên mây và trong sóng rủ em đi chơi. Em từ chối vì không muốn rời mẹ. Em nghĩ ra trò chơi hay hơn, trong đó em là mây, là sóng, còn mẹ là trăng, là bến bờ.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> tình mẹ con thiêng liêng. Không niềm vui nào bằng được ở bên mẹ.</p>
+  </div>
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🎨</span>
+    <h4>Bức tranh của em gái tôi</h4>
+    <p class="tg">Tạ Duy Anh. Truyện ngắn, kể theo ngôi thứ nhất (người anh xưng “tôi”).</p>
+    <p>Người anh ghen tị khi em gái Kiều Phương được phát hiện có tài vẽ. Bức tranh đoạt giải của em lại vẽ chính người anh, rất đẹp. Đứng trước tranh, người anh ngạc nhiên, hãnh diện rồi xấu hổ.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> lòng nhân hậu và tình yêu thương giúp con người vượt qua ghen tị, tự ti.</p>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c2-3" data-ten="Tiếng Việt: bốn biện pháp tu từ hay gặp">
+<div class="the">
+  <h3>Tiếng Việt: bốn biện pháp tu từ hay gặp</h3>
+  <div class="nhom">
+    <div><h4>So sánh</h4><p>Đối chiếu A với B vì có nét giống nhau. Thường có từ “như”.</p><p><span class="nhan">Giọng cô ấm như nắng mùa thu.</span></p></div>
+    <div><h4>Nhân hoá</h4><p>Gọi hoặc tả con vật, cây cối, đồ vật như con người.</p><p><span class="nhan">Ông mặt trời thức dậy, vươn vai sau dãy núi.</span></p></div>
+    <div><h4>Điệp ngữ</h4><p>Lặp lại một từ ngữ nhiều lần để nhấn mạnh.</p><p><span class="nhan">Em yêu mái trường, yêu thầy cô, yêu bạn bè.</span></p></div>
+    <div><h4>Ẩn dụ</h4><p>Gọi tên sự vật này bằng tên sự vật khác có nét giống nhau. Là so sánh ngầm, không có từ “như”.</p><p><span class="nhan">Những búp măng non đang xếp hàng vào lớp.</span> (búp măng non chỉ các bạn thiếu nhi)</p></div>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c2-4" data-ten="Dấu ngoặc kép">
+<div class="hai-cot">
+  <div class="the">
+    <h3>Dấu ngoặc kép</h3>
+    <ul>
+      <li>Đánh dấu lời nói được dẫn trực tiếp. Ví dụ: Mẹ dặn: “Con nhớ mang áo mưa.”</li>
+      <li>Đánh dấu từ ngữ được hiểu theo nghĩa đặc biệt. Ví dụ: Chú mèo là “bảo vệ” của kho thóc.</li>
+    </ul>
+  </div>
+  <div class="the">
+    <h3>Đại từ nhân xưng</h3>
+    <p>Là từ dùng để xưng hô.</p>
+    <ul>
+      <li>Chỉ người nói: tôi, tớ, chúng tôi, bọn tớ.</li>
+      <li>Chỉ người nghe: bạn, cậu, các bạn.</li>
+      <li>Chỉ người, vật được nói đến: nó, họ, chúng nó.</li>
+    </ul>
+  </div>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>So sánh nói rõ “A như B”. Ẩn dụ giấu A đi, chỉ nói B, người đọc tự hiểu.</div>
+</div>
+<div class="buoc-the" id="c2-5" data-ten="Trò chơi: biện pháp tu từ nào?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: biện pháp tu từ nào?" data-bo="bptt"></div>
+</div>
+<div class="buoc-the luyen" id="c2-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c2"></div></div>
+<div class="buoc-the tk" id="c2-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c2"></div></div>
+</div></div></section><section class="chang" id="chang-3" data-ten="Bài 3. Yêu thương và chia sẻ"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">3</span><h2><span class="an">Chặng 3: </span>Bài 3. Yêu thương và chia sẻ</h2>
+<p class="chang-phu"><b>9 phút</b>. Trong sách: Bài 3 (miêu tả nhân vật trong truyện; cụm danh từ, cụm động từ, cụm tính từ).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c3-1" data-ten="Thể loại cần nắm: cách miêu tả nhân vật trong truyện">
+<div class="the">
+  <h3>Thể loại cần nắm: cách miêu tả nhân vật trong truyện</h3>
+  <p>Nhà văn cho ta biết nhân vật là người thế nào qua bốn mặt:</p>
+  <div class="nhom">
+    <div><h4>Ngoại hình</h4><p>Dáng người, gương mặt, ánh mắt, quần áo.</p></div>
+    <div><h4>Hành động</h4><p>Cử chỉ, việc làm, cách cư xử với người khác.</p></div>
+    <div><h4>Ngôn ngữ</h4><p>Lời nói của nhân vật.</p></div>
+    <div><h4>Thế giới nội tâm</h4><p>Cảm xúc, tình cảm, suy nghĩ trong lòng.</p></div>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c3-2" data-ten="Ba văn bản">
+<div class="vb-luoi">
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🔥</span>
+    <h4>Cô bé bán diêm</h4>
+    <p class="tg">Han Cri-xti-an An-đéc-xen, nhà văn Đan Mạch. Truyện kể theo ngôi thứ ba.</p>
+    <p>Đêm giao thừa rét buốt, cô bé nghèo đi bán diêm, không bán được nên không dám về nhà. Em quẹt diêm để sưởi. Mỗi lần diêm sáng, em thấy một điều mình ao ước: lò sưởi, bàn ăn có ngỗng quay, cây thông Nô-en, người bà hiền hậu. Sáng hôm sau, người ta thấy em đã chết rét.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> thương cảm với trẻ em bất hạnh. Hãy yêu thương và sẻ chia với những người khó khăn.</p>
+  </div>
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🧥</span>
+    <h4>Gió lạnh đầu mùa</h4>
+    <p class="tg">Thạch Lam. Truyện ngắn, in trong tập “Gió đầu mùa”. Kể theo ngôi thứ ba.</p>
+    <p>Trời trở rét. Hai chị em Sơn và Lan thấy bé Hiên nhà nghèo không có áo ấm, liền đem chiếc áo bông cũ của em Duyên cho Hiên. Mẹ Hiên đem áo sang trả. Mẹ Sơn cho mẹ Hiên mượn tiền may áo ấm cho con.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> tình yêu thương và sự sẻ chia giản dị làm ấm lòng người trong những ngày giá rét.</p>
+  </div>
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🐦</span>
+    <h4>Con chào mào</h4>
+    <p class="tg">Mai Văn Phấn. Thơ tự do, in trong tập “Bầu trời không mái che”.</p>
+    <p>Nhân vật “tôi” nghe chim chào mào hót, muốn làm lồng giữ chim vì sợ chim bay mất. Rồi “tôi” nhận ra: tiếng hót và vẻ đẹp của chim đã ở lại trong lòng mình.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> yêu thiên nhiên là để cho thiên nhiên được tự do.</p>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c3-3" data-ten="Tiếng Việt: cụm danh từ, cụm động từ, cụm tính từ">
+<div class="the">
+  <h3>Tiếng Việt: cụm danh từ, cụm động từ, cụm tính từ</h3>
+  <p>Thêm từ ngữ vào trước và sau một từ trung tâm, ta được một <b>cụm từ</b>. Cụm từ cho biết nhiều thông tin hơn một từ.</p>
+  <div class="cuon">
+    <table class="bs cum">
+      <tr><th>Loại cụm từ</th><th>Phần trước</th><th>Trung tâm</th><th>Phần sau</th></tr>
+      <tr><td>Cụm danh từ<br><small>(trung tâm là danh từ)</small></td><td>ba</td><td><b>con mèo</b></td><td>đen ấy</td></tr>
+      <tr><td>Cụm động từ<br><small>(trung tâm là động từ)</small></td><td>đang</td><td><b>học</b></td><td>bài rất chăm chỉ</td></tr>
+      <tr><td>Cụm tính từ<br><small>(trung tâm là tính từ)</small></td><td>rất</td><td><b>đẹp</b></td><td></td></tr>
+      <tr><td>Cụm tính từ</td><td></td><td><b>xanh</b></td><td>như ngọc</td></tr>
+    </table>
+  </div>
+  <p><b>Dùng để làm gì?</b> Để mở rộng chủ ngữ, vị ngữ, giúp câu rõ nghĩa hơn.</p>
+  <p><span class="nhan">Mèo kêu.</span> thành <span class="nhan">Ba con mèo đen ấy đang kêu rất to.</span></p>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Tìm từ trung tâm trước. Nó là danh từ thì cả cụm là cụm danh từ. Động từ thì là cụm động từ. Tính từ thì là cụm tính từ.</div>
+</div>
+<div class="buoc-the" id="c3-4" data-ten="Tự tay thử: kéo dài câu">
+<div class="tq" data-tq="mo-rong" data-ten="Tự tay thử: kéo dài câu"></div>
+</div>
+<div class="buoc-the luyen" id="c3-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c3"></div></div>
+<div class="buoc-the tk" id="c3-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c3"></div></div>
+</div></div></section><section class="chang" id="chang-4" data-ten="Bài 4. Quê hương yêu dấu"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">4</span><h2><span class="an">Chặng 4: </span>Bài 4. Quê hương yêu dấu</h2>
+<p class="chang-phu"><b>10 phút</b>. Trong sách: Bài 4 (thơ lục bát; từ đồng âm, từ đa nghĩa; hoán dụ).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c4-1" data-ten="Thể loại cần nắm: thơ lục bát">
+<div class="the">
+  <h3>Thể loại cần nắm: thơ lục bát</h3>
+  <p>Lục là sáu, bát là tám. Thơ lục bát gồm từng cặp: một dòng <b>6 tiếng</b> rồi một dòng <b>8 tiếng</b>. Xem hai dòng thơ ví dụ (người soạn tự viết):</p>
+  <div class="luc-bat" role="img" aria-label="Sơ đồ hai dòng thơ lục bát. Dòng 6 tiếng: Quê em có luỹ tre xanh. Dòng 8 tiếng: Có dòng sông nhỏ uốn quanh xóm làng. Tiếng thứ 6 của hai dòng là xanh và quanh vần với nhau.">
+    <div><small>1</small><b>Quê</b><em></em></div><div><small>2</small><b>em</b><em>bằng</em></div><div><small>3</small><b>có</b><em></em></div><div><small>4</small><b>luỹ</b><em>trắc</em></div><div><small>5</small><b>tre</b><em></em></div><div class="van"><small>6</small><b>xanh</b><em>bằng</em></div><div class="trong"></div><div class="trong"></div>
+    <div><small>1</small><b>Có</b><em></em></div><div><small>2</small><b>dòng</b><em>bằng</em></div><div><small>3</small><b>sông</b><em></em></div><div><small>4</small><b>nhỏ</b><em>trắc</em></div><div><small>5</small><b>uốn</b><em></em></div><div class="van"><small>6</small><b>quanh</b><em>bằng</em></div><div><small>7</small><b>xóm</b><em></em></div><div><small>8</small><b>làng</b><em>bằng</em></div>
+  </div>
+  <ul>
+    <li><b>Vần:</b> tiếng thứ 6 của dòng sáu vần với tiếng thứ 6 của dòng tám (<mark>xanh</mark> và <mark>quanh</mark>). Tiếng thứ 8 của dòng tám lại vần với tiếng thứ 6 của dòng sáu tiếp theo.</li>
+    <li><b>Nhịp:</b> thường ngắt nhịp chẵn. Ví dụ 2/2/2 hoặc 2/4 ở dòng sáu, 4/4 hoặc 2/2/2/2 ở dòng tám.</li>
+    <li><b>Thanh điệu:</b> ở dòng sáu, các tiếng thứ 2, 4, 6 lần lượt là bằng, trắc, bằng. Ở dòng tám, các tiếng thứ 2, 4, 6, 8 là bằng, trắc, bằng, bằng. Thanh bằng là tiếng không dấu hoặc dấu huyền. Thanh trắc là tiếng có dấu sắc, hỏi, ngã, nặng.</li>
+    <li><b>Lục bát biến thể:</b> không theo đúng hết các luật trên, có thể đổi số tiếng, cách gieo vần hoặc thanh điệu.</li>
+  </ul>
+</div>
+</div>
+<div class="buoc-the" id="c4-2" data-ten="Tự tay thử: máy soi thơ lục bát">
+<div class="tq" data-tq="luc-bat" data-ten="Tự tay thử: máy soi thơ lục bát"></div>
+</div>
+<div class="buoc-the" id="c4-3" data-ten="Ba văn bản">
+<div class="vb-luoi">
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🌾</span>
+    <h4>Chùm ca dao về quê hương đất nước</h4>
+    <p class="tg">Ca dao, tức thơ dân gian truyền miệng. Thể lục bát và lục bát biến thể.</p>
+    <p>Ba bài ca dao ca ngợi cảnh đẹp ba miền: kinh thành Thăng Long (Hà Nội), xứ Lạng, xứ Huế. Bài nói về xứ Huế là lục bát biến thể.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> tình yêu và niềm tự hào về vẻ đẹp của quê hương, đất nước.</p>
+  </div>
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">📖</span>
+    <h4>Chuyện cổ nước mình</h4>
+    <p class="tg">Lâm Thị Mỹ Dạ. Thơ lục bát.</p>
+    <p>Nhà thơ yêu truyện cổ vì truyện cổ nhân hậu và sâu xa. Qua truyện cổ, ta gặp lại cha ông và nhận được lời dạy: sống hiền lành, chăm chỉ, ở hiền thì gặp lành.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> yêu quý và tự hào về kho truyện cổ của dân tộc.</p>
+  </div>
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🎋</span>
+    <h4>Cây tre Việt Nam</h4>
+    <p class="tg">Thép Mới. Kí, vốn là lời bình cho bộ phim cùng tên.</p>
+    <p>Cây tre là người bạn thân của nông dân và nhân dân Việt Nam: có mặt trong đời sống hằng ngày, trong lao động và trong chiến đấu. Tre mang những đức tính của người Việt: thẳng thắn, thuỷ chung, can đảm.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> cây tre là biểu tượng của đất nước và con người Việt Nam.</p>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c4-4" data-ten="Từ đồng âm và từ đa nghĩa">
+<div class="hai-cot" data-ten="Từ đồng âm và từ đa nghĩa">
+  <div class="the">
+    <h3>Từ đồng âm</h3>
+    <p>Đọc giống nhau nhưng nghĩa <b>khác hẳn nhau</b>, không liên quan gì đến nhau.</p>
+    <p><span class="nhan">Em ăn đường.</span> <span class="nhan">Em đi trên đường.</span></p>
+    <p>“Đường” thứ nhất để ăn. “Đường” thứ hai để đi.</p>
+  </div>
+  <div class="the">
+    <h3>Từ đa nghĩa</h3>
+    <p>Một từ có nhiều nghĩa, các nghĩa <b>có liên quan</b> với nhau.</p>
+    <p><span class="nhan">chân người</span> <span class="nhan">chân bàn</span> <span class="nhan">chân núi</span></p>
+    <p>Nghĩa gốc là chân của người. Chân bàn, chân núi là nghĩa chuyển, đều chỉ phần dưới cùng.</p>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c4-5" data-ten="Trò chơi: đồng âm hay đa nghĩa?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: đồng âm hay đa nghĩa?" data-bo="dadn"></div>
+</div>
+<div class="buoc-the" id="c4-6" data-ten="Hoán dụ">
+<div class="the">
+  <h3>Hoán dụ</h3>
+  <p>Gọi tên sự vật này bằng tên sự vật khác <b>có quan hệ gần gũi</b>, hay đi liền với nó.</p>
+  <ul>
+    <li><span class="nhan">Cả lớp chăm chú nghe giảng.</span> “Cả lớp” chỉ các bạn học sinh trong lớp.</li>
+    <li><span class="nhan">Áo trắng ùa ra sân trường.</span> “Áo trắng” chỉ các bạn học sinh mặc áo trắng.</li>
+  </ul>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Ẩn dụ dựa trên chỗ <u>giống nhau</u> (trẻ em giống búp măng non). Hoán dụ dựa trên chỗ <u>đi liền với nhau</u> (học sinh thì mặc áo trắng).</div>
+</div>
+<div class="buoc-the" id="c4-7" data-ten="Trò chơi: ẩn dụ hay hoán dụ?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: ẩn dụ hay hoán dụ?" data-bo="adhd"></div>
+</div>
+<div class="buoc-the luyen" id="c4-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c4"></div></div>
+<div class="buoc-the tk" id="c4-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c4"></div></div>
+</div></div></section><section class="chang" id="chang-5" data-ten="Bài 5. Những nẻo đường xứ sở"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">5</span><h2><span class="an">Chặng 5: </span>Bài 5. Những nẻo đường xứ sở</h2>
+<p class="chang-phu"><b>9 phút</b>. Trong sách: Bài 5 (kí, du kí; dấu câu; ôn biện pháp tu từ).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c5-1" data-ten="Thể loại cần nắm: kí và du kí">
+<div class="the">
+  <h3>Thể loại cần nắm: kí và du kí</h3>
+  <ul>
+    <li><b>Kí</b> là loại tác phẩm <mark>ghi chép sự thật</mark>: người viết kể lại việc mình đã tham gia hoặc chứng kiến.</li>
+    <li>Trong kí có kể sự việc, tả người, tả cảnh, và có cảm xúc, suy nghĩ của người viết. Người kể thường xưng “tôi”.</li>
+    <li><b>Du kí</b> là kí ghi lại một <b>chuyến đi</b> đến vùng đất nào đó: người viết kể những điều mình thấy, mình nghe trên đường.</li>
+  </ul>
+  <div class="nhom">
+    <div><h4>Truyện</h4><p>Có thể do nhà văn tưởng tượng ra.</p></div>
+    <div><h4>Kí</h4><p>Ghi chép người thật, việc thật.</p></div>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c5-2" data-ten="Ba văn bản">
+<div class="vb-luoi">
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🏝️</span>
+    <h4>Cô Tô</h4>
+    <p class="tg">Nguyễn Tuân. Kí (đoạn trích).</p>
+    <p>Đảo Cô Tô sau một trận bão: bầu trời trong trẻo, cây cối xanh mượt, nước biển xanh đậm, bãi cát vàng rực. Tác giả dậy sớm ngắm mặt trời mọc trên biển, một cảnh rực rỡ, tráng lệ. Cuối bài là cảnh người dân lấy nước ngọt quanh giếng để chuẩn bị ra khơi.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> vẻ đẹp của thiên nhiên và người lao động vùng đảo. Tình yêu của tác giả với biển đảo quê hương.</p>
+  </div>
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">⛰️</span>
+    <h4>Hang Én</h4>
+    <p class="tg">Hà My. Du kí.</p>
+    <p>Tác giả kể chuyến đi bộ xuyên rừng, lội suối vào Hang Én ở Vườn quốc gia Phong Nha – Kẻ Bàng (Quảng Bình). Hang rất rộng và cao, là nơi ở của bầy chim én, đẹp hoang sơ và kì vĩ.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> thiên nhiên hùng vĩ, nguyên sơ là món quà cần được trân trọng và giữ gìn.</p>
+  </div>
+  <div class="vb">
+    <span class="vb-hinh" aria-hidden="true">🛶</span>
+    <h4>Cửu Long Giang ta ơi</h4>
+    <p class="tg">Nguyên Hồng. Thơ tự do.</p>
+    <p>Từ bài học địa lí của thầy giáo năm xưa, nhà thơ nói về dòng sông Mê Kông chảy vào nước ta thành sông Cửu Long, mang phù sa, tôm cá cho đồng bằng Nam Bộ.</p>
+    <p class="cot-loi"><b>Điều cần nhớ:</b> tình yêu và niềm tự hào về đất nước. Lòng biết ơn người thầy.</p>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c5-3" data-ten="Thẻ lật: văn bản nào của ai?">
+<div class="tq" data-tq="the-lat" data-ten="Thẻ lật: văn bản nào của ai?" data-bo="vb"></div>
+</div>
+<div class="buoc-the" id="c5-4" data-ten="Trò chơi: truyện, thơ hay kí?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: truyện, thơ hay kí?" data-bo="tl"></div>
+</div>
+<div class="buoc-the" id="c5-5" data-ten="Tiếng Việt: dấu câu">
+<div class="the">
+  <h3>Tiếng Việt: dấu câu</h3>
+  <div class="cuon">
+    <table class="bs">
+      <tr><th>Dấu</th><th>Dùng để</th><th>Ví dụ</th></tr>
+      <tr><td><b>Dấu ngoặc kép “ ”</b></td><td>Đánh dấu lời dẫn trực tiếp, hoặc từ ngữ hiểu theo nghĩa đặc biệt.</td><td>Chú mèo là “bảo vệ” của kho thóc.</td></tr>
+      <tr><td><b>Dấu phẩy ,</b></td><td>Ngăn các từ ngữ cùng giữ một chức vụ. Ngăn trạng ngữ với phần còn lại của câu.</td><td>Sáng nay, em và Lan mang theo mũ, áo mưa, nước uống.</td></tr>
+      <tr><td><b>Dấu gạch ngang –</b></td><td>Đánh dấu lời nói của nhân vật. Đánh dấu phần chú thích. Nối các tên trong một liên danh.</td><td>Chuyến tàu Hà Nội – Huế.</td></tr>
+    </table>
+  </div>
+  <p>Trong kí, tác giả hay dùng <b>so sánh</b> và <b>nhân hoá</b> để cảnh vật hiện lên sinh động, gần gũi với con người.</p>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Kí là “kể thật”. Du kí là “đi rồi kể thật”. Đọc kí, hãy tìm xem người viết đã đi đâu, thấy gì, cảm thấy thế nào.</div>
+</div>
+<div class="buoc-the luyen" id="c5-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c5"></div></div>
+<div class="buoc-the tk" id="c5-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c5"></div></div>
+</div></div></section><section class="chang" id="chang-6" data-ten="Viết, nói và nghe"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">6</span><h2><span class="an">Chặng 6: </span>Viết, nói và nghe</h2>
+<p class="chang-phu"><b>6 phút</b>. Trong sách: phần Viết và phần Nói và nghe của cả 5 bài.</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c6-1" data-ten="Bốn kiểu bài viết của học kì 1">
+<div class="the">
+  <h3>Bốn kiểu bài viết của học kì 1</h3>
+  <div class="cuon">
+    <table class="bs">
+      <tr><th>Kiểu bài</th><th>Học ở</th><th>Cần làm được</th></tr>
+      <tr><td><b>Bài văn kể lại một trải nghiệm của em</b></td><td>Bài 1, Bài 3</td><td>Kể bằng ngôi thứ nhất. Kể các sự việc theo trình tự. Có thời gian, nơi chốn, nhân vật. Nêu cảm xúc và ý nghĩa của trải nghiệm.</td></tr>
+      <tr><td><b>Đoạn văn ghi lại cảm xúc về một bài thơ có yếu tố tự sự và miêu tả</b></td><td>Bài 2</td><td>Nêu tên bài thơ, tác giả, cảm xúc chung. Chỉ ra chi tiết kể, tả em thích và cảm xúc của em về chúng.</td></tr>
+      <tr><td><b>Tập làm một bài thơ lục bát. Đoạn văn thể hiện cảm xúc về một bài thơ lục bát</b></td><td>Bài 4</td><td>Viết đúng số tiếng 6 và 8, gieo vần đúng chỗ. Nói được điều em thích ở nội dung và cách viết của bài thơ.</td></tr>
+      <tr><td><b>Bài văn tả cảnh sinh hoạt</b></td><td>Bài 5</td><td>Tả hoạt động của con người trong một khung cảnh (giờ ra chơi, phiên chợ, bữa cơm gia đình). Tả bao quát rồi tả chi tiết, theo một trình tự.</td></tr>
+    </table>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c6-2" data-ten="Dàn ý mẫu: bài văn kể lại một trải nghiệm">
+<div class="vidu">
+  <h3>Dàn ý mẫu: bài văn kể lại một trải nghiệm</h3>
+  <ol class="buoc">
+    <li><span><b>Mở bài.</b> Giới thiệu trải nghiệm: chuyện gì, xảy ra khi nào, ở đâu.</span></li>
+    <li><span><b>Thân bài.</b> Kể lần lượt các sự việc theo thứ tự trước sau. Thêm chi tiết về người, cảnh, lời nói. Nói rõ lúc đó em cảm thấy thế nào.</span></li>
+    <li><span><b>Kết bài.</b> Nêu cảm xúc sau trải nghiệm và điều em học được.</span></li>
+  </ol>
+</div>
+</div>
+<div class="buoc-the" id="c6-3" data-ten="Dàn ý mẫu: bài văn tả cảnh sinh hoạt">
+<div class="vidu">
+  <h3>Dàn ý mẫu: bài văn tả cảnh sinh hoạt</h3>
+  <ol class="buoc">
+    <li><span><b>Mở bài.</b> Giới thiệu cảnh sinh hoạt: cảnh gì, ở đâu, lúc nào.</span></li>
+    <li><span><b>Thân bài.</b> Tả bao quát khung cảnh. Rồi tả chi tiết hoạt động của từng nhóm người theo thời gian hoặc theo vị trí. Dùng từ gợi hình, gợi âm thanh và phép so sánh.</span></li>
+    <li><span><b>Kết bài.</b> Nêu cảm nghĩ của em về cảnh đó.</span></li>
+  </ol>
+</div>
+</div>
+<div class="buoc-the" id="c6-4" data-ten="Nói và nghe">
+<div class="the">
+  <h3>Nói và nghe</h3>
+  <p>Học kì 1 em tập nói bốn nội dung: kể lại một trải nghiệm, trình bày ý kiến về một vấn đề trong đời sống gia đình, trình bày suy nghĩ về tình cảm của con người với quê hương, chia sẻ một trải nghiệm về nơi em sống hoặc từng đến.</p>
+  <div class="nhom">
+    <div><h4>Khi nói</h4><p>Nói to, rõ, vừa phải. Nhìn người nghe. Nói theo dàn ý, đúng thời gian.</p></div>
+    <div><h4>Khi nghe</h4><p>Chú ý lắng nghe, ghi lại ý chính. Hỏi lại hoặc góp ý một cách lịch sự.</p></div>
+  </div>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Bài văn nào cũng có ba phần: mở bài để giới thiệu, thân bài để kể hoặc tả, kết bài để nêu cảm nghĩ.</div>
+</div>
+<div class="buoc-the luyen" id="c6-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c6"></div></div>
+<div class="buoc-the tk" id="c6-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c6"></div></div>
+</div></div></section>
+<section class="chang" id="kiem-tra" data-ten="Bài kiểm tra cuối giờ"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true" style="background:var(--do);font-size:26px">KT</span><h2>Bài kiểm tra cuối giờ</h2>
+<p class="chang-phu"><b>7 phút</b>. 17 câu lấy từ cả 6 chặng.</p></div>
+<div class="khoi"><div class="buoc-the" id="kt-1" data-ten="Bài kiểm tra"><div class="quiz" id="bai-kt"></div></div></div></div></section>
+</main>
+</div>
+<footer class="chan"><div class="khung"><h2>Nguồn và phạm vi</h2>
+<p>Nội dung bám theo cấu trúc sách giáo khoa Ngữ văn 6 tập 1, bộ Kết nối tri thức với cuộc sống (Nhà xuất bản Giáo dục Việt Nam): 5 bài học, 15 văn bản đọc chính, các tiết Thực hành tiếng Việt, Viết, Nói và nghe. Phần tóm tắt văn bản và mọi câu ví dụ do người soạn tự viết, không trích nguyên văn tác phẩm, vì vậy học sinh vẫn cần đọc văn bản trong sách. Phần viết bài văn hoàn chỉnh cần luyện với giáo viên.</p><ul><li><a href="https://loigiaihay.com/sgk-van-6-tap-1-pdf-van-6-tap-1-ket-noi-tri-thuc-a155309.html">Sách giáo khoa Ngữ văn 6 tập 1, Kết nối tri thức (bản xem trực tuyến trên loigiaihay.com)</a></li><li><a href="https://vietjack.com/giao-an-ngu-van-6/giao-an-van-6-hoc-ki-1-kntt.jsp">Cấu trúc các bài học Ngữ văn 6 học kì 1, Kết nối tri thức (vietjack.com)</a></li><li><a href="https://vietjack.com/soan-van-lop-6-kn/on-tap-hoc-ki-1.jsp">Soạn bài Ôn tập học kì 1, Ngữ văn 6 Kết nối tri thức (vietjack.com)</a></li><li><a href="https://vietjack.com/soan-van-lop-6-kn/thuc-hanh-tieng-viet-trang-118.jsp">Soạn bài Thực hành tiếng Việt trang 47 và trang 118, Ngữ văn 6 tập 1 (loigiaihay.com, vietjack.com)</a></li></ul>
+<p>Tiến độ và điểm chỉ lưu trên trình duyệt của máy này. Đổi máy hoặc xoá dữ liệu trình duyệt thì tiến độ bắt đầu lại.</p></div></footer>
+</div>
+<div class="man" id="man"></div>
+<nav class="day" id="day" aria-label="Chuyển thẻ"><div class="khung">
+<button type="button" class="nut phu" id="lui">Trước</button>
+<span id="vi-tri" aria-live="polite"></span><button type="button" class="nghe" id="nghe" hidden>Nghe đọc</button>
+<button type="button" class="nut" id="toi">Tiếp</button>
+</div></nav>
+<script>
+window.LESSON = {id: "van6", ten: "Ngữ văn 6 học kì 1 trong 60 phút"};
+(function (L) {
+  L.quiz = {
+    c1: [
+      { t: 'mc', q: 'Truyện đồng thoại là gì?', a: ['Truyện viết cho trẻ em, nhân vật thường là loài vật hoặc đồ vật được nhân cách hoá', 'Truyện kể về các vị thần thời xưa', 'Bài ghi chép những việc có thật', 'Bài thơ có dòng sáu tiếng và dòng tám tiếng'], why: 'Truyện đồng thoại viết cho trẻ em. Nhân vật là loài vật, đồ vật biết nói, biết nghĩ như người.' },
+      { t: 'mc', q: '“Bài học đường đời đầu tiên” được kể theo ngôi nào?', a: ['Ngôi thứ nhất: Dế Mèn xưng “tôi”', 'Ngôi thứ ba: người kể đứng ngoài câu chuyện', 'Ngôi thứ nhất: Dế Choắt xưng “tôi”', 'Truyện không có người kể'], why: 'Dế Mèn tự kể chuyện của mình và xưng “tôi”. Đó là ngôi thứ nhất.' },
+      { t: 'mc', q: 'Bài học mà Dế Mèn rút ra sau cái chết của Dế Choắt là gì?', a: ['Không được kiêu căng, hung hăng, nghịch dại', 'Phải ăn uống điều độ để khoẻ mạnh', 'Không nên làm bạn với kẻ yếu', 'Phải đi phiêu lưu thật xa'], why: 'Vì kiêu căng và nghịch dại, Mèn trêu chị Cốc, làm Dế Choắt chết oan. Mèn hối hận và nhớ suốt đời bài học này.' },
+      { t: 'match', q: 'Ghép văn bản với tác giả.', pairs: [['Bài học đường đời đầu tiên', 'Tô Hoài'], ['Nếu cậu muốn có một người bạn', 'Xanh-tơ Ê-xu-pe-ri'], ['Bắt nạt', 'Nguyễn Thế Hoàng Linh']], why: 'Tô Hoài viết “Dế Mèn phiêu lưu kí”. Xanh-tơ Ê-xu-pe-ri (Pháp) viết “Hoàng tử bé”. Nguyễn Thế Hoàng Linh viết bài thơ “Bắt nạt”.' },
+      { t: 'multi', q: 'Chọn <u>tất cả</u> các từ láy.', a: ['long lanh', 'sách vở', 'lao xao', 'xe đạp', 'xinh xắn'], ok: [0, 2, 4], why: 'long lanh, lao xao, xinh xắn có các tiếng láy âm với nhau. “sách vở”, “xe đạp” là từ ghép: mỗi tiếng đều có nghĩa và ghép lại theo nghĩa.' },
+      { t: 'mc', q: '“học sinh” là loại từ gì?', a: ['Từ ghép', 'Từ đơn', 'Từ láy'], why: '“học sinh” có hai tiếng nên là từ phức. Hai tiếng ghép với nhau theo nghĩa, không láy âm, nên là từ ghép.' },
+      { t: 'mc', q: 'Câu nào có dùng phép so sánh?', a: ['Mặt hồ phẳng lặng như một tấm gương.', 'Mặt hồ rất rộng.', 'Em ra hồ chơi với bạn.', 'Hồ nằm ở giữa làng.'], why: 'Câu này đối chiếu mặt hồ với tấm gương và có từ “như”.' }
+    ],
+    c2: [
+      { t: 'mc', q: '“Chuyện cổ tích về loài người” viết theo thể thơ nào?', a: ['Thơ năm chữ', 'Thơ lục bát', 'Thơ tự do', 'Thơ bảy chữ'], why: 'Mỗi dòng của bài thơ có năm tiếng: đó là thơ năm chữ.' },
+      { t: 'mc', q: 'Trong “Mây và sóng”, vì sao em bé từ chối đi chơi với những người trên mây và trong sóng?', a: ['Vì em không muốn rời xa mẹ', 'Vì em sợ độ cao', 'Vì trời sắp mưa', 'Vì em không thích vui chơi'], why: 'Em bé rất thích đi chơi, nhưng tình yêu mẹ lớn hơn. Em ở lại và nghĩ ra trò chơi có mẹ.' },
+      { t: 'mc', q: 'Trong “Bức tranh của em gái tôi”, đứng trước bức tranh đoạt giải, người anh cảm thấy thế nào?', a: ['Ngạc nhiên, hãnh diện, rồi xấu hổ', 'Tức giận và bỏ về', 'Thờ ơ, không quan tâm', 'Sợ hãi'], why: 'Người anh ngạc nhiên vì em vẽ mình, hãnh diện vì mình đẹp trong tranh, rồi xấu hổ vì đã ghen tị với em.' },
+      { t: 'mc', q: 'Câu “Ông mặt trời thức dậy, vươn vai sau dãy núi.” dùng biện pháp tu từ nào?', a: ['Nhân hoá', 'So sánh', 'Điệp ngữ', 'Ẩn dụ'], why: 'Mặt trời được gọi là “ông” và biết “thức dậy”, “vươn vai” như người. Đó là nhân hoá.' },
+      { t: 'mc', q: 'Câu “Em yêu mái trường, yêu thầy cô, yêu bạn bè.” dùng biện pháp tu từ nào?', a: ['Điệp ngữ', 'So sánh', 'Nhân hoá', 'Ẩn dụ'], why: 'Từ “yêu” được lặp lại ba lần để nhấn mạnh tình cảm. Đó là điệp ngữ.' },
+      { t: 'mc', q: 'Trong câu “Những búp măng non đang xếp hàng vào lớp.”, hình ảnh ẩn dụ “búp măng non” chỉ ai?', a: ['Các bạn thiếu nhi', 'Các cây tre non', 'Các thầy cô giáo', 'Các bác nông dân'], why: 'Trẻ em non trẻ, đang lớn, giống búp măng non. Người viết giấu từ “trẻ em” đi, chỉ nói “búp măng non”: đó là ẩn dụ.' },
+      { t: 'match', q: 'Ghép văn bản với tác giả.', pairs: [['Chuyện cổ tích về loài người', 'Xuân Quỳnh'], ['Mây và sóng', 'Ta-go'], ['Bức tranh của em gái tôi', 'Tạ Duy Anh']], why: 'Xuân Quỳnh viết “Chuyện cổ tích về loài người”. Ta-go (Ấn Độ) viết “Mây và sóng”. Tạ Duy Anh viết “Bức tranh của em gái tôi”.' }
+    ],
+    c3: [
+      { t: 'order', q: 'Trong “Cô bé bán diêm”, mỗi lần quẹt diêm em bé thấy một hình ảnh. Sắp xếp theo đúng thứ tự trong truyện.', items: ['lò sưởi', 'bàn ăn có ngỗng quay', 'cây thông Nô-en', 'người bà'], sep: ' → ', why: 'Em rét nên mơ lò sưởi. Em đói nên mơ bàn ăn. Em thèm được vui chơi nên mơ cây thông Nô-en. Cuối cùng em mơ thấy người bà, người thương em nhất.' },
+      { t: 'mc', q: 'Trong “Gió lạnh đầu mùa”, chị em Sơn đã làm gì cho bé Hiên?', a: ['Đem cho Hiên chiếc áo bông cũ', 'Cho Hiên tiền mua áo', 'Rủ Hiên về nhà ăn cơm', 'Tặng Hiên một đôi giày'], why: 'Thấy Hiên rét run vì không có áo ấm, Sơn và Lan về nhà lấy chiếc áo bông cũ của em Duyên đem cho Hiên.' },
+      { t: 'mc', q: 'An-đéc-xen, tác giả “Cô bé bán diêm”, là nhà văn nước nào?', a: ['Đan Mạch', 'Pháp', 'Ấn Độ', 'Việt Nam'], why: 'An-đéc-xen là nhà văn Đan Mạch, nổi tiếng với những truyện viết cho thiếu nhi.' },
+      { t: 'mc', q: 'Câu “Lan thấy thương bạn quá, chỉ muốn giúp bạn ngay.” miêu tả nhân vật ở mặt nào?', a: ['Thế giới nội tâm (cảm xúc, suy nghĩ)', 'Ngoại hình', 'Ngôn ngữ (lời nói)', 'Trang phục'], why: '“Thấy thương”, “chỉ muốn giúp” là cảm xúc và mong muốn trong lòng nhân vật: đó là thế giới nội tâm.' },
+      { t: 'mc', q: 'Trong cụm danh từ “ba con mèo đen ấy”, phần trung tâm là:', a: ['con mèo', 'ba', 'đen', 'ấy'], why: 'Trung tâm của cụm danh từ là danh từ “con mèo”. “Ba” là phần trước, chỉ số lượng. “Đen ấy” là phần sau, chỉ đặc điểm và vị trí.' },
+      { t: 'mc', q: '“đang học bài rất chăm chỉ” là cụm từ gì?', a: ['Cụm động từ', 'Cụm danh từ', 'Cụm tính từ'], why: 'Từ trung tâm là động từ “học” nên đây là cụm động từ.' },
+      { t: 'mc', q: 'Câu nào cho người đọc nhiều thông tin nhất?', a: ['Hai chú chim nhỏ đang hót líu lo trên cành.', 'Chim hót.', 'Chim đang hót.', 'Hai chú chim hót.'], why: 'Chủ ngữ được mở rộng thành cụm danh từ (hai chú chim nhỏ), vị ngữ thành cụm động từ (đang hót líu lo trên cành) nên câu cho biết nhiều hơn.' }
+    ],
+    c4: [
+      { t: 'mc', q: 'Mỗi cặp dòng thơ lục bát gồm:', a: ['Một dòng 6 tiếng và một dòng 8 tiếng', 'Hai dòng 7 tiếng', 'Một dòng 5 tiếng và một dòng 7 tiếng', 'Hai dòng dài ngắn tuỳ ý'], why: 'Lục là sáu, bát là tám: dòng trên 6 tiếng, dòng dưới 8 tiếng.' },
+      { t: 'mc', q: 'Trong hai dòng “Quê em có luỹ tre xanh / Có dòng sông nhỏ uốn quanh xóm làng”, hai tiếng nào vần với nhau?', a: ['xanh và quanh', 'em và sông', 'tre và nhỏ', 'xanh và làng'], why: 'Tiếng thứ 6 của dòng sáu (xanh) vần với tiếng thứ 6 của dòng tám (quanh).' },
+      { t: 'mc', q: 'Trong “Cây tre Việt Nam”, cây tre là biểu tượng của điều gì?', a: ['Đất nước và con người Việt Nam', 'Sự giàu có', 'Mùa xuân', 'Tình bạn tuổi thơ'], why: 'Tre gắn bó với người Việt trong đời sống, lao động, chiến đấu và mang những đức tính của người Việt.' },
+      { t: 'mc', q: '“Chuyện cổ nước mình” của Lâm Thị Mỹ Dạ viết theo thể thơ nào?', a: ['Thơ lục bát', 'Thơ năm chữ', 'Thơ tự do', 'Thơ bảy chữ'], why: 'Bài thơ gồm các cặp dòng 6 tiếng và 8 tiếng: thơ lục bát.' },
+      { t: 'mc', q: 'Từ “đường” trong “ăn đường” và “đi đường” là:', a: ['Từ đồng âm', 'Từ đa nghĩa', 'Từ láy', 'Từ ghép'], why: 'Hai từ đọc giống nhau nhưng nghĩa khác hẳn, không liên quan đến nhau: từ đồng âm.' },
+      { t: 'mc', q: 'Từ “chân” trong “chân bàn”, “chân núi” so với “chân người” là:', a: ['Từ đa nghĩa', 'Từ đồng âm', 'Từ láy', 'Đại từ'], why: 'Các nghĩa có liên quan với nhau (đều là phần dưới cùng). Đó là các nghĩa của một từ đa nghĩa.' },
+      { t: 'mc', q: 'Câu “Áo trắng ùa ra sân trường.” dùng biện pháp tu từ nào?', a: ['Hoán dụ', 'So sánh', 'Nhân hoá', 'Điệp ngữ'], why: '“Áo trắng” chỉ các bạn học sinh mặc áo trắng. Lấy thứ đi liền với người để gọi người: hoán dụ.' }
+    ],
+    c5: [
+      { t: 'mc', q: 'Kí là thể loại như thế nào?', a: ['Ghi chép việc có thật mà người viết đã tham gia hoặc chứng kiến', 'Kể chuyện tưởng tượng về loài vật', 'Thơ có dòng sáu tiếng và dòng tám tiếng', 'Kể về các vị thần'], why: 'Điểm quan trọng nhất của kí là ghi chép sự thật.' },
+      { t: 'mc', q: 'Du kí ghi lại điều gì?', a: ['Những điều người viết thấy và nghe trong một chuyến đi', 'Một giấc mơ', 'Một câu chuyện cổ', 'Một trận thi đấu thể thao'], why: 'Du là đi chơi, đi xa. Du kí là kí về một chuyến đi.' },
+      { t: 'mc', q: '“Cô Tô” của Nguyễn Tuân tả đảo Cô Tô vào lúc nào?', a: ['Sau một trận bão', 'Giữa mùa đông giá rét', 'Trong đêm giao thừa', 'Giữa mùa lũ'], why: 'Tác giả tả cảnh đảo vào ngày thứ năm trên đảo, sau khi trận bão đã đi qua.' },
+      { t: 'mc', q: 'Hang Én nằm ở đâu?', a: ['Vườn quốc gia Phong Nha – Kẻ Bàng (Quảng Bình)', 'Vịnh Hạ Long (Quảng Ninh)', 'Đà Lạt (Lâm Đồng)', 'Đảo Cô Tô (Quảng Ninh)'], why: 'Hang Én thuộc Vườn quốc gia Phong Nha – Kẻ Bàng, tỉnh Quảng Bình.' },
+      { t: 'mc', q: 'Trong câu: Chú mèo là “bảo vệ” của kho thóc. Dấu ngoặc kép dùng để làm gì?', a: ['Đánh dấu từ ngữ được hiểu theo nghĩa đặc biệt', 'Đánh dấu lời nói trực tiếp của nhân vật', 'Kết thúc câu', 'Liệt kê các sự vật'], why: 'Mèo không phải nhân viên bảo vệ thật. Từ “bảo vệ” được dùng theo nghĩa đặc biệt nên đặt trong ngoặc kép.' },
+      { t: 'match', q: 'Ghép văn bản với tác giả.', pairs: [['Cô Tô', 'Nguyễn Tuân'], ['Hang Én', 'Hà My'], ['Cửu Long Giang ta ơi', 'Nguyên Hồng']], why: 'Nguyễn Tuân viết “Cô Tô”. Hà My viết “Hang Én”. Nguyên Hồng viết “Cửu Long Giang ta ơi”.' }
+    ],
+    c6: [
+      { t: 'order', q: 'Sắp xếp ba phần của bài văn kể lại một trải nghiệm theo đúng thứ tự.', items: ['Giới thiệu trải nghiệm', 'Kể các sự việc theo trình tự', 'Nêu cảm xúc và điều học được'], sep: ' → ', why: 'Mở bài giới thiệu. Thân bài kể diễn biến. Kết bài nêu cảm xúc và ý nghĩa.' },
+      { t: 'mc', q: 'Khi kể lại một trải nghiệm của chính mình, em dùng ngôi kể nào?', a: ['Ngôi thứ nhất, xưng “tôi” hoặc “em”', 'Ngôi thứ ba, gọi mình là “nó”', 'Không cần người kể', 'Xưng “chúng nó”'], why: 'Trải nghiệm là việc của chính em nên em kể bằng ngôi thứ nhất.' },
+      { t: 'mc', q: 'Bài văn tả cảnh sinh hoạt tả gì là chính?', a: ['Hoạt động của con người trong một khung cảnh, ví dụ giờ ra chơi', 'Hình dáng một con vật', 'Tiểu sử một nhà văn', 'Nội dung một bộ phim'], why: 'Cảnh sinh hoạt là cảnh con người đang làm việc, vui chơi, sum họp ở một nơi, một lúc nào đó.' },
+      { t: 'mc', q: 'Câu mở đầu của đoạn văn ghi lại cảm xúc về một bài thơ cần có gì?', a: ['Tên bài thơ, tên tác giả và cảm xúc chung của em', 'Chép lại toàn bộ bài thơ', 'Lời cảm ơn thầy cô', 'Dàn ý chi tiết của bài'], why: 'Mở đoạn giới thiệu bài thơ, tác giả và nêu khái quát cảm xúc. Các câu sau mới nói rõ từng chi tiết.' },
+      { t: 'tf', q: 'Đúng hay sai? Khi làm thơ lục bát, tiếng thứ 6 của dòng sáu phải vần với tiếng thứ 6 của dòng tám.', ok: true, why: 'Đây là luật gieo vần cơ bản của thơ lục bát.' }
+    ]
+  };
+
+  L.kt = [
+    { c: 1, t: 'mc', q: 'Nhân vật trong truyện đồng thoại thường là:', a: ['Loài vật hoặc đồ vật được nhân cách hoá', 'Các vị vua và hoàng hậu', 'Người ngoài hành tinh', 'Các nhà khoa học'], why: 'Truyện đồng thoại để loài vật, đồ vật nói năng, suy nghĩ như người.' },
+    { c: 1, t: 'mc', q: 'Người kể chuyện ngôi thứ nhất xưng là:', a: ['“tôi”', '“nó”', '“họ”', '“hắn”'], why: 'Ngôi thứ nhất: người kể xưng “tôi” và có mặt trong câu chuyện.' },
+    { c: 1, t: 'mc', q: 'Trong “Nếu cậu muốn có một người bạn”, con cáo mong hoàng tử bé làm gì?', a: ['“Cảm hoá” mình: kiên nhẫn làm bạn với mình', 'Cho mình thức ăn', 'Đưa mình đi săn', 'Dạy mình học chữ'], why: 'Cáo muốn được “cảm hoá”, tức là hai bên dành thời gian cho nhau để trở nên gắn bó.' },
+    { c: 1, t: 'multi', q: 'Chọn <u>tất cả</u> các từ ghép.', a: ['sách vở', 'lấp lánh', 'học sinh', 'rì rào'], ok: [0, 2], why: '“sách vở”, “học sinh” ghép các tiếng theo nghĩa: từ ghép. “lấp lánh”, “rì rào” láy âm: từ láy.' },
+    { c: 2, t: 'mc', q: 'Bài thơ “Mây và sóng” ca ngợi tình cảm nào?', a: ['Tình mẹ con', 'Tình bạn', 'Tình thầy trò', 'Tình yêu thiên nhiên'], why: 'Em bé từ chối mọi thú vui để ở bên mẹ. Bài thơ ca ngợi tình mẹ con.' },
+    { c: 2, t: 'mc', q: 'Câu “Dòng sông mềm như một dải lụa.” dùng biện pháp tu từ nào?', a: ['So sánh', 'Nhân hoá', 'Điệp ngữ', 'Hoán dụ'], why: 'Dòng sông được đối chiếu với dải lụa và có từ “như”: so sánh.' },
+    { c: 2, t: 'mc', q: 'Dòng nào chỉ gồm đại từ nhân xưng?', a: ['tôi, chúng tôi, bọn tớ', 'bàn, ghế, sách', 'chạy, nhảy, hát', 'xanh, đỏ, vàng'], why: 'Đại từ nhân xưng là từ dùng để xưng hô: tôi, chúng tôi, bọn tớ.' },
+    { c: 3, t: 'mc', q: '“Gió lạnh đầu mùa” là truyện ngắn của tác giả nào?', a: ['Thạch Lam', 'Tô Hoài', 'Nguyễn Tuân', 'Tạ Duy Anh'], why: '“Gió lạnh đầu mùa” của Thạch Lam, in trong tập “Gió đầu mùa”.' },
+    { c: 3, t: 'mc', q: 'Kết thúc truyện “Cô bé bán diêm”, điều gì xảy ra với cô bé?', a: ['Em chết rét trong đêm giao thừa', 'Em bán hết diêm và về nhà', 'Em được một gia đình giàu có nhận nuôi', 'Em tìm thấy mẹ'], why: 'Sáng mồng một, người ta thấy em đã chết rét ở góc tường, bên những bao diêm đã đốt hết.' },
+    { c: 3, t: 'mc', q: '“rất chăm chỉ” là cụm từ gì?', a: ['Cụm tính từ', 'Cụm danh từ', 'Cụm động từ'], why: 'Từ trung tâm là tính từ “chăm chỉ”, có “rất” đứng trước: cụm tính từ.' },
+    { c: 4, t: 'mc', q: 'Trong thơ lục bát, tiếng thứ 6 của dòng sáu vần với tiếng thứ mấy của dòng tám?', a: ['Tiếng thứ 6', 'Tiếng thứ 8', 'Tiếng thứ 4', 'Tiếng thứ 2'], why: 'Tiếng thứ 6 dòng sáu vần với tiếng thứ 6 dòng tám.' },
+    { c: 4, t: 'mc', q: 'Câu “Cả lớp im lặng nghe cô giảng bài.” dùng “cả lớp” để chỉ các bạn học sinh. Đó là biện pháp tu từ nào?', a: ['Hoán dụ', 'Ẩn dụ', 'So sánh', 'Nhân hoá'], why: 'Lấy tên nơi chứa (lớp) để gọi những người ở trong đó (học sinh): hoán dụ.' },
+    { c: 4, t: 'mc', q: 'Cặp nào là từ đồng âm?', a: ['“con bò” và “em bé bò”', '“chân người” và “chân bàn”', '“mắt người” và “mắt lưới”', '“miệng người” và “miệng giếng”'], why: '“Bò” (con vật) và “bò” (di chuyển bằng tay và đầu gối) đọc giống nhau nhưng nghĩa không liên quan: từ đồng âm. Ba cặp còn lại là từ đa nghĩa.' },
+    { c: 5, t: 'mc', q: '“Cô Tô” của Nguyễn Tuân thuộc thể loại nào?', a: ['Kí', 'Truyện đồng thoại', 'Thơ lục bát', 'Thơ năm chữ'], why: '“Cô Tô” ghi lại những điều tác giả thấy trong chuyến ra thăm đảo: đó là kí.' },
+    { c: 5, t: 'mc', q: 'Bài thơ “Cửu Long Giang ta ơi” nói về dòng sông nào?', a: ['Sông Mê Kông, đoạn chảy vào nước ta là sông Cửu Long', 'Sông Hồng', 'Sông Hương', 'Sông Đà'], why: 'Cửu Long Giang là tên chữ Hán của sông Cửu Long, phần hạ lưu sông Mê Kông ở Nam Bộ.' },
+    { c: 6, t: 'order', q: 'Sắp xếp ba phần của bài văn tả cảnh sinh hoạt theo đúng thứ tự.', items: ['Giới thiệu cảnh sinh hoạt', 'Tả bao quát rồi tả chi tiết các hoạt động', 'Nêu cảm nghĩ về cảnh đó'], sep: ' → ', why: 'Mở bài giới thiệu. Thân bài tả từ bao quát đến chi tiết. Kết bài nêu cảm nghĩ.' },
+    { c: 6, t: 'mc', q: 'Kết bài của bài văn kể lại một trải nghiệm cần có gì?', a: ['Cảm xúc và ý nghĩa của trải nghiệm', 'Giới thiệu một nhân vật mới', 'Một đoạn đối thoại dài', 'Một bảng số liệu'], why: 'Kết bài nêu cảm xúc của em và điều em học được từ trải nghiệm.' }
+  ];
+})(window.LESSON);
+
+/* Đồ dùng trực quan môn Ngữ văn */
+(function (L) {
+  L.tq = {
+    /* Mở rộng câu bằng cụm danh từ, cụm động từ */
+    'mo-rong': function (h, U) {
+      var M = [
+        { n: 'con mèo', v: 'kêu', sl: 'ba', dd: 'đen', ct: 'ấy', tg: 'đang', md: 'rất to' },
+        { n: 'bông hoa', v: 'nở', sl: 'những', dd: 'hồng', ct: 'kia', tg: 'vừa', md: 'rất đẹp' }
+      ];
+      h.appendChild(U.el('h3', '', 'Kéo dài câu bằng cụm từ'));
+      h.appendChild(U.el('p', 'mo-ta', 'Bật từng phần phụ để xem câu ngắn lớn dần lên. Câu càng có nhiều phần phụ thì càng cho người đọc nhiều thông tin.'));
+      var m = 0, on = {}, ra = U.el('div', 'ra'), bat = U.el('div', 'khuc'); ra.setAttribute('aria-live', 'polite');
+      var P = [['sl', 'Số lượng'], ['dd', 'Đặc điểm'], ['ct', 'Từ để trỏ'], ['tg', 'Thời gian'], ['md', 'Mức độ']];
+      function hoa(s) { return s.charAt(0).toUpperCase() + s.slice(1); }
+      function ve() {
+        var d = M[m], dt = [], dg = [];
+        if (on.sl) dt.push('<i>' + d.sl + '</i>'); dt.push('<b>' + d.n + '</b>'); if (on.dd) dt.push('<i>' + d.dd + '</i>'); if (on.ct) dt.push('<i>' + d.ct + '</i>');
+        if (on.tg) dg.push('<i>' + d.tg + '</i>'); dg.push('<b>' + d.v + '</b>'); if (on.md) dg.push('<i>' + d.md + '</i>');
+        var cau = (dt.join(' ') + ' ' + dg.join(' ')).replace(/<[^>]+>/g, ''), soPhu = dt.length + dg.length - 2;
+        ra.innerHTML = '<span class="lon">' + hoa(cau) + '.</span>' +
+          '<span>Cụm danh từ: ' + dt.join(' ') + (dt.length > 1 ? '. Trung tâm là danh từ <b>' + d.n + '</b>.' : '. Mới chỉ có danh từ, chưa có phần phụ.') + '</span>' +
+          '<span>Cụm động từ: ' + dg.join(' ') + (dg.length > 1 ? '. Trung tâm là động từ <b>' + d.v + '</b>.' : '. Mới chỉ có động từ, chưa có phần phụ.') + '</span>' +
+          '<span>' + (soPhu === 0 ? 'Câu chỉ cho biết: ai làm gì.' : soPhu === 5 ? 'Câu đã cho biết thêm: bao nhiêu, thế nào, cái nào, lúc nào, ở mức nào.' : 'Em đã thêm ' + soPhu + ' phần phụ. Bật tiếp để câu rõ hơn nữa.') + '</span>';
+      }
+      function dung() {
+        bat.innerHTML = ''; on = {};
+        P.forEach(function (p) {
+          var b = U.btn('', p[1] + ': ' + M[m][p[0]]); b.setAttribute('aria-pressed', 'false');
+          b.addEventListener('click', function () { on[p[0]] = !on[p[0]]; b.setAttribute('aria-pressed', String(!!on[p[0]])); ve(); });
+          bat.appendChild(b);
+        });
+        ve();
+      }
+      h.appendChild(U.khuc(['Câu 1: con mèo', 'Câu 2: bông hoa'], 0, function (i) { m = i; dung(); }));
+      h.appendChild(ra); h.appendChild(bat); dung();
+    },
+
+    /* Máy soi thơ lục bát */
+    'luc-bat': function (h, U) {
+      h.appendChild(U.el('h3', '', 'Máy soi thơ lục bát'));
+      h.appendChild(U.el('p', 'mo-ta', 'Gõ hai dòng thơ của em (hoặc để nguyên ví dụ) rồi bấm “Soi”. Máy đếm số tiếng, xét thanh bằng, thanh trắc ở các tiếng 2, 4, 6, 8 và xem hai tiếng thứ 6 có vần với nhau không.'));
+      function o(nhan, gt) {
+        var id = 'lb' + U.uid(), w = U.el('label', 'lb-o'), s = U.el('span', '', nhan), i = U.el('input');
+        w.setAttribute('for', id); i.type = 'text'; i.id = id; i.value = gt; i.autocomplete = 'off'; i.spellcheck = false; w.appendChild(s); w.appendChild(i); h.appendChild(w); return i;
+      }
+      var a = o('Dòng sáu tiếng', 'Quê em có luỹ tre xanh'), b = o('Dòng tám tiếng', 'Có dòng sông nhỏ uốn quanh xóm làng');
+      var soi = U.btn('nut', 'Soi'), ra = U.el('div', 'lb-ra'); ra.setAttribute('aria-live', 'polite');
+      h.appendChild(U.el('div', 'nut-hang')).appendChild(soi); h.appendChild(ra);
+      function tieng(s) { return s.trim().replace(/[.,;:!?…“”"()]/g, ' ').split(/\s+/).filter(Boolean); }
+      function thanh(t) { var n = t.normalize('NFD'); return /[̣́̉̃]/.test(n) ? 'T' : 'B'; }
+      function ten(t) { var n = t.normalize('NFD'); return /̀/.test(n) ? 'huyền' : /́/.test(n) ? 'sắc' : /̉/.test(n) ? 'hỏi' : /̃/.test(n) ? 'ngã' : /̣/.test(n) ? 'nặng' : 'ngang'; }
+      function van(t) {
+        var s = t.toLowerCase().normalize('NFD').replace(/[̣̀́̉̃]/g, '').normalize('NFC');
+        return s.replace(/^(ngh|ng|nh|gh|kh|ph|th|tr|ch|qu|gi(?=[aăâeêoôơuư])|[bcdđghklmnpqrstvx])/, '');
+      }
+      function dong(ts, luat, nhan) {
+        var s = '<div class="lb-dong"><p>' + nhan + ': ' + ts.length + ' tiếng</p><div class="lb-tieng">';
+        ts.forEach(function (t, i) {
+          var can = luat[i + 1], co = thanh(t), cls = can ? (can === co ? 'ok' : 'ko') : '';
+          s += '<span class="' + cls + '"><b>' + t + '</b><small>' + (i + 1) + (can ? ' · ' + (co === 'B' ? 'bằng' : 'trắc') : '') + '</small></span>';
+        });
+        return s + '</div></div>';
+      }
+      function ve() {
+        var x = tieng(a.value), y = tieng(b.value), s = '', loi = [];
+        if (!x.length || !y.length) { ra.innerHTML = '<p>Em gõ đủ hai dòng thơ nhé.</p>'; return; }
+        s += dong(x, { 2: 'B', 4: 'T', 6: 'B' }, 'Dòng sáu') + dong(y, { 2: 'B', 4: 'T', 6: 'B', 8: 'B' }, 'Dòng tám');
+        if (x.length !== 6) loi.push('Dòng sáu đang có ' + x.length + ' tiếng, cần đúng 6 tiếng.');
+        if (y.length !== 8) loi.push('Dòng tám đang có ' + y.length + ' tiếng, cần đúng 8 tiếng.');
+        [[x, [2, 6], [4], 'dòng sáu'], [y, [2, 6, 8], [4], 'dòng tám']].forEach(function (d) {
+          d[1].forEach(function (k) { if (d[0][k - 1] && thanh(d[0][k - 1]) !== 'B') loi.push('Tiếng thứ ' + k + ' của ' + d[3] + ' (“' + d[0][k - 1] + '”, thanh ' + ten(d[0][k - 1]) + ') nên là thanh bằng: thanh ngang hoặc thanh huyền.'); });
+          d[2].forEach(function (k) { if (d[0][k - 1] && thanh(d[0][k - 1]) !== 'T') loi.push('Tiếng thứ ' + k + ' của ' + d[3] + ' (“' + d[0][k - 1] + '”, thanh ' + ten(d[0][k - 1]) + ') nên là thanh trắc: sắc, hỏi, ngã hoặc nặng.'); });
+        });
+        var vanOk = null;
+        if (x[5] && y[5]) { vanOk = van(x[5]) === van(y[5]); if (!vanOk) loi.push('Máy chưa thấy “' + x[5] + '” và “' + y[5] + '” vần với nhau. Máy chỉ nhận ra hai tiếng có phần vần viết giống hệt nhau, nên em hãy đọc to lên để tự kiểm tra.'); }
+        if (y[5] && y[7] && thanh(y[5]) === 'B' && thanh(y[7]) === 'B' && ten(y[5]) === ten(y[7])) loi.push('Tiếng thứ 6 và tiếng thứ 8 của dòng tám đang cùng thanh ' + ten(y[5]) + '. Thơ lục bát hay hơn khi một tiếng thanh ngang, một tiếng thanh huyền.');
+        s += '<div class="ra">' + (loi.length ? '<span class="lon">Còn ' + loi.length + ' chỗ cần xem lại</span>' + loi.map(function (l) { return '<span>' + l + '</span>'; }).join('')
+          : '<span class="lon">Đúng luật lục bát!</span><span>Đủ 6 tiếng và 8 tiếng. Các tiếng 2, 4, 6, 8 đúng thanh bằng, thanh trắc. “' + x[5] + '” vần với “' + y[5] + '”.</span>') +
+          '<span>Máy xét theo luật cơ bản trong sách. Thơ hay còn cần ý và hình ảnh, phần đó do em quyết định.</span></div>';
+        ra.innerHTML = s;
+      }
+      soi.addEventListener('click', ve);
+      [a, b].forEach(function (i) { i.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); ve(); } }); });
+      ve();
+    }
+  };
+
+  L.pl = {
+    tu: { ten: 'Từ đơn, từ ghép hay từ láy?', de: 'Từ đơn có một tiếng. Từ ghép: các tiếng ghép lại theo nghĩa. Từ láy: các tiếng lặp lại âm đầu hoặc vần.', cats: ['Từ đơn', 'Từ ghép', 'Từ láy'],
+      items: [['sách', 0], ['mưa', 0], ['nhà', 0], ['học sinh', 1, 'Hai tiếng “học” và “sinh” đều có nghĩa, ghép lại theo nghĩa.'], ['bàn ghế', 1, '“bàn” và “ghế” đều có nghĩa.'], ['quần áo', 1, '“quần” và “áo” đều có nghĩa.'], ['xe đạp', 1], ['mặt trời', 1], ['long lanh', 2, 'Hai tiếng lặp lại âm đầu “l”.'], ['lao xao', 2, 'Hai tiếng lặp lại vần “ao”.'], ['xinh xắn', 2, 'Hai tiếng lặp lại âm đầu “x”.'], ['rì rào', 2, 'Hai tiếng lặp lại âm đầu “r”.']] },
+    bptt: { ten: 'Câu này dùng biện pháp tu từ nào?', de: 'Đọc câu trên thẻ rồi chọn biện pháp tu từ. Mẹo: tìm từ “như”, tìm từ lặp lại, tìm vật được tả như người.', cats: ['So sánh', 'Nhân hoá', 'Điệp ngữ', 'Ẩn dụ'],
+      items: [['Bạn Nam chạy nhanh như gió.', 0, 'Có từ so sánh “như”.'], ['Mặt trăng tròn như cái đĩa.', 0, 'Có từ so sánh “như”.'], ['Chị gió gõ cửa từng nhà.', 1, 'Gió được gọi là “chị” và biết “gõ cửa” như người.'], ['Bác đồng hồ chăm chỉ đếm từng giây.', 1, 'Đồng hồ được gọi là “bác”, biết “chăm chỉ” như người.'],
+        ['Mưa rơi trên mái, mưa rơi ngoài sân, mưa rơi khắp ngõ.', 2, 'Cụm “mưa rơi” được lặp lại ba lần.'], ['Em nhớ trường, nhớ lớp, nhớ cả hàng cây.', 2, 'Từ “nhớ” được lặp lại.'], ['Những mầm non của đất nước đang đến trường.', 3, '“Mầm non” chỉ trẻ em, không có từ so sánh.'], ['Cả nhà mừng đón thiên thần nhỏ chào đời.', 3, '“Thiên thần nhỏ” chỉ em bé, không có từ so sánh.']] },
+    dadn: { ten: 'Đồng âm hay đa nghĩa?', de: 'Hai nghĩa không liên quan gì đến nhau là từ đồng âm. Các nghĩa có liên quan với nhau là từ đa nghĩa.', cats: ['Từ đồng âm', 'Từ đa nghĩa'],
+      items: [['“bò” trong “con bò” và “em bé bò”', 0, 'Một con vật và một hoạt động, nghĩa không liên quan.'], ['“cổ” trong “cổ áo” và “cổ người”', 1, 'Cổ áo là phần áo ôm quanh cổ người, nghĩa có liên quan.'], ['“chín” trong “quả chín” và “chín bạn”', 0, 'Trạng thái của quả và một con số, nghĩa không liên quan.'], ['“mũi” trong “mũi thuyền” và “mũi người”', 1, 'Đều chỉ phần nhô ra phía trước.'], ['“đá” trong “hòn đá” và “đá bóng”', 0, 'Một vật và một hoạt động, nghĩa không liên quan.'], ['“tay” trong “tay ghế” và “tay người”', 1, 'Tay ghế là chỗ để tay, nghĩa có liên quan.'], ['“bàn” trong “cái bàn” và “bàn bạc”', 0, 'Một đồ vật và một hoạt động, nghĩa không liên quan.'], ['“đầu” trong “đầu làng” và “đầu người”', 1, 'Đều chỉ phần ở trên cùng hoặc trước hết.'], ['“đậu” trong “chim đậu” và “hạt đậu”', 0, 'Một hoạt động và một loại hạt, nghĩa không liên quan.']] },
+    adhd: { ten: 'Ẩn dụ hay hoán dụ?', de: 'Ẩn dụ: gọi tên theo chỗ giống nhau. Hoán dụ: gọi tên theo chỗ gắn liền với nhau (bộ phận, đồ dùng, vật chứa).', cats: ['Ẩn dụ', 'Hoán dụ'],
+      items: [['Cả lớp chăm chú nghe giảng.', 1, '“Lớp” là nơi chứa, dùng để chỉ các bạn học sinh ở trong lớp.'], ['Nhà em có năm miệng ăn.', 1, '“Miệng” là một bộ phận, dùng để chỉ cả con người.'], ['Giọt mồ hôi của bố làm nên hạt gạo trắng.', 1, '“Giọt mồ hôi” gắn liền với công sức lao động.'], ['Ngoài sân, những chú chim non đang ríu rít giờ ra chơi.', 0, 'Các bạn nhỏ giống chim non ở chỗ bé nhỏ, ríu rít.'], ['Cô giáo chắp cánh cho ước mơ của chúng em.', 0, 'Giúp ước mơ thành hiện thực giống như chắp cánh để bay.'], ['Lớp em có nhiều ngôi sao sáng trong học tập.', 0, 'Bạn học giỏi giống ngôi sao ở chỗ nổi bật.']] },
+    tl: { ten: 'Văn bản này là truyện, thơ hay kí?', de: 'Truyện có nhân vật và cốt truyện. Thơ có dòng, có vần, có nhịp. Kí ghi chép việc có thật.', cats: ['Truyện', 'Thơ', 'Kí'],
+      items: [['Bài học đường đời đầu tiên', 0, 'Truyện đồng thoại của Tô Hoài.'], ['Nếu cậu muốn có một người bạn', 0, 'Truyện đồng thoại của Ê-xu-pe-ri.'], ['Bắt nạt', 1], ['Chuyện cổ tích về loài người', 1, 'Thơ năm chữ của Xuân Quỳnh.'], ['Mây và sóng', 1, 'Thơ của Ta-go.'], ['Bức tranh của em gái tôi', 0, 'Truyện ngắn của Tạ Duy Anh.'], ['Cô bé bán diêm', 0, 'Truyện của An-đéc-xen.'], ['Gió lạnh đầu mùa', 0, 'Truyện ngắn của Thạch Lam.'], ['Chuyện cổ nước mình', 1, 'Thơ lục bát của Lâm Thị Mỹ Dạ.'], ['Cây tre Việt Nam', 2, 'Bài kí của Thép Mới.'], ['Cô Tô', 2, 'Bài kí của Nguyễn Tuân.'], ['Hang Én', 2, 'Bài du kí của Hà My.']] }
+  };
+
+  L.sau = {
+    c1: ['Thể loại', 'Ba văn bản', 'Ba văn bản', 'Ba văn bản', 'Tiếng Việt', 'Tiếng Việt', 'Tiếng Việt'],
+    c2: ['Thể loại', 'Ba văn bản', 'Ba văn bản', 'Tiếng Việt', 'Tiếng Việt', 'Tiếng Việt', 'Ba văn bản'],
+    c3: ['Ba văn bản', 'Ba văn bản', 'Ba văn bản', 'Thể loại', 'Tiếng Việt', 'Tiếng Việt', 'Tiếng Việt'],
+    c4: ['Thể loại', 'Thể loại', 'Ba văn bản', 'Ba văn bản', 'Từ đồng âm', 'Từ đồng âm', 'Hoán dụ'],
+    c5: ['Thể loại', 'Thể loại', 'Ba văn bản', 'Ba văn bản', 'Tiếng Việt', 'Ba văn bản'],
+    c6: ['Dàn ý mẫu: bài văn kể', 'Dàn ý mẫu: bài văn kể', 'Dàn ý mẫu: bài văn tả', 'Bốn kiểu', 'Bốn kiểu']
+  };
+
+  L.goiy = {
+    c1: ['“Đồng” nghĩa là trẻ em, “thoại” nghĩa là chuyện kể: chuyện kể cho trẻ em.', 'Xem người kể tự xưng là gì. Xưng “tôi” là ngôi thứ nhất.', 'Dế Choắt chết vì trò đùa dại của Dế Mèn. Dế Mèn ân hận về tính nết nào của mình?', 'Dế Mèn là nhân vật của nhà văn Tô Hoài. Hoàng tử bé là nhân vật của nhà văn Pháp Ê-xu-pe-ri.', 'Từ láy có các tiếng lặp lại âm đầu hoặc vần, ví dụ: lung linh, rì rào.', 'Cả hai tiếng “học” và “sinh” đều có nghĩa và ghép lại với nhau theo nghĩa.', 'Phép so sánh thường có từ “như”, “giống như”.'],
+    c2: ['Đếm số tiếng trong mỗi dòng thơ của bài.', 'Em bé nghĩ đến ai đang đợi mình ở nhà?', 'Người anh từng ghen tị với em gái. Khi thấy mình trong tranh của em, cảm xúc của anh đổi qua nhiều bước.', 'Mặt trời được tả bằng những từ vốn chỉ hoạt động của người: thức dậy, vươn vai.', 'Chú ý từ được lặp lại nhiều lần trong câu.', 'Ẩn dụ gọi tên sự vật này bằng tên sự vật khác giống nó. Ai “xếp hàng vào lớp”?', '“Mây và sóng” là thơ của nhà thơ Ấn Độ Ta-go. Xuân Quỳnh viết nhiều thơ cho thiếu nhi.'],
+    c3: ['Em bé đang rét và đói, nên hình ảnh đầu tiên là thứ để sưởi ấm, rồi mới đến thức ăn.', 'Hiên là cô bé nhà nghèo, chỉ có manh áo rách giữa trời rét.', 'An-đéc-xen là nhà văn của một nước ở Bắc Âu, thủ đô là Cô-pen-ha-ghen.', 'Câu này cho biết Lan nghĩ gì và cảm thấy gì, không tả hình dáng hay hành động.', 'Phần trung tâm là danh từ chính. “Ba” chỉ số lượng; “đen”, “ấy” là phần phụ đứng sau.', 'Tìm từ trung tâm: “học” là động từ.', 'Câu có nhiều phần phụ thì cho biết nhiều chi tiết hơn: bao nhiêu, thế nào, ở đâu.'],
+    c4: ['“Lục” là sáu, “bát” là tám.', 'Tiếng thứ 6 của dòng sáu vần với tiếng thứ 6 của dòng tám.', 'Cây tre gắn bó với người Việt trong lao động, chiến đấu và đời sống hằng ngày.', 'Thể thơ này mỗi cặp có một dòng 6 tiếng và một dòng 8 tiếng.', 'Hai từ đọc giống nhau nhưng nghĩa không liên quan: một thứ để ăn, một nơi để đi.', 'Các nghĩa có liên quan với nhau: đều chỉ phần dưới cùng, đỡ lấy vật.', '“Áo trắng” gắn liền với ai ở sân trường? Gọi người bằng thứ gắn liền với họ.'],
+    c5: ['Kí khác truyện ở chỗ: việc được kể là việc có thật.', '“Du” nghĩa là đi chơi, đi xa.', 'Bài kí mở đầu sau một lần thời tiết dữ dội, khi trời trong trở lại và biển sáng lên.', 'Hang Én là một hang động rất lớn ở vùng núi đá vôi miền Trung.', 'Con mèo không phải là người bảo vệ thật. Từ này được dùng theo nghĩa khác thường.', 'Nguyễn Tuân nổi tiếng với thể kí. “Hang Én” là bài du kí của Hà My.'],
+    c6: ['Bài văn nào cũng đi theo ba phần: mở bài, thân bài, kết bài.', 'Kể chuyện của chính mình thì người kể xưng “tôi” hoặc “em”.', 'Chữ “sinh hoạt” chỉ hoạt động của con người.', 'Người đọc cần biết ngay em đang nói về bài thơ nào, của ai.', 'Nhớ lại luật vần của thơ lục bát ở chặng 4.']
+  };
+})(window.LESSON);
+
+</script>
+<script>
+(function () {
+  'use strict';
+  var L = window.LESSON;
+  if (!L) return;
+  var D = document, B = D.body, H = D.documentElement;
+
+  /* ---------- Lưu tiến độ trên máy của học sinh ---------- */
+  var KEY = 'lop6hk1-' + L.id + '-v1', store;
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+  if (!store.c) store.c = {};
+  if (!store.q) store.q = {};
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+
+  /* ---------- Tiện ích ---------- */
+  function $(s, r) { return (r || D).querySelector(s); }
+  function $$(s, r) { return [].slice.call((r || D).querySelectorAll(s)); }
+  function el(tag, cls, html) { var e = D.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  function btn(cls, html) { var b = el('button', cls, html); b.type = 'button'; return b; }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+  function plain(html) { var d = D.createElement('div'); d.innerHTML = html; return d.textContent; }
+  function rep(s, n) { var o = ''; while (n-- > 0) o += s; return o; }
+  var uid = 0;
+  var KHEN = ['Đúng rồi!', 'Chính xác!', 'Giỏi lắm!', 'Tuyệt vời!'];
+
+  function normNum(s) {
+    s = String(s).replace(/\s+/g, '').replace(/[−–—]/g, '-');
+    if (/^-?\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
+    s = s.replace(',', '.');
+    if (!/^[-+]?(\d+\.?\d*|\.\d+)$/.test(s)) return null;
+    return parseFloat(s);
+  }
+  function normText(s) {
+    return String(s).normalize('NFC').toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.!?;,]+$/g, '').replace(/\s+/g, ' ').trim();
+  }
+  function fillRight(q, v) {
+    if (q.kind === 'text') { var t = normText(v); return q.ans.some(function (a) { return normText(a) === t; }); }
+    var n = normNum(v); if (n === null) return false;
+    return q.ans.some(function (a) { return normNum(a) === n; });
+  }
+  function fmt10(x) { return (Math.round(x * 10) / 10).toString().replace('.', ','); }
+  function soVN(x) { var s = (Math.round(x * 100) / 100).toString().split('.'); s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, ' '); return s.join(',').replace('-', '−'); }
+
+  /* các nút điều khiển dùng chung cho đồ dùng trực quan */
+  function khuc(labels, idx, cb) {
+    var w = el('div', 'khuc'); w.setAttribute('role', 'group');
+    labels.forEach(function (t, i) {
+      var b = btn('', t); b.setAttribute('aria-pressed', String(i === idx));
+      b.addEventListener('click', function () { [].forEach.call(w.children, function (x, j) { x.setAttribute('aria-pressed', String(j === i)); }); cb(i); });
+      w.appendChild(b);
+    });
+    w.pick = function (i) { w.children[i].click(); };
+    return w;
+  }
+  function demSo(label, min, max, val, cb) {
+    var w = el('div', 'dem-so'), o = el('output', '', ''), m = btn('', '−'), p = btn('', '+');
+    w.appendChild(el('span', '', label)); m.setAttribute('aria-label', 'Giảm ' + label); p.setAttribute('aria-label', 'Tăng ' + label);
+    function set(v) { val = Math.max(min, Math.min(max, v)); o.textContent = val < 0 ? '−' + (-val) : String(val); m.disabled = val <= min; p.disabled = val >= max; }
+    m.addEventListener('click', function () { set(val - 1); cb(val); });
+    p.addEventListener('click', function () { set(val + 1); cb(val); });
+    w.appendChild(m); w.appendChild(o); w.appendChild(p); set(val);
+    w.set = set;
+    return w;
+  }
+  function truot(label, min, max, val, cb) {
+    var id = 'tr' + (++uid), w = el('label', 'truot'), s = el('span', '', ''), inp = el('input');
+    w.setAttribute('for', id); inp.type = 'range'; inp.id = id; inp.min = min; inp.max = max; inp.step = 1; inp.value = val;
+    function txt() { s.textContent = label + ': ' + inp.value; }
+    inp.addEventListener('input', function () { txt(); cb(+inp.value); });
+    w.appendChild(s); w.appendChild(inp); txt();
+    w.inp = inp;
+    w.setMax = function (m) { inp.max = m; if (+inp.value > m) inp.value = m; txt(); };
+    w.set = function (v) { inp.value = v; txt(); };
+    return w;
+  }
+
+  /* ---------- Giọng đọc ---------- */
+  var coGiong = ('speechSynthesis' in window) && !!window.SpeechSynthesisUtterance;
+  function giong(re) { var vs = []; try { vs = speechSynthesis.getVoices() || []; } catch (e) {} return vs.filter(function (v) { return re.test(v.lang); })[0] || null; }
+  function say(text) {
+    if (!coGiong) return;
+    try {
+      var u = new SpeechSynthesisUtterance(text), v = giong(/^en[-_]GB/i) || giong(/^en/i);
+      u.lang = v ? v.lang : 'en-GB'; if (v) u.voice = v; u.rate = 0.85;
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+  var U = { $: $, $$: $$, el: el, btn: btn, shuffle: shuffle, pick: pick, khuc: khuc, demSo: demSo, truot: truot, say: say, soVN: soVN, normNum: normNum, coLoa: false, uid: function () { return ++uid; } };
+
+  /* ---------- Một câu hỏi ----------
+     'luyen': chấm ngay, sai lần đầu được gợi ý và thử lại một lần.  'thi': chỉ chấm khi nộp bài. */
+  function dauCau(q, n) {
+    var head = el('div', 'cau-de');
+    head.appendChild(el('span', 'cau-so', String(n)));
+    head.appendChild(el('div', 'cau-hoi', q.q));
+    return head;
+  }
+  function makeQ(q, n, mode, onDone) {
+    var box = el('div', 'cau');
+    box.appendChild(dauCau(q, n));
+    var body = el('div', 'cau-than'); box.appendChild(body);
+    var kq = el('div', 'kq'); kq.hidden = true; kq.setAttribute('role', 'status');
+    var api = { box: box, q: q, done: false, right: false, tries: 0 };
+    var luyen = mode === 'luyen';
+    var maxTries = luyen && !(q.t === 'tf' || (q.t === 'mc' && q.a.length < 3)) ? 2 : 1;
+    var lock = function () {};
+    var checkBtn = null;
+    function last(ok) { return ok || api.tries + 1 >= maxTries; }
+
+    function finish(isRight, correctHtml) {
+      if (api.done) return;
+      api.done = true; api.right = isRight; lock();
+      if (checkBtn) checkBtn.hidden = true;
+      if (api.hintBtn) { api.hintBtn.hidden = true; api.hintBox.hidden = true; }
+      box.classList.remove('thieu', 'thu-lai');
+      box.classList.add(isRight ? 'dung' : 'sai');
+      kq.hidden = false;
+      kq.innerHTML = '<strong>' + (isRight ? (api.tries > 1 ? 'Đúng rồi, ở lần thử thứ hai.' : pick(KHEN)) : (api.blank ? 'Em chưa làm câu này.' : 'Chưa đúng.')) + '</strong>' +
+        (isRight ? '' : ' Đáp án đúng: <b>' + correctHtml + '</b>.') +
+        (q.why ? '<div class="vi-sao">' + q.why + '</div>' : '');
+      if (onDone) onDone(isRight, api.tries);
+    }
+    function attempt(isRight, correctHtml) {
+      api.tries++;
+      if (isRight || api.tries >= maxTries) { finish(isRight, correctHtml); return; }
+      box.classList.remove('thieu'); box.classList.add('thu-lai');
+      if (api.hintBtn) { api.hintBtn.hidden = true; api.hintBox.hidden = true; }
+      kq.hidden = false;
+      kq.innerHTML = '<strong>Chưa đúng.</strong> Em thử lại một lần nữa nhé.' + (q.hint ? '<div class="vi-sao"><b>Gợi ý:</b> ' + q.hint + '</div>' : '');
+    }
+    function addCheck(isReady) {
+      if (!luyen) return null;
+      checkBtn = btn('nut', 'Kiểm tra');
+      checkBtn.addEventListener('click', function () {
+        if (api.done) return;
+        if (!isReady()) { box.classList.add('thieu'); return; }
+        api.grade();
+      });
+      return checkBtn;
+    }
+
+    if (q.t === 'mc' || q.t === 'tf') {
+      var opts = q.t === 'tf'
+        ? [{ x: 'Đúng', ok: q.ok === true }, { x: 'Sai', ok: q.ok === false }]
+        : q.a.map(function (x, i) { return { x: x, ok: i === (q.ok || 0) }; });
+      if (q.t === 'mc' && !q.fixed) opts = shuffle(opts);
+      var wrap = el('div', 'chon'), chosen = null;
+      opts.forEach(function (o, i) {
+        var b = btn('lua', (q.t === 'tf' ? '' : '<span class="chu-cai">' + 'ABCDEF'.charAt(i) + '</span>') + '<span>' + o.x + '</span>');
+        b.setAttribute('aria-pressed', 'false');
+        b.addEventListener('click', function () {
+          if (api.done) return;
+          chosen = o;
+          opts.forEach(function (p) { p.b.classList.remove('da-chon'); p.b.setAttribute('aria-pressed', 'false'); });
+          b.classList.add('da-chon'); b.setAttribute('aria-pressed', 'true'); box.classList.remove('thieu');
+          if (luyen) api.grade();
+        });
+        o.b = b; wrap.appendChild(b);
+      });
+      body.appendChild(wrap);
+      var good = opts.filter(function (o) { return o.ok; })[0];
+      api.answered = function () { return !!chosen; };
+      api.grade = function () {
+        api.blank = !chosen;
+        var ok = !!chosen && chosen.ok;
+        if (last(ok)) { good.b.classList.add('la-dung'); if (chosen && !chosen.ok) chosen.b.classList.add('la-sai'); }
+        else { chosen.b.classList.remove('da-chon'); chosen.b.classList.add('la-sai'); chosen.b.disabled = true; chosen = null; }
+        attempt(ok, good.x);
+      };
+      lock = function () { opts.forEach(function (o) { o.b.disabled = true; }); };
+      api.act = function (ok) { var o = opts.filter(function (p) { return p.ok === !!ok && !p.b.disabled; })[0]; if (o) o.b.click(); };
+    }
+
+    else if (q.t === 'multi') {
+      var mo = shuffle(q.a.map(function (x, i) { return { x: x, ok: q.ok.indexOf(i) >= 0, on: false }; }));
+      var mw = el('div', 'chon');
+      mo.forEach(function (o) {
+        var b = btn('lua', '<span class="chu-cai">✓</span><span>' + o.x + '</span>');
+        b.setAttribute('aria-pressed', 'false');
+        b.addEventListener('click', function () {
+          if (api.done) return;
+          o.on = !o.on; b.classList.toggle('da-chon', o.on); b.setAttribute('aria-pressed', String(o.on)); box.classList.remove('thieu');
+        });
+        o.b = b; mw.appendChild(b);
+      });
+      body.appendChild(mw);
+      api.answered = function () { return mo.some(function (o) { return o.on; }); };
+      api.grade = function () {
+        api.blank = !api.answered();
+        var ok = mo.every(function (o) { return o.on === o.ok; });
+        if (last(ok)) mo.forEach(function (o) { if (o.ok) o.b.classList.add('la-dung'); else if (o.on) o.b.classList.add('la-sai'); });
+        attempt(ok, mo.filter(function (o) { return o.ok; }).map(function (o) { return o.x; }).join('; '));
+      };
+      lock = function () { mo.forEach(function (o) { o.b.disabled = true; }); };
+      var c1 = addCheck(api.answered); if (c1) body.appendChild(c1);
+      api.act = function (ok) { mo.forEach(function (o) { if (o.on !== (ok ? o.ok : !o.ok)) o.b.click(); }); if (checkBtn) checkBtn.click(); };
+    }
+
+    else if (q.t === 'fill') {
+      var row = el('div', 'dien'), inp = el('input');
+      inp.type = 'text'; inp.id = 'tl' + (++uid); inp.autocomplete = 'off'; inp.setAttribute('autocapitalize', 'off'); inp.spellcheck = false;
+      inp.setAttribute('inputmode', q.kind === 'text' || q.neg ? 'text' : 'decimal');
+      inp.placeholder = q.ph || (q.kind === 'text' ? 'Gõ câu trả lời' : 'Gõ số');
+      inp.setAttribute('aria-label', 'Câu trả lời cho câu ' + n);
+      row.appendChild(inp);
+      if (q.unit) row.appendChild(el('span', '', q.unit));
+      var c2 = addCheck(function () { return inp.value.trim() !== ''; }); if (c2) row.appendChild(c2);
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter' && checkBtn) { e.preventDefault(); checkBtn.click(); } });
+      inp.addEventListener('input', function () { box.classList.remove('thieu'); });
+      body.appendChild(row);
+      api.answered = function () { return inp.value.trim() !== ''; };
+      api.grade = function () { api.blank = !api.answered(); attempt(fillRight(q, inp.value), q.show || q.ans[0]); };
+      lock = function () { inp.disabled = true; };
+      api.act = function (ok) { inp.value = ok ? plain(q.ans[q.ans.length - 1]) : 'zzz'; if (checkBtn) checkBtn.click(); };
+    }
+
+    else if (q.t === 'order') {
+      var tiles = q.items.map(function (x) { return { x: x }; }), sh = shuffle(tiles), tries = 0;
+      while (tiles.length > 1 && tries++ < 8 && sh.every(function (t, i) { return t.x === q.items[i]; })) sh = shuffle(tiles);
+      var dong = el('div', 'dong'), kho = el('div', 'kho');
+      dong.setAttribute('aria-label', 'Câu trả lời của em');
+      sh.forEach(function (t) {
+        var b = btn('manh', t.x); b._x = t.x; t.b = b;
+        b.addEventListener('click', function () {
+          if (api.done) return;
+          (b.parentNode === kho ? dong : kho).appendChild(b); box.classList.remove('thieu');
+        });
+        kho.appendChild(b);
+      });
+      body.appendChild(dong); body.appendChild(kho);
+      api.answered = function () { return kho.children.length === 0; };
+      api.grade = function () {
+        api.blank = dong.children.length === 0;
+        var cur = [].map.call(dong.children, function (c) { return c._x; });
+        attempt(cur.length === q.items.length && cur.every(function (x, i) { return x === q.items[i]; }), q.items.join(q.sep || ' '));
+      };
+      lock = function () { tiles.forEach(function (t) { t.b.disabled = true; }); };
+      var c3 = addCheck(api.answered); if (c3) body.appendChild(c3);
+      api.act = function (ok) {
+        [].slice.call(dong.children).forEach(function (c) { kho.appendChild(c); });
+        var seq = ok ? q.items.slice() : q.items.slice().reverse();
+        seq.forEach(function (x) { var b = [].filter.call(kho.children, function (c) { return c._x === x; })[0]; if (b) b.click(); });
+        if (checkBtn) checkBtn.click();
+      };
+    }
+
+    else if (q.t === 'match') {
+      var rights = shuffle(q.pairs.map(function (p) { return p[1]; })), rows = [];
+      var nw = el('div', 'noi');
+      shuffle(q.pairs).forEach(function (p) {
+        var r = el('div', 'noi-hang'), id = 'tl' + (++uid);
+        var lb = el('label', '', p[0]); lb.setAttribute('for', id);
+        var s = el('select'); s.id = id;
+        s.appendChild(new Option('Chọn…', ''));
+        rights.forEach(function (x) { s.appendChild(new Option(x, x)); });
+        s.addEventListener('change', function () { box.classList.remove('thieu'); s.classList.remove('la-dung', 'la-sai'); });
+        r.appendChild(lb); r.appendChild(s); nw.appendChild(r); rows.push({ p: p, s: s });
+      });
+      body.appendChild(nw);
+      api.answered = function () { return rows.every(function (r) { return r.s.value !== ''; }); };
+      api.grade = function () {
+        api.blank = rows.every(function (r) { return r.s.value === ''; });
+        var ok = rows.every(function (r) { return r.s.value === r.p[1]; });
+        rows.forEach(function (r) { r.s.classList.remove('la-dung', 'la-sai'); r.s.classList.add(r.s.value === r.p[1] ? 'la-dung' : 'la-sai'); });
+        attempt(ok, q.pairs.map(function (p) { return p[0] + ' – ' + p[1]; }).join('; '));
+      };
+      lock = function () { rows.forEach(function (r) { r.s.disabled = true; }); };
+      var c4 = addCheck(api.answered); if (c4) body.appendChild(c4);
+      api.act = function (ok) {
+        rows.forEach(function (r, i) { r.s.value = ok ? r.p[1] : rows[(i + 1) % rows.length].p[1]; });
+        if (checkBtn) checkBtn.click();
+      };
+    }
+
+    else if (q.t === 'sort') {
+      var srows = shuffle(q.items).map(function (it) {
+        var r = el('div', 'xep-dong'), o = { it: it, r: r, cur: -1 };
+        r.appendChild(el('b', '', it[0]));
+        o.k = khuc(q.cats, -1, function (i) { o.cur = i; r.classList.remove('la-dung', 'la-sai'); box.classList.remove('thieu'); });
+        r.appendChild(o.k);
+        return o;
+      });
+      var sw = el('div', 'xep-hang');
+      srows.forEach(function (o) { sw.appendChild(o.r); });
+      body.appendChild(sw);
+      api.answered = function () { return srows.every(function (o) { return o.cur >= 0; }); };
+      api.grade = function () {
+        api.blank = srows.every(function (o) { return o.cur < 0; });
+        var ok = srows.every(function (o) { return o.cur === o.it[1]; });
+        srows.forEach(function (o) { o.r.classList.remove('la-dung', 'la-sai'); o.r.classList.add(o.cur === o.it[1] ? 'la-dung' : 'la-sai'); });
+        attempt(ok, q.items.map(function (it) { return it[0] + ': ' + q.cats[it[1]]; }).join('; '));
+      };
+      lock = function () { srows.forEach(function (o) { $$('button', o.k).forEach(function (b) { b.disabled = true; }); }); };
+      var c5 = addCheck(api.answered); if (c5) body.appendChild(c5);
+      api.act = function (ok) { srows.forEach(function (o) { o.k.pick(ok ? o.it[1] : (o.it[1] + 1) % q.cats.length); }); if (checkBtn) checkBtn.click(); };
+    }
+
+    api.solve = function (ok) { api.act(ok); if (!api.done && luyen) api.act(ok); };
+
+    if (q.hint && luyen) {
+      var hb = btn('goi-y', 'Xem gợi ý'), hd = el('div', 'goi-y-nd', q.hint); hd.hidden = true;
+      hb.addEventListener('click', function () { hd.hidden = !hd.hidden; hb.textContent = hd.hidden ? 'Xem gợi ý' : 'Ẩn gợi ý'; });
+      api.hintBtn = hb; api.hintBox = hd; box.appendChild(hb); box.appendChild(hd);
+    }
+    box.appendChild(kq);
+    return api;
+  }
+
+  /* ---------- Các chặng, các thẻ và câu "Thử ngay" ---------- */
+  var stations = [], byId = {}, tests = {};
+  function buildModel() {
+    $$('section.chang').forEach(function (sec) {
+      var kt = sec.id === 'kiem-tra', id = kt ? 'kt' : 'c' + sec.id.replace('chang-', '');
+      var st = { id: id, kt: kt, sec: sec, n: kt ? 'KT' : id.slice(1), title: sec.getAttribute('data-ten') || '' };
+      var all = $$('.buoc-the', sec);
+      if (kt) st.seq = all;
+      else {
+        st.content = all.filter(function (e) {
+          if (e.classList.contains('luyen') || e.classList.contains('tk')) return false;
+          var co = [].some.call(e.children, function (c) { return !c.hidden; });
+          if (!co) e.classList.add('bo');
+          return co;
+        });
+        st.lt = $('.buoc-the.luyen', sec); st.tk = $('.buoc-the.tk', sec); st.tkBox = $('.tong-ket', sec);
+        st.qs = (L.quiz || {})[id] || [];
+        ((L.goiy || {})[id] || []).forEach(function (g, i) { if (g && st.qs[i] && !st.qs[i].hint) st.qs[i].hint = g; });
+      }
+      stations.push(st); byId[id] = st;
+    });
+  }
+
+  function fillSlot(st, i, fresh) {
+    var slot = st.slots[i], q = st.qs[i], saved = (store.q[st.id] || {})[i];
+    slot.innerHTML = '';
+    if (saved != null && !fresh) {
+      var d = el('div', 'cau da-lam ' + (saved ? 'dung' : 'sai'));
+      d.appendChild(dauCau(q, st.num[i]));
+      d.appendChild(el('p', 'da-lam-chu', saved === 1 ? 'Em đã làm đúng câu này ngay lần đầu.' : saved === 2 ? 'Em đã làm đúng câu này sau khi thử lại.' : 'Lần trước em làm chưa đúng câu này.'));
+      var b = btn('nut phu nho-hon', 'Làm lại câu này');
+      b.addEventListener('click', function () { delete store.q[st.id][i]; save(); fillSlot(st, i, true); refresh(st); });
+      d.appendChild(b); slot.appendChild(d); st.apis[i] = null;
+      return;
+    }
+    var a = makeQ(q, st.num[i], 'luyen', function (ok, tries) {
+      if (!store.q[st.id]) store.q[st.id] = {};
+      store.q[st.id][i] = ok ? (tries > 1 ? 2 : 1) : 0; save(); refresh(st);
+    });
+    st.apis[i] = a; slot.appendChild(a.box);
+  }
+
+  function renderStation(st) {
+    var map = (L.sau || {})[st.id] || [];
+    $$('.thu', st.sec).forEach(function (t) { t.parentNode.removeChild(t); });
+    var list = $('.quiz', st.lt); list.innerHTML = '';
+    list.appendChild(el('div', 'quiz-dau', '<h3>Luyện tập thêm</h3><p>Mấy câu cuối trước khi tổng kết chặng.</p>'));
+    var left = 0; st.slots = []; st.where = []; st.apis = []; st.num = []; st.lac = [];
+    function tim(k) {
+      if (!k) return null;
+      if (typeof k === 'number') return st.content[k - 1] || null;
+      var r = st.content.filter(function (c) { return (c.getAttribute('data-ten') || '').indexOf(k) === 0; })[0] || null;
+      if (!r) st.lac.push(k);
+      return r;
+    }
+    var dich = st.qs.map(function (q, i) { return tim(map[i]); }), thuTu = st.qs.map(function (q, i) { return i; });
+    thuTu.sort(function (a, b) { var x = dich[a] ? st.content.indexOf(dich[a]) : 999, y = dich[b] ? st.content.indexOf(dich[b]) : 999; return x - y || a - b; });
+    thuTu.forEach(function (i, k) { st.num[i] = k + 1; });
+    thuTu.forEach(function (i) {
+      var q = st.qs[i], stepEl = dich[i], host;
+      if (stepEl) { host = $('.thu', stepEl); if (!host) { host = el('div', 'thu', '<h4>Thử ngay</h4>'); stepEl.appendChild(host); } }
+      else { host = list; stepEl = st.lt; left++; }
+      var slot = el('div', 'cho'); host.appendChild(slot);
+      st.slots[i] = slot; st.where[i] = stepEl;
+      fillSlot(st, i);
+    });
+    st.lt.classList.toggle('bo', !left);
+    st.seq = st.content.concat(left ? [st.lt] : [], [st.tk]);
+    tests[st.id] = st;
+  }
+
+  function stat(st) {
+    var s = store.q[st.id] || {}, o = { n: st.qs.length, done: 0, r: 0, first: 0, wrong: [], todo: [] };
+    st.qs.forEach(function (q, i) {
+      var v = s[i];
+      if (v == null) o.todo.push(i);
+      else { o.done++; if (v) { o.r++; if (v === 1) o.first++; } else o.wrong.push(i); }
+    });
+    var tile = o.n ? o.r / o.n : 0;
+    o.sao = o.done < o.n ? 0 : tile >= 0.9 ? 3 : tile >= 0.6 ? 2 : o.r > 0 ? 1 : 0;
+    return o;
+  }
+  function saoHtml(k) { return '<b>' + rep('★', k) + '</b>' + rep('★', 3 - k); }
+
+  function refresh(st) {
+    var s = stat(st);
+    if (s.done === s.n && s.n) store.c[st.id] = { r: s.r, n: s.n }; else delete store.c[st.id];
+    save(); paint();
+    if (st.tkBox._built) renderTK(st);
+  }
+
+  /* ---------- Tổng kết chặng: sao, làm lại câu sai ---------- */
+  function renderTK(st, rebuild) {
+    var box = st.tkBox, s = stat(st);
+    if (rebuild || !box._built) {
+      box.innerHTML = ''; box._built = true; box._redo = 0;
+      box._head = el('div', 'tk-dau'); box._lai = el('div', 'tk-lai'); box._lai.hidden = true;
+      box._head.style.display = 'grid'; box._head.style.gap = '12px';
+      box.appendChild(box._head); box.appendChild(box._lai);
+    }
+    var h = box._head; h.innerHTML = '';
+    h.appendChild(el('h3', '', 'Tổng kết chặng ' + st.n));
+    var hang = el('div', 'nut-hang');
+    if (s.done < s.n) {
+      h.appendChild(el('p', 'tk-chu', 'Em đã làm ' + s.done + '/' + s.n + ' câu, đúng ' + s.r + ' câu. Còn ' + s.todo.length + ' câu chưa làm.'));
+      var t = btn('nut', 'Làm các câu còn lại');
+      t.addEventListener('click', function () { var d = s.todo.slice().sort(function (a, b) { return st.num[a] - st.num[b]; })[0]; go(st, st.seq.indexOf(st.where[d])); });
+      hang.appendChild(t);
+    } else {
+      var sao = el('div', 'tk-sao', saoHtml(s.sao)); sao.setAttribute('role', 'img'); sao.setAttribute('aria-label', s.sao + ' trên 3 sao');
+      h.appendChild(sao);
+      h.appendChild(el('p', 'tk-chu', 'Em làm đúng ' + s.r + '/' + s.n + ' câu, trong đó ' + s.first + ' câu đúng ngay lần đầu.'));
+      h.appendChild(el('p', '', s.sao === 3 ? 'Xuất sắc! Em nắm chắc chặng này rồi.' : s.sao === 2 ? 'Khá tốt. Làm lại mấy câu sai là em sẽ được đủ 3 sao.' : 'Chưa sao cả. Em xem lại các thẻ rồi làm lại câu sai nhé.'));
+    }
+    if (s.wrong.length && !box._redo) {
+      var r = btn(s.done < s.n ? 'nut phu' : 'nut', 'Làm lại ' + s.wrong.length + ' câu sai');
+      r.addEventListener('click', function () { buildRedo(st); renderTK(st); });
+      hang.appendChild(r);
+    }
+    if (s.done) {
+      var x = btn('nut phu', 'Học lại cả chặng'), chac = false;
+      x.addEventListener('click', function () {
+        if (!chac) { chac = true; x.textContent = 'Bấm lần nữa để xoá kết quả chặng này'; return; }
+        store.q[st.id] = {}; save(); renderStation(st); box._built = false; refresh(st); go(st, 0);
+      });
+      hang.appendChild(x);
+    }
+    if (hang.children.length) h.appendChild(hang);
+  }
+  function buildRedo(st) {
+    var box = st.tkBox, s = stat(st);
+    box._lai.innerHTML = ''; box._lai.hidden = false; box._redo = s.wrong.length;
+    box._lai.appendChild(el('h4', '', 'Làm lại các câu sai'));
+    st.redo = [];
+    s.wrong.slice().sort(function (a, b) { return st.num[a] - st.num[b]; }).forEach(function (i) {
+      var a = makeQ(st.qs[i], st.num[i], 'luyen', function (ok) {
+        if (ok) { store.q[st.id][i] = 2; save(); fillSlot(st, i); }
+        box._redo--; refresh(st);
+      });
+      st.redo.push(a); box._lai.appendChild(a.box);
+    });
+  }
+
+  /* ---------- Bài kiểm tra cuối giờ ---------- */
+  function runExam(host) {
+    var qs = shuffle(L.kt || []);
+    host.innerHTML = '';
+    host.appendChild(el('div', 'quiz-dau', '<h3>Bài kiểm tra ' + qs.length + ' câu</h3><p>Làm hết các câu rồi bấm “Nộp bài”. Máy chấm điểm theo thang 10 và chỉ ra phần em cần ôn lại. Ở bài kiểm tra, mỗi câu chỉ được trả lời một lần.</p>'));
+    var list = el('div', 'quiz-ds'), bao = el('div', 'bao'), tong = el('div', 'tong'); bao.hidden = true; tong.hidden = true;
+    var apis = qs.map(function (q, i) { var a = makeQ(q, i + 1, 'thi'); list.appendChild(a.box); return a; });
+    tests.kt = { apis: apis };
+    var nop = btn('nut to', 'Nộp bài'), asked = false;
+    host.appendChild(list); host.appendChild(bao); host.appendChild(el('div', 'nut-hang')).appendChild(nop); host.appendChild(tong);
+    nop.addEventListener('click', function () {
+      var miss = []; apis.forEach(function (a, i) { a.box.classList.remove('thieu'); if (!a.answered()) { miss.push(i + 1); a.box.classList.add('thieu'); } });
+      if (miss.length && !asked) {
+        asked = true; bao.hidden = false;
+        bao.textContent = 'Em còn ' + miss.length + ' câu chưa làm xong: câu ' + miss.join(', ') + '. Làm tiếp, hoặc bấm “Nộp bài” lần nữa nếu em vẫn muốn nộp.';
+        apis[miss[0] - 1].box.scrollIntoView({ block: 'center' });
+        return;
+      }
+      bao.hidden = true; nop.parentNode.hidden = true;
+      var r = 0, weak = {};
+      apis.forEach(function (a) { a.grade(); if (a.right) r++; else if (a.q.c) weak[a.q.c] = (weak[a.q.c] || 0) + 1; });
+      var score = r / qs.length * 10;
+      store.kt = { best: Math.max(score, store.kt ? store.kt.best : 0), last: score }; save(); paint();
+      var msg = score >= 8 ? 'Rất tốt! Em đã nắm vững kiến thức học kì 1.'
+        : score >= 5 ? 'Đạt yêu cầu. Ôn thêm các chặng dưới đây để điểm cao hơn.'
+        : 'Em cần ôn lại. Hãy học lại các chặng dưới đây rồi làm lại bài kiểm tra.';
+      tong.hidden = false; tong.innerHTML = '';
+      tong.appendChild(el('div', 'diem-do', fmt10(score)));
+      tong.appendChild(el('p', '', 'Em làm đúng ' + r + '/' + qs.length + ' câu. ' + msg));
+      var ks = Object.keys(weak).sort();
+      if (ks.length) {
+        var ul = el('ul');
+        ks.forEach(function (k) {
+          var s = byId['c' + k]; if (!s) return;
+          ul.appendChild(el('li', '', '<a href="#chang-' + k + '">Ôn lại chặng ' + k + ': ' + s.title + '</a> (sai ' + weak[k] + ' câu)'));
+        });
+        tong.appendChild(ul);
+      }
+      var hang = el('div', 'nut-hang'), again = btn('nut phu', 'Làm lại bài kiểm tra');
+      again.addEventListener('click', function () { runExam(host); host.scrollIntoView({ block: 'start' }); });
+      hang.appendChild(again); tong.appendChild(hang);
+      tong.scrollIntoView({ block: 'center' });
+    });
+  }
+
+  /* ---------- Máy ra đề (luyện vô hạn) ---------- */
+  function runGens(host) {
+    var ids = (host.getAttribute('data-gens') || '').split(',').map(function (s) { return s.trim(); });
+    var gens = (L.gens || []).filter(function (g) { return ids.indexOf(g.id) >= 0; });
+    if (!gens.length) { host.hidden = true; return; }
+    var cur = gens[0], item = null, streak = 0, total = 0, answered = false;
+    host.innerHTML = '';
+    host.appendChild(el('h3', '', 'Máy ra đề: luyện bao nhiêu câu cũng được'));
+    host.appendChild(el('p', 'mo-ta', 'Mỗi lần bấm “Câu khác” là một đề mới với số mới. Máy chấm và giải từng bước.'));
+    var loai = el('div', 'loai'); host.appendChild(loai);
+    var de = el('div', 'de'), than = el('div', 'dien'), kq = el('div', 'kq'), dem = el('div', 'dem');
+    de.setAttribute('aria-live', 'polite'); kq.hidden = true; kq.setAttribute('role', 'status');
+    host.appendChild(de); host.appendChild(than); host.appendChild(kq); host.appendChild(dem);
+    gens.forEach(function (g) {
+      var b = btn('', g.ten); b.setAttribute('aria-pressed', String(g === cur));
+      b.addEventListener('click', function () { cur = g; $$('button', loai).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); next(); });
+      loai.appendChild(b);
+    });
+    function count() { dem.innerHTML = 'Đúng liên tiếp: <b>' + streak + '</b> câu. Tổng số câu đúng: <b>' + total + '</b>.'; }
+    function done(ok) {
+      if (answered) return; answered = true;
+      if (ok) { streak++; total++; } else streak = 0;
+      kq.hidden = false; kq.className = 'kq' + (ok ? ' ok' : '');
+      kq.innerHTML = '<strong>' + (ok ? pick(KHEN) : 'Chưa đúng.') + '</strong>' + (ok ? '' : ' Đáp án đúng: <b>' + (item.opts ? item.opts[item.ok] : String(item.ans).replace('-', '−')) + '</b>.') + '<div class="vi-sao">' + item.why + '</div>';
+      $$('input,button.lua,button.cham', than).forEach(function (x) { x.disabled = true; });
+      var nx = btn('nut', 'Câu khác'); nx.addEventListener('click', next); than.appendChild(nx);
+      count();
+    }
+    function next() {
+      item = cur.make(); answered = false; kq.hidden = true; than.innerHTML = '';
+      de.innerHTML = item.q;
+      if (item.opts) {
+        item.opts.forEach(function (o, i) { var b = btn('lua', '<span>' + o + '</span>'); b.addEventListener('click', function () { b.classList.add(i === item.ok ? 'la-dung' : 'la-sai'); done(i === item.ok); }); than.appendChild(b); });
+      } else {
+        var inp = el('input'); inp.type = 'text'; inp.id = 'may' + (++uid); inp.autocomplete = 'off'; inp.setAttribute('inputmode', 'text'); inp.placeholder = 'Gõ số'; inp.setAttribute('aria-label', 'Câu trả lời');
+        var ck = btn('nut cham', 'Kiểm tra');
+        var chk = function () { if (inp.value.trim() === '') return; done(normNum(inp.value) === normNum(item.ans)); };
+        ck.addEventListener('click', chk); inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); if (!answered) chk(); } });
+        than.appendChild(inp); if (item.unit) than.appendChild(el('span', '', item.unit)); than.appendChild(ck);
+      }
+    }
+    next(); count();
+  }
+
+  /* ---------- Đồ dùng trực quan dùng chung ---------- */
+  var TQ = {};
+  function tuVung(host, canHinh) {
+    return $$('button.o[data-say]', host.closest('section')).map(function (b) {
+      var h = $('.hinh', b), sv = $('svg', b);
+      return { h: h ? h.textContent : '', svg: sv ? sv.outerHTML : '', a: $('b', b).textContent, v: b.lastElementChild.textContent, say: b.getAttribute('data-say') };
+    }).filter(function (c) { return !canHinh || c.h; });
+  }
+  // Thẻ lật: nhớ lại rồi lật; thẻ chưa thuộc sẽ quay lại
+  TQ['the-lat'] = function (host) {
+    var bo = host.getAttribute('data-bo') || 'tu-vung', tv = bo === 'tu-vung', cards;
+    cards = tv ? tuVung(host) : bo === 'vb' ? $$('.vb').map(function (c) { var hh = $('.vb-hinh', c), tg = $('.tg', c); return { a: $('h4', c).textContent, v: tg ? tg.textContent : '', h: hh ? hh.textContent : '', svg: '' }; })
+      : ((L.the || {})[bo] || []).map(function (c) { return { a: c[0], v: c[1], h: c[2] || '', svg: '' }; });
+    if (cards.length < 2) { host.hidden = true; return; }
+    var nguoc = false, queue = [], known = 0, cur = null, flipped = false;
+    host.appendChild(el('h3', '', host.getAttribute('data-ten') || 'Thẻ lật'));
+    host.appendChild(el('p', 'mo-ta', 'Nhìn mặt trước, tự nhớ lại, rồi bấm vào thẻ để lật. Thẻ nào chưa thuộc sẽ quay lại sau.'));
+    if (tv) host.appendChild(khuc(['Tiếng Anh sang tiếng Việt', 'Tiếng Việt sang tiếng Anh'], 0, function (i) { nguoc = i === 1; start(); }));
+    var card = btn('tl-the', ''), row = el('div', 'nut-hang ba'), nghe = btn('nut phu', 'Nghe'), chua = btn('nut phu', 'Chưa thuộc'), roi = btn('nut', 'Thuộc rồi'), dem = el('p', 'dem', '');
+    card.setAttribute('aria-live', 'polite');
+    if (tv && U.coLoa) row.appendChild(nghe);
+    row.appendChild(chua); row.appendChild(roi);
+    host.appendChild(card); host.appendChild(row); host.appendChild(dem);
+    function pic(c) { return c.svg ? c.svg : (c.h ? '<span class="hinh" aria-hidden="true">' + c.h + '</span>' : ''); }
+    function face(vua) {
+      if (!cur) {
+        card.className = 'tl-the lat'; card.innerHTML = '<b>Em đã thuộc cả ' + cards.length + ' thẻ!</b><span>Bấm vào đây để học lại từ đầu.</span>';
+        chua.disabled = roi.disabled = nghe.disabled = true; dem.textContent = ''; return;
+      }
+      var matA = flipped ? nguoc : !nguoc;
+      card.className = 'tl-the' + (flipped ? ' lat' : '') + (vua ? ' vua-lat' : '');
+      if (tv) card.innerHTML = matA ? '<b>' + cur.a + '</b><span>' + (flipped ? '' : 'Từ này nghĩa là gì? Bấm để lật.') + '</span>' : pic(cur) + '<b>' + cur.v + '</b><span>' + (flipped ? '' : 'Tiếng Anh nói thế nào? Bấm để lật.') + '</span>';
+      else card.innerHTML = flipped ? '<b class="dai">' + cur.v + '</b>' : pic(cur) + '<b>' + cur.a + '</b><span>' + (bo === 'vb' ? 'Của ai? Thuộc thể loại gì? Bấm để lật.' : 'Bấm để lật.') + '</span>';
+      chua.disabled = roi.disabled = !flipped; nghe.disabled = false;
+      dem.innerHTML = 'Còn <b>' + (queue.length + 1) + '</b> thẻ. Đã thuộc <b>' + known + '</b> thẻ.';
+    }
+    function next() { cur = queue.shift() || null; flipped = false; face(); }
+    function start() { queue = shuffle(cards); known = 0; next(); }
+    card.addEventListener('click', function () {
+      if (!cur) { start(); return; }
+      flipped = !flipped; face(true);
+      if (tv && flipped && nguoc) say(cur.say);
+    });
+    nghe.addEventListener('click', function () { if (cur) say(cur.say); });
+    chua.addEventListener('click', function () { queue.push(cur); next(); });
+    roi.addEventListener('click', function () { known++; next(); });
+    start();
+  };
+  // Nghe và chọn: chỉ hiện khi máy có giọng đọc
+  TQ['nghe-chon'] = function (host) {
+    var words = tuVung(host, true);
+    if (!U.coLoa || words.length < 4) { host.hidden = true; return; }
+    var target = null, done = false, streak = 0;
+    host.appendChild(el('h3', '', 'Nghe và chọn hình đúng'));
+    host.appendChild(el('p', 'mo-ta', 'Bấm “Nghe từ”, rồi bấm vào hình đúng với từ em nghe được.'));
+    var nghe = btn('nut to', 'Nghe từ'), grid = el('div', 'luoi'), kq = el('div', 'kq'), dem = el('p', 'dem', '');
+    kq.hidden = true; kq.setAttribute('role', 'status');
+    host.appendChild(el('div', 'nut-hang')).appendChild(nghe); host.appendChild(grid); host.appendChild(kq); host.appendChild(dem);
+    function next() {
+      done = false; kq.hidden = true; grid.innerHTML = '';
+      var four = shuffle(words).slice(0, 4); target = four[0];
+      shuffle(four).forEach(function (w) {
+        var b = btn('o khong-loa', '<span class="hinh" aria-hidden="true">' + w.h + '</span><span>' + w.v + '</span>');
+        b.addEventListener('click', function () {
+          if (done) return;
+          if (w === target) {
+            done = true; streak++; b.style.borderColor = 'var(--dung)'; b.style.background = 'var(--dung-nen)';
+            kq.hidden = false; kq.className = 'kq ok'; kq.innerHTML = '<strong>Đúng rồi!</strong> ' + target.a + ' nghĩa là ' + target.v + '. ';
+            var nx = btn('nut nho-hon', 'Từ khác'); nx.addEventListener('click', next); kq.appendChild(nx);
+          } else {
+            streak = 0; b.disabled = true; b.style.borderColor = 'var(--do)'; b.style.background = 'var(--sai-nen)';
+            kq.hidden = false; kq.className = 'kq'; kq.innerHTML = '<strong>Chưa đúng.</strong> Bấm “Nghe từ” để nghe lại rồi chọn hình khác.';
+          }
+          dem.innerHTML = 'Đúng liên tiếp: <b>' + streak + '</b> từ.';
+        });
+        grid.appendChild(b);
+      });
+      dem.innerHTML = 'Đúng liên tiếp: <b>' + streak + '</b> từ.';
+    }
+    nghe.addEventListener('click', function () { if (target) say(target.say); });
+    next();
+  };
+  // Xếp thẻ vào rổ: mỗi lần một thẻ, thẻ sai sẽ quay lại
+  TQ['phan-loai'] = function (host) {
+    var d = (L.pl || {})[host.getAttribute('data-bo')];
+    if (!d) { host.hidden = true; return; }
+    host.appendChild(el('h3', '', d.ten));
+    host.appendChild(el('p', 'mo-ta', d.de));
+    var bar = el('div', 'pl-tien', '<i></i>'), card = el('div', 'pl-the', ''), ro = el('div', 'pl-ro'), kq = el('div', 'kq'), dem = el('p', 'dem', '');
+    card.setAttribute('aria-live', 'polite'); kq.hidden = true; kq.setAttribute('role', 'status');
+    var queue = [], total = 0, ok = 0, miss = 0, cur = null, busy = false, timer = null;
+    var again = btn('nut phu nho-hon', 'Chơi lại');
+    d.cats.forEach(function (c, i) { var b = btn('', c); b.addEventListener('click', function () { choose(i); }); ro.appendChild(b); });
+    host.appendChild(bar); host.appendChild(card); host.appendChild(ro); host.appendChild(kq); host.appendChild(dem); host.appendChild(again);
+    function lockRo(v) { $$('button', ro).forEach(function (b) { b.disabled = v; }); }
+    function prog() { bar.firstChild.style.width = (total ? ok / total * 100 : 0) + '%'; dem.innerHTML = 'Đã xếp đúng <b>' + ok + '</b>/' + total + ' thẻ.'; }
+    function next() {
+      clearTimeout(timer); busy = false; kq.hidden = true; cur = queue.shift() || null;
+      if (!cur) {
+        card.className = 'pl-the ok'; card.innerHTML = 'Xong! Em đã xếp đúng cả ' + total + ' thẻ' + (miss ? ', sai ' + miss + ' lần.' : ', không sai lần nào.');
+        lockRo(true); again.hidden = false; prog(); return;
+      }
+      card.className = 'pl-the'; card.innerHTML = cur[0]; lockRo(false); again.hidden = true; prog();
+    }
+    function choose(i) {
+      if (busy || !cur) return; busy = true; lockRo(true);
+      if (i === cur[1]) { ok++; card.className = 'pl-the ok'; prog(); timer = setTimeout(next, 550); }
+      else {
+        miss++; queue.push(cur); card.className = 'pl-the ko';
+        kq.hidden = false; kq.innerHTML = '<strong>Chưa đúng.</strong> Thẻ này thuộc rổ <b>' + d.cats[cur[1]] + '</b>.' + (cur[2] ? ' ' + cur[2] : '') + ' Thẻ sẽ quay lại sau. ';
+        var t = btn('nut nho-hon', 'Thẻ tiếp theo'); t.addEventListener('click', next); kq.appendChild(t);
+      }
+    }
+    function start() { queue = shuffle(d.items); total = queue.length; ok = 0; miss = 0; next(); }
+    again.addEventListener('click', start);
+    host._tq = { cur: function () { return cur; }, choose: choose, next: next };
+    start();
+  };
+
+  function initTQ() {
+    $$('.tq[data-tq]').forEach(function (h) {
+      var name = h.getAttribute('data-tq'), f = (L.tq || {})[name] || TQ[name];
+      if (!f) { h.hidden = true; return; }
+      try { f(h, U); } catch (e) { h.hidden = true; if (window.console) console.error('Đồ dùng ' + name + ': ' + e.message); }
+    });
+  }
+
+  /* ---------- Bảng: trên điện thoại xếp thành thẻ dọc ---------- */
+  function xepBang() {
+    $$('table.bs').forEach(function (t) {
+      if (t.classList.contains('gon') || t.classList.contains('giu')) return;
+      var rows = $$('tr', t), head = rows[0];
+      if (!head || !$('th', head)) return;
+      head.classList.add('dau');
+      var ths = $$('th', head);
+      if (ths.length === 1) { t.classList.add('xep-o'); return; }
+      t.classList.add('xep');
+      var names = ths.map(function (th) { return th.textContent.trim(); });
+      rows.slice(1).forEach(function (r) {
+        var col = 0;
+        [].forEach.call(r.children, function (td) { if (names[col]) td.setAttribute('data-th', names[col]); col += td.colSpan || 1; });
+      });
+    });
+  }
+
+  /* ---------- Điều hướng: ở nhà, học từng thẻ, xem cả trang ---------- */
+  var mode = store.mode === 'cuon' ? 'cuon' : 'the';
+  var cur = { st: null, b: 0 }, nudged = '', toastT = null;
+  var elChang = $('#t-chang'), elTen = $('#t-ten'), elVach = $('#vach'), elLui = $('#lui'), elToi = $('#toi'), elViTri = $('#vi-tri'), elNghe = $('#nghe');
+
+  function setHash(h) { try { if (location.hash !== '#' + h) location.hash = h; } catch (e) {} }
+  function toast(msg) {
+    var t = $('.bao-nho'); if (!t) { t = el('div', 'bao-nho'); t.setAttribute('role', 'status'); B.appendChild(t); }
+    t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { t.hidden = true; }, 4200);
+  }
+  function hideToast() { var t = $('.bao-nho'); if (t) t.hidden = true; }
+  function idx(st) { return stations.indexOf(st); }
+
+  function go(st, b) {
+    if (!st) { home(); return; }
+    if (mode !== 'the') { st.sec.scrollIntoView(); return; }
+    b = Math.max(0, Math.min(b || 0, st.seq.length - 1));
+    dungDoc(); hideToast();
+    cur.st = st; cur.b = b;
+    B.classList.remove('o-nha', 'mo-ben'); B.classList.add('o-the');
+    stations.forEach(function (s) { s.sec.classList.toggle('dang', s === st); (s.seq || []).forEach(function (e) { e.classList.remove('dang'); }); });
+    st.seq[b].classList.add('dang');
+    st.sec.classList.toggle('dau-chang', b === 0);
+    if (!st.kt && st.seq[b] === st.tk) renderTK(st, true);
+    store.pos = { c: st.id, b: b }; save();
+    paint();
+    setHash('buoc-' + st.id + '-' + (b + 1));
+    window.scrollTo(0, 0);
+  }
+  function home() {
+    dungDoc(); hideToast();
+    cur.st = null;
+    B.classList.remove('o-the', 'mo-ben'); B.classList.add('o-nha');
+    paint(); setHash('nha'); window.scrollTo(0, 0);
+  }
+  function chuaLam() {
+    var st = cur.st; if (!st || st.kt) return [];
+    var e = st.seq[cur.b];
+    return (st.apis || []).filter(function (a, i) { return a && !a.done && st.where[i] === e; });
+  }
+  function next() {
+    var st = cur.st; if (!st) return;
+    var key = st.id + '-' + cur.b, cl = chuaLam();
+    if (cl.length && nudged !== key) {
+      nudged = key; cl[0].box.classList.add('thieu'); cl[0].box.scrollIntoView({ block: 'center' });
+      toast('Em còn ' + cl.length + ' câu chưa làm ở thẻ này. Làm thử nhé, hoặc bấm nút lần nữa để đi tiếp.');
+      return;
+    }
+    if (cur.b < st.seq.length - 1) go(st, cur.b + 1);
+    else { var n = stations[idx(st) + 1]; if (n) go(n, 0); else home(); }
+  }
+  function prev() {
+    var st = cur.st; if (!st) return;
+    if (cur.b > 0) go(st, cur.b - 1);
+    else { var p = stations[idx(st) - 1]; if (p) go(p, p.seq.length - 1); else home(); }
+  }
+  function route() {
+    if (mode !== 'the') return;
+    var h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
+    var m = /^buoc-(c\d+|kt)-(\d+)$/.exec(h);
+    if (m && byId[m[1]]) { if (!(cur.st === byId[m[1]] && cur.b === m[2] - 1 && B.classList.contains('o-the'))) go(byId[m[1]], m[2] - 1); }
+    else if ((m = /^chang-(\d+)$/.exec(h)) && byId['c' + m[1]]) go(byId['c' + m[1]], 0);
+    else if (h === 'kiem-tra' && byId.kt) go(byId.kt, 0);
+    else if (!B.classList.contains('o-nha')) home();
+  }
+  function setMode(m) {
+    var at = cur.st;
+    mode = m; store.mode = m; save(); dungDoc();
+    B.classList.toggle('che-the', m === 'the'); B.classList.toggle('che-cuon', m === 'cuon');
+    B.classList.remove('mo-ben');
+    if (m === 'cuon') {
+      B.classList.remove('o-the'); B.classList.add('o-nha');
+      stations.forEach(function (s) { if (!s.kt && s.tkBox) renderTK(s, true); });
+      paint();
+      if (at) at.sec.scrollIntoView(); else window.scrollTo(0, 0);
+    } else home();
+    nhanCheDo();
+  }
+  function nhanCheDo() { var b = $('#che-do'); if (b) b.textContent = mode === 'the' ? 'Xem cả trang' : 'Học từng thẻ'; }
+
+  /* ---------- Vẽ lại các chỗ hiện tiến độ ---------- */
+  function paint() {
+    var doneN = 0, all = 0;
+    stations.forEach(function (st) {
+      var a = $('.lo-trinh a[data-id="' + st.id + '"]'), v = $('.vach60 a[data-id="' + st.id + '"]'), phu = a ? $('.lt-phu', a) : null, xong = false, txt;
+      if (st.kt) {
+        xong = !!store.kt; txt = xong ? 'Điểm cao nhất: ' + fmt10(store.kt.best) : a.getAttribute('data-phut') + ' phút';
+        if (phu) phu.textContent = txt;
+      } else {
+        all++;
+        var s = stat(st), cu = store.c[st.id];
+        xong = s.n > 0 && s.done === s.n;
+        if (xong) doneN++;
+        if (phu) {
+          if (xong) phu.innerHTML = '<span class="sao">' + saoHtml(s.sao) + '</span> đúng ' + s.r + '/' + s.n + ' câu';
+          else if (s.done) phu.textContent = 'đang học: làm ' + s.done + '/' + s.n + ' câu';
+          else if (cu) phu.textContent = 'lần trước: đúng ' + cu.r + '/' + cu.n + ' câu';
+          else phu.textContent = a.getAttribute('data-phut') + ' phút';
+        }
+      }
+      if (a) { a.classList.toggle('xong', xong); a.classList.toggle('dang', cur.st === st && B.classList.contains('o-the')); }
+      if (v) v.classList.toggle('xong', xong);
+    });
+    var d = $('#diem-kt'), t = $('#tien-do'), bd = $('#bat-dau');
+    if (d) d.innerHTML = store.kt ? fmt10(store.kt.best) + '<small>điểm</small>' : '?<small>điểm</small>';
+    if (t) t.textContent = 'Em đã xong ' + doneN + '/' + all + ' chặng.';
+    var p = store.pos && byId[store.pos.c];
+    if (bd) bd.textContent = p ? (p.kt ? 'Học tiếp: bài kiểm tra' : 'Học tiếp chặng ' + p.n) : 'Bắt đầu học';
+    paintBar();
+  }
+  function paintBar() {
+    var st = cur.st;
+    if (mode === 'cuon') { elChang.textContent = 'Đang xem cả trang'; if (!elTen.textContent) elTen.textContent = L.ten || ''; return; }
+    if (!st) return;
+    elChang.textContent = st.kt ? 'Phần cuối' : 'Chặng ' + st.n + ' trên ' + (stations.length - 1);
+    elTen.textContent = st.title;
+    elVach.innerHTML = '';
+    st.seq.forEach(function (e, i) { elVach.appendChild(el('i', i < cur.b ? 'qua' : i === cur.b ? 'dang' : '')); });
+    var p = stations[idx(st) - 1], n = stations[idx(st) + 1], cuoi = cur.b === st.seq.length - 1;
+    elLui.textContent = cur.b > 0 ? 'Trước' : p ? 'Chặng trước' : 'Về lộ trình';
+    elToi.textContent = !cuoi ? (!st.kt && st.seq[cur.b + 1] === st.tk ? 'Tổng kết chặng' : 'Tiếp') : n ? (n.kt ? 'Làm bài kiểm tra' : 'Sang chặng ' + n.n) : 'Về lộ trình';
+    var coDoc = B.classList.contains('co-doc') && !st.kt && st.seq[cur.b] !== st.tk;
+    elNghe.hidden = !coDoc; elViTri.hidden = coDoc;
+    elViTri.textContent = 'Thẻ ' + (cur.b + 1) + '/' + st.seq.length;
+    if (coDoc) elNghe.innerHTML = (dangDoc ? 'Dừng đọc' : 'Nghe đọc') + '<small>thẻ ' + (cur.b + 1) + '/' + st.seq.length + '</small>';
+  }
+
+  /* ---------- Đồng hồ 60 phút, cỡ chữ ---------- */
+  function clock() {
+    var bs = $$('.dong-ho'); if (!bs.length) return;
+    var left = 3600, endAt = 0, timer = null;
+    function each(f) { bs.forEach(f); }
+    function show() { var m = Math.floor(left / 60), s = left % 60, t = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s; each(function (b) { b.textContent = b.getAttribute('data-truoc') + t; }); }
+    function label(t) { each(function (b) { b.setAttribute('aria-label', t); }); }
+    function tick() {
+      left = Math.max(0, Math.round((endAt - Date.now()) / 1000)); show();
+      if (left === 0) { clearInterval(timer); timer = null; each(function (b) { b.classList.remove('chay'); b.classList.add('het'); b.textContent = 'Hết giờ'; }); label('Đã hết 60 phút. Bấm để đặt lại đồng hồ.'); }
+    }
+    each(function (b) {
+      b.setAttribute('data-truoc', b.closest('.cong-cu') ? 'Đồng hồ ' : '');
+      b.addEventListener('click', function () {
+        if (b.classList.contains('het')) { each(function (x) { x.classList.remove('het'); }); left = 3600; show(); label('Đồng hồ 60 phút. Bấm để bắt đầu.'); return; }
+        if (timer) { clearInterval(timer); timer = null; each(function (x) { x.classList.remove('chay'); }); label('Đồng hồ đang dừng. Bấm để chạy tiếp.'); }
+        else { endAt = Date.now() + left * 1000; timer = setInterval(tick, 500); each(function (x) { x.classList.add('chay'); }); label('Đồng hồ đang chạy. Bấm để tạm dừng.'); }
+      });
+    });
+    show();
+  }
+  function coChu() {
+    var b = $('#co-chu'); if (!b) return;
+    var ten = ['vừa', 'lớn', 'rất lớn'];
+    function ap() { H.classList.remove('co-1', 'co-2'); if (store.co) H.classList.add('co-' + store.co); b.textContent = 'Cỡ chữ: ' + ten[store.co || 0]; }
+    b.addEventListener('click', function () { store.co = ((store.co || 0) + 1) % 3; save(); ap(); });
+    ap();
+  }
+
+  /* ---------- Nghe đọc thẻ bằng giọng tiếng Việt của máy (nếu có) ---------- */
+  var dangDoc = false;
+  function dungDoc() { if (!dangDoc) return; dangDoc = false; try { speechSynthesis.cancel(); } catch (e) {} }
+  function chuCuaThe(e) {
+    var c = e.cloneNode(true);
+    $$('svg,.thu,.tq,.may,.quiz,button.goi-y,.goi-y-nd,script,style', c).forEach(function (x) { x.parentNode.removeChild(x); });
+    $$('sup', c).forEach(function (x) { x.textContent = ' mũ ' + x.textContent + ' '; });
+    $$('li,p,h3,h4,td,th,div', c).forEach(function (x) { x.appendChild(D.createTextNode('. ')); });
+    return c.textContent.replace(/⋮/g, ' chia hết cho ').replace(/∈/g, ' thuộc ').replace(/∉/g, ' không thuộc ').replace(/≤/g, ' nhỏ hơn hoặc bằng ').replace(/≥/g, ' lớn hơn hoặc bằng ')
+      .replace(/\(−(\d)/g, '(âm $1').replace(/(^|[\s=])−(\d)/g, '$1âm $2').replace(/ − /g, ' trừ ').replace(/ · /g, ' nhân ').replace(/ : /g, ' chia ').replace(/ \+ /g, ' cộng ').replace(/ = /g, ' bằng ')
+      .replace(/</g, ' nhỏ hơn ').replace(/>/g, ' lớn hơn ').replace(/→/g, ' thành ').replace(/[{}]/g, ' ').replace(/(\s*\.\s*)+/g, '. ').replace(/\s+/g, ' ').trim();
+  }
+  function docThe() {
+    if (dangDoc) { dungDoc(); paintBar(); return; }
+    var st = cur.st; if (!st) return;
+    var v = giong(/^vi/i), parts = chuCuaThe(st.seq[cur.b]).match(/[^.!?]+[.!?]*/g) || [];
+    if (!parts.length) return;
+    dangDoc = true; paintBar();
+    try {
+      speechSynthesis.cancel();
+      parts.forEach(function (p, i) {
+        var u = new SpeechSynthesisUtterance(p.trim()); u.lang = v ? v.lang : 'vi-VN'; if (v) u.voice = v; u.rate = 0.9;
+        if (i === parts.length - 1) u.onend = function () { dangDoc = false; paintBar(); };
+        speechSynthesis.speak(u);
+      });
+    } catch (e) { dangDoc = false; paintBar(); }
+  }
+  function initGiong() {
+    if (!coGiong) return;
+    if ($('[data-say]')) { B.classList.add('co-loa'); U.coLoa = true; }
+    D.addEventListener('click', function (e) { var t = e.target.closest ? e.target.closest('[data-say]') : null; if (t) say(t.getAttribute('data-say')); });
+    if (L.id === 'anh6') return;
+    function xet() { if (giong(/^vi/i) && !B.classList.contains('co-doc')) { B.classList.add('co-doc'); paintBar(); } }
+    try { speechSynthesis.getVoices(); speechSynthesis.addEventListener('voiceschanged', xet); } catch (e) {}
+    xet();
+  }
+
+  /* ---------- Sự kiện ---------- */
+  function wire() {
+    elLui.addEventListener('click', prev);
+    elToi.addEventListener('click', next);
+    elNghe.addEventListener('click', docThe);
+    $('#mo-ben').addEventListener('click', function () { B.classList.add('mo-ben'); });
+    $('.ben-dong').addEventListener('click', function () { B.classList.remove('mo-ben'); });
+    $('#man').addEventListener('click', function () { B.classList.remove('mo-ben'); });
+    $('#che-do').addEventListener('click', function () { setMode(mode === 'the' ? 'cuon' : 'the'); });
+    $('#bat-dau').addEventListener('click', function (e) {
+      if (mode !== 'the') return;
+      e.preventDefault();
+      var p = store.pos && byId[store.pos.c];
+      if (p) go(p, store.pos.b); else go(stations[0], 0);
+    });
+    D.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if (!a || a.id === 'bat-dau') return;
+      var h = a.getAttribute('href').slice(1), m;
+      if (mode !== 'the') { B.classList.remove('mo-ben'); return; }
+      if ((m = /^chang-(\d+)$/.exec(h)) && byId['c' + m[1]]) { e.preventDefault(); go(byId['c' + m[1]], 0); }
+      else if (h === 'kiem-tra' && byId.kt) { e.preventDefault(); go(byId.kt, 0); }
+      else if (h === 'nha') { e.preventDefault(); home(); }
+    });
+    D.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { B.classList.remove('mo-ben'); return; }
+      if (mode !== 'the' || !cur.st || e.altKey || e.ctrlKey || e.metaKey) return;
+      var t = e.target, tag = t && t.tagName;
+      if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); next(); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); prev(); }
+    });
+    window.addEventListener('hashchange', route);
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        if (mode !== 'cuon') return;
+        es.forEach(function (e) { if (e.isIntersecting) { var s = stations.filter(function (x) { return x.sec === e.target; })[0]; if (s) elTen.textContent = (s.kt ? '' : 'Chặng ' + s.n + ': ') + s.title; } });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      stations.forEach(function (s) { io.observe(s.sec); });
+    }
+  }
+
+  /* ---------- Khởi động ---------- */
+  try {
+    initGiong();
+    initTQ();
+    $$('.may[data-gens]').forEach(runGens);
+    xepBang();
+    buildModel();
+    stations.forEach(function (st) { if (!st.kt) renderStation(st); });
+    var kt = $('#bai-kt'); if (kt) runExam(kt);
+    wire(); clock(); coChu();
+    B.classList.add(mode === 'the' ? 'che-the' : 'che-cuon', 'o-nha');
+    if (mode === 'cuon') { B.classList.remove('che-the'); stations.forEach(function (s) { if (!s.kt) renderTK(s, true); }); }
+    nhanCheDo();
+    paint();
+    route();
+  } catch (err) {
+    B.classList.remove('che-the', 'o-nha', 'o-the');
+    if (window.console) console.error(err);
+  }
+  window.__lop6 = { tests: tests, stations: stations, go: go, home: home, next: next, prev: prev, setMode: function (m) { setMode(m); }, store: function () { return store; }, cur: cur };
+})();
+
+</script>
+</body>
+</html>

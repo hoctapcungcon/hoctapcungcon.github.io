@@ -1,0 +1,2239 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lịch sử và Địa lí 6 học kì 1 trong 60 phút</title>
+<meta name="claude:search" content="Trang ôn tập Lịch sử và Địa lí lớp 6 học kì 1 theo sách Kết nối tri thức với cuộc sống, gồm 7 chặng trong 60 phút: bốn chặng Lịch sử về tư liệu và thời gian, xã hội nguyên thuỷ, các quốc gia cổ đại, Đông Nam Á, và ba chặng Địa lí về bản đồ, Trái Đất trong hệ Mặt Trời, cấu tạo Trái Đất và địa hình. Học sinh xem sơ đồ, bảng so sánh, làm trắc nghiệm, ghép cặp, sắp xếp, điền số được chấm ngay và làm bài kiểm tra cuối chấm thang 10. Còn gọi là bài giảng tương tác, đề cương ôn thi học kì 1.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
+<style>
+/* Lớp học: vở ô li, mực tím, bảng xanh phấn trắng, giấy nhớ vàng, bút đỏ chấm bài.
+   Bố cục: học từng thẻ. Điện thoại: một cột, nút Trước/Tiếp sát đáy. Màn hình rộng: cột lộ trình bên trái. */
+:root{
+  --giay:#F4F6FB; --mat:#fff; --muc:#2C2A72; --chu:#22223A; --mo:#55577A; --ke:#D9DEF2; --le:#F2A3B3;
+  --bang:#1E4A3B; --go:#A8744B; --phan:#F7F5E6; --phan-vang:#FFE27A;
+  --do:#CF2338; --dung:#157F4B; --dung-nen:#E1F5E9; --sai-nen:#FDE8EB; --nho:#FFE98A; --sao:#E2A100;
+  --accent:#1B5FD0; --accent-nen:#E6EEFC; --ben:304px;
+  --tay:"Patrick Hand","Mali","Comic Sans MS","Trebuchet MS",sans-serif;
+  --than:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+[hidden]{display:none!important}
+html{font-size:100%;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+html.co-1{font-size:112.5%}
+html.co-2{font-size:125%}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--giay);color:var(--chu);font:400 1.0625rem/1.6 var(--than)}
+h1,h2,h3,h4,p{margin:0}
+h1,h2,h3{text-wrap:balance;line-height:1.15}
+h1,h2{font-family:var(--tay);font-weight:400;color:var(--muc)}
+a{color:var(--accent)}
+button,input,select{font:inherit;color:inherit}
+button{cursor:pointer;touch-action:manipulation}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+svg{max-width:100%;height:auto;display:block}
+svg text{font-family:var(--than)}
+sup{font-size:.7em;line-height:0}
+.khung{max-width:860px;margin-inline:auto;padding-inline:18px}
+.an{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+
+/* ---------- Khung ứng dụng ---------- */
+.app{display:flex;flex-direction:column}
+.chinh{order:1;min-width:0}
+.ben{order:2}
+.chan{order:3}
+.man{display:none}
+@media(min-width:1100px){
+  .app{display:grid;grid-template-columns:var(--ben) minmax(0,1fr);grid-template-areas:"ben chinh" "ben chan";align-items:start}
+  .chinh{grid-area:chinh}.chan{grid-area:chan}
+  .ben{grid-area:ben;position:sticky;top:0;max-height:100vh;overflow:auto;border-right:2px solid var(--ke);min-height:100vh}
+  .nut-ben,.ben-dong{display:none!important}
+}
+@media(max-width:1099.98px){
+  .ben{position:fixed;top:0;bottom:0;left:0;width:min(88vw,340px);transform:translateX(-105%);transition:transform .2s;z-index:60;overflow:auto;box-shadow:6px 0 0 rgba(44,42,114,.12)}
+  .mo-ben .ben{transform:none}
+  .mo-ben .man{display:block;position:fixed;inset:0;background:rgba(34,34,58,.45);z-index:55}
+  .che-the.o-nha .ben{position:static;transform:none;width:auto;box-shadow:none;overflow:visible}
+  .che-the.o-nha .ben-dong{display:none}
+}
+/* trạng thái: ở nhà / đang học thẻ / xem cả trang */
+.che-the.o-nha main,.che-the.o-nha .thanh,.che-the.o-nha .day{display:none}
+.che-the.o-the .mo-dau,.che-the.o-the .chan{display:none}
+.che-the section.chang{display:none}
+.che-the section.chang.dang{display:block}
+.che-the .buoc-the{display:none}
+.che-the .buoc-the.dang{display:grid}
+.che-the .chang-dau{display:none}
+.che-the .dau-chang .chang-dau{display:grid}
+.che-the.o-the main{padding-bottom:104px}
+.che-cuon .day,.che-cuon .vach{display:none}
+.buoc-the.bo{display:none!important}
+
+/* ---------- Cột lộ trình ---------- */
+.ben{background:#fff}
+.ben-trong{padding:16px 14px 22px;display:grid;gap:14px}
+.ben-dau{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.ben-mon{font:400 1.7rem/1.1 var(--tay);color:var(--muc);text-decoration:none}
+.ben-dong{border:2px solid var(--ke);background:#fff;border-radius:10px;min-height:44px;padding:4px 14px;font-weight:700}
+.lo-trinh{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.lo-trinh a{display:grid;grid-template-columns:44px minmax(0,1fr);gap:2px 10px;align-items:center;padding:8px 10px;border:2px solid var(--ke);border-radius:12px;text-decoration:none;color:var(--chu);background:#fff;min-height:60px}
+.lo-trinh a:hover{border-color:var(--accent)}
+.lo-trinh a>b{grid-row:span 2;width:44px;height:44px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font:400 1.5rem/1 var(--tay)}
+.lo-trinh a.kt>b{background:var(--do);font-size:1.15rem}
+.lo-trinh .lt-ten{font-weight:700;line-height:1.25;color:var(--muc)}
+.lo-trinh .lt-phu{font-size:.85rem;color:var(--mo);line-height:1.3}
+.lo-trinh a.dang{border-color:var(--accent);background:var(--accent-nen)}
+.lo-trinh a.xong>b{background:var(--dung)}
+.sao{letter-spacing:1px;color:#C9CCDD;white-space:nowrap}
+.sao b{color:var(--sao)}
+.cong-cu{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cong-cu button{border:2px solid var(--ke);background:#fff;border-radius:10px;min-height:46px;padding:4px 8px;font-size:.9rem;font-weight:600;line-height:1.2}
+.cong-cu button:hover{border-color:var(--accent)}
+.cong-cu .dong-ho{grid-column:1/-1;font-size:1rem;font-variant-numeric:tabular-nums}
+.dong-ho.chay{background:var(--phan-vang)!important;color:#3a3200!important;border-color:var(--phan-vang)!important}
+.dong-ho.het{background:var(--do)!important;color:#fff!important;border-color:var(--do)!important}
+
+/* ---------- Trang mở đầu: trang vở ô li ---------- */
+.mo-dau{background-color:#fff;background-image:linear-gradient(#E6EAF7 1px,transparent 1px),linear-gradient(90deg,#E6EAF7 1px,transparent 1px);background-size:26px 26px;border-bottom:2px solid var(--ke)}
+.mo-dau .khung{padding-block:30px 26px;display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px 24px;align-items:start;border-left:2px solid var(--le);padding-left:22px}
+.mo-dau .lop{font-weight:600;color:var(--mo);font-size:.95rem}
+.mo-dau h1{font-size:clamp(2.1rem,7vw,3.4rem);margin-top:4px}
+.mo-dau .gt{max-width:56ch;margin-top:10px}
+.md-nut{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;margin-top:16px}
+.md-nut span{font-size:.92rem;color:var(--mo);max-width:34ch;line-height:1.4}
+.nut.to{min-height:58px;font-size:1.15rem;padding-inline:28px;border-radius:14px}
+.so-diem{display:grid;justify-items:center;gap:6px;text-align:center;font-size:.85rem;color:var(--mo);max-width:130px}
+.diem-do{width:100px;height:100px;border:3px solid var(--do);border-radius:50%;color:var(--do);display:grid;place-items:center;align-content:center;font:400 2.1rem/1 var(--tay);transform:rotate(-7deg);background:#fff}
+.diem-do small{display:block;font:600 .7rem/1 var(--than);margin-top:2px}
+.vach60{grid-column:1/-1;display:flex;gap:3px;border-radius:10px;overflow:hidden}
+.vach60 a{flex:var(--p) 1 0;min-width:0;background:var(--muc);color:#fff;text-decoration:none;text-align:center;padding:5px 0;font-size:.8rem;line-height:1.2}
+.vach60 a b{display:block;font:400 1.25rem/1 var(--tay)}
+.vach60 a.xong{background:var(--dung)}
+.vach60 a.kt{background:var(--do)}
+.cach-hoc{grid-column:1/-1;list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:10px;counter-reset:ch}
+.cach-hoc li{counter-increment:ch;background:#fff;border:1.5px solid var(--ke);border-radius:12px;padding:10px 14px 10px 50px;position:relative;font-size:.95rem;line-height:1.4}
+.cach-hoc li::before{content:counter(ch);position:absolute;left:12px;top:10px;width:28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-weight:700;display:grid;place-items:center}
+.cach-hoc b{display:block;color:var(--muc)}
+@media(max-width:560px){.mo-dau .khung{grid-template-columns:1fr}.so-diem{grid-auto-flow:column;max-width:none;justify-content:start;text-align:left;align-items:center}.diem-do{width:74px;height:74px;font-size:1.6rem}.nut.to{width:100%}}
+
+/* ---------- Thanh trên và thanh dưới khi học từng thẻ ---------- */
+.thanh{position:sticky;top:0;z-index:30;background:var(--muc);color:#fff}
+.thanh .khung{display:grid;grid-template-columns:auto minmax(0,1fr) auto;gap:6px 10px;align-items:center;padding-block:7px}
+.nut-ben{width:46px;height:46px;border-radius:10px;border:2px solid rgba(255,255,255,.55);background:transparent;display:grid;place-items:center;padding:0}
+.nut-ben span,.nut-ben span::before,.nut-ben span::after{content:"";display:block;width:20px;height:2.5px;background:#fff;border-radius:2px}
+.nut-ben span{position:relative}
+.nut-ben span::before{position:absolute;top:-7px}
+.nut-ben span::after{position:absolute;top:7px}
+.nut-ben{grid-column:1}.thanh-chu{grid-column:2;min-width:0;line-height:1.25;display:grid}.thanh .dong-ho{grid-column:3}
+@media(min-width:1100px){.thanh .dong-ho{display:none}.thanh .khung{grid-template-columns:0 minmax(0,1fr) 0;column-gap:0}}
+.thanh-chu span{font-size:.8rem;opacity:.9}
+.thanh-chu b{font-size:.98rem;font-weight:700}
+.thanh .dong-ho{border:2px solid rgba(255,255,255,.55);background:transparent;color:#fff;border-radius:10px;min-height:46px;padding:2px 10px;font-weight:700;font-variant-numeric:tabular-nums}
+.vach{grid-column:1/-1;display:flex;gap:4px}
+.vach i{flex:1;height:6px;border-radius:3px;background:rgba(255,255,255,.28)}
+.vach i.qua{background:#fff}
+.vach i.dang{background:var(--phan-vang)}
+.day{position:fixed;left:0;right:0;bottom:0;z-index:40;background:#fff;border-top:2px solid var(--ke);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(min-width:1100px){.day{left:var(--ben)}}
+.day .khung{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1.5fr);gap:10px;align-items:center;padding-block:8px}
+.day .nut{min-height:52px;width:100%;padding-inline:10px;line-height:1.2}
+.day #vi-tri{font-size:.9rem;color:var(--mo);font-weight:600;white-space:nowrap;text-align:center}
+.day .nghe{border:2px solid var(--ke);background:#fff;border-radius:10px;min-height:52px;padding:2px 12px;font-weight:700;font-size:.9rem;display:grid;line-height:1.15;color:var(--muc)}
+.day .nghe small{font-weight:600;color:var(--mo)}
+.bao-nho{position:fixed;left:50%;transform:translateX(-50%);bottom:calc(82px + env(safe-area-inset-bottom,0px));z-index:45;background:var(--muc);color:#fff;border-radius:12px;padding:10px 16px;max-width:min(92vw,520px);font-weight:600;line-height:1.4;box-shadow:0 4px 0 rgba(0,0,0,.15)}
+@media(min-width:1100px){.bao-nho{left:calc(50% + var(--ben) / 2)}}
+
+/* ---------- Chặng và thẻ ---------- */
+.chang{padding-block:22px 6px;scroll-margin-top:76px}
+.che-cuon .chang{padding-top:44px}
+.chang-dau{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px 16px;align-items:center;margin-bottom:18px}
+.chang-so{grid-row:span 2;width:60px;height:60px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font:400 36px/1 var(--tay)}
+.chang-dau h2{font-size:clamp(1.6rem,5vw,2.3rem)}
+.chang-phu{color:var(--mo);font-size:.95rem}
+.chang-phu b{color:var(--chu)}
+.khoi{display:grid;gap:18px}
+.khoi>*{min-width:0}
+.buoc-the{display:grid;gap:18px;align-content:start;scroll-margin-top:84px}
+.buoc-the>*{min-width:0}
+.hai-cot{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:18px}
+.hai-cot>*{min-width:0}
+
+.the{background:var(--mat);border:1.5px solid var(--ke);border-radius:14px;padding:18px 20px;display:grid;gap:10px;align-content:start}
+.the h3{font-size:1.15rem;font-weight:700;color:var(--muc)}
+.the h3 small{font-weight:500;color:var(--mo);font-size:.85rem;margin-left:6px;white-space:nowrap}
+.the.co-hinh{grid-template-columns:minmax(0,1fr) minmax(0,270px);column-gap:22px;align-items:center}
+.the.co-hinh>h3{grid-column:1/-1}
+.the.co-hinh>.chu{display:grid;gap:10px}
+.the.co-hinh>svg{justify-self:center}
+@media(max-width:640px){.the{padding:16px 16px}.the.co-hinh{grid-template-columns:1fr}.the.co-hinh>svg{max-width:300px}}
+.the ul,.the ol{margin:0;padding-left:1.2em;display:grid;gap:6px}
+.the li::marker{color:var(--accent);font-weight:700}
+.nhan{display:inline-block;background:var(--accent-nen);color:var(--muc);border-radius:6px;padding:0 7px;font-weight:700}
+.to{font-size:1.25em;font-weight:700;color:var(--muc)}
+mark{background:#FFF1A8;color:inherit;padding:0 3px;border-radius:3px}
+.hinh-vua{max-width:520px;width:100%}
+
+.bang{background:var(--bang);color:var(--phan);border:7px solid var(--go);border-radius:8px;padding:14px 20px 16px;font:400 1.4rem/1.45 var(--tay);box-shadow:inset 0 0 0 2px rgba(0,0,0,.2)}
+.bang h3{font:600 .95rem/1.3 var(--than);color:var(--phan-vang);margin-bottom:6px}
+.bang .v{color:var(--phan-vang)}
+.bang ul{list-style:none;margin:0;padding:0;display:grid;gap:2px}
+.bang small{font:400 .95rem/1.4 var(--than);opacity:.9}
+@media(max-width:480px){.bang{font-size:1.2rem;padding-inline:14px}}
+
+.nho{background:var(--nho);padding:12px 18px 14px;transform:rotate(-.7deg);box-shadow:3px 4px 0 rgba(44,42,114,.2);font:400 1.3rem/1.35 var(--tay);color:#3B3300;max-width:62ch;justify-self:start}
+.nho>b:first-child{display:block;font:700 .82rem/1.3 var(--than);margin-bottom:2px}
+
+.vidu{background-color:#fff;background-image:linear-gradient(#EDF0FA 1px,transparent 1px),linear-gradient(90deg,#EDF0FA 1px,transparent 1px);background-size:22px 22px;border:1.5px solid var(--ke);border-left:3px solid var(--le);border-radius:4px 14px 14px 4px;padding:16px 20px;display:grid;gap:8px}
+.vidu h3{font-size:1.05rem;font-weight:700;color:var(--muc)}
+.vidu .de{font-weight:600}
+.buoc{margin:2px 0 0;padding:0;list-style:none;counter-reset:b;display:grid;gap:8px}
+.buoc li{counter-increment:b;display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start}
+.buoc li::before{content:counter(b);width:26px;height:26px;border-radius:50%;background:var(--muc);color:#fff;font-weight:700;font-size:.85rem;display:grid;place-items:center;margin-top:1px}
+.hay-sai{border:2px dashed var(--do);border-radius:12px;padding:12px 16px;background:#fff;display:grid;gap:4px}
+.hay-sai h3{font-size:1rem;color:var(--do);font-weight:700}
+.hay-sai .x{color:var(--do);text-decoration:line-through;text-decoration-thickness:2px}
+.hay-sai .d{color:var(--dung);font-weight:700}
+
+.luoi{display:grid;grid-template-columns:repeat(auto-fill,minmax(132px,1fr));gap:10px}
+@media(max-width:420px){.luoi{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.o{background:#fff;border:1.5px solid var(--ke);border-radius:12px;padding:10px;display:grid;gap:2px;justify-items:center;text-align:center;line-height:1.3;min-height:92px;align-content:center}
+.o .hinh{font-size:2rem;line-height:1.2}
+.o b{color:var(--muc)}
+.o span{font-size:.9rem;color:var(--mo)}
+button.o{position:relative}
+button.o:hover{border-color:var(--accent)}
+:root{--loa:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M3 9v6h4l5 5V4L7 9H3zm13.5 3A4.5 4.5 0 0 0 14 8v8a4.5 4.5 0 0 0 2.5-4zM14 3.2v2.1a7 7 0 0 1 0 13.4v2.1a9 9 0 0 0 0-17.6z'/%3E%3C/svg%3E")}
+.co-loa button.o::after{content:"";position:absolute;top:6px;right:6px;width:16px;height:16px;background:var(--accent);-webkit-mask:var(--loa) center/contain no-repeat;mask:var(--loa) center/contain no-repeat;opacity:.75}
+.noi-duoc{border:0;background:none;padding:6px 2px;margin:-6px 0;min-height:44px;font-weight:700;color:var(--accent);text-decoration:underline dotted;text-underline-offset:3px;text-align:left}
+body:not(.co-loa) .noi-duoc{color:inherit;text-decoration:none;cursor:text}
+.them{line-height:1.5}
+
+/* bảng: trên điện thoại tự xếp thành từng thẻ dọc */
+.cuon{overflow-x:auto}
+table.bs{border-collapse:collapse;width:100%;font-size:.97rem}
+table.bs th,table.bs td{border:1.5px solid var(--ke);padding:7px 10px;text-align:left;vertical-align:top}
+table.bs th{background:var(--accent-nen);color:var(--muc)}
+table.bs td.so,table.bs th.so{text-align:center;font-variant-numeric:tabular-nums}
+table.bs.gon{width:auto}
+table.bs.gon td,table.bs.gon th{text-align:center;min-width:54px;font-weight:700;font-size:1.1rem}
+@media(max-width:640px){
+  table.bs.giu{font-size:.82rem}
+  table.bs.giu th,table.bs.giu td{padding:6px 4px}
+  table.bs.xep,table.bs.xep tbody{display:grid;gap:10px;border:0}
+  table.bs.xep tr{display:grid;border:1.5px solid var(--ke);border-radius:12px;overflow:hidden;background:#fff}
+  table.bs.xep tr.dau{display:none}
+  table.bs.xep td{display:grid;grid-template-columns:minmax(86px,34%) minmax(0,1fr);gap:8px;border:0;border-top:1px solid var(--ke);padding:8px 12px}
+  table.bs.xep td:first-child{border-top:0}
+  table.bs.xep td[data-th]::before{content:attr(data-th);font-weight:700;color:var(--muc);font-size:.88rem;line-height:1.35}
+  table.bs.xep td:not([data-th]){grid-template-columns:1fr;background:var(--accent-nen);font-weight:700;color:var(--muc)}
+  table.bs.xep td:empty{display:none}
+  table.bs.xep-o,table.bs.xep-o tbody{display:grid;gap:8px;border:0}
+  table.bs.xep-o tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  table.bs.xep-o tr.dau{grid-template-columns:1fr}
+  table.bs.xep-o th{border-radius:10px;border:0}
+  table.bs.xep-o td{border-radius:10px;background:#fff}
+  table.bs.xep-o td:empty{display:none}
+}
+
+/* ---------- Câu hỏi ---------- */
+.thu,.quiz{background:var(--accent-nen);border-radius:18px;padding:16px;display:grid;gap:12px}
+.thu>h4,.quiz-dau h3{font:400 1.6rem/1.1 var(--tay);color:var(--muc)}
+.quiz-dau p{font-size:.95rem;color:var(--mo)}
+.quiz-ds{display:grid;gap:12px}
+.cho{display:grid}
+.cau{background:#fff;border-radius:12px;padding:14px 16px;border:2px solid transparent;display:grid;gap:12px}
+.cau.dung{border-color:var(--dung)}
+.cau.sai{border-color:var(--do)}
+.cau.thu-lai{border-color:var(--sao)}
+.cau.thieu{border-color:var(--phan-vang);box-shadow:0 0 0 3px #FFF1A8}
+.cau-de{display:grid;grid-template-columns:30px minmax(0,1fr);gap:10px;align-items:start}
+.cau-so{width:30px;height:30px;border-radius:8px;background:var(--muc);color:#fff;font-weight:700;font-size:.9rem;display:grid;place-items:center}
+.cau-hoi{font-weight:600;padding-top:1px}
+.cau-hoi .phu-de{display:block;font-weight:400;color:var(--mo);font-size:.92rem}
+.cau-hoi svg{width:110px;margin-top:8px}
+.cau-than{display:grid;gap:10px}
+.cau-than>.nut{justify-self:start}
+.da-lam-chu{font-weight:600}
+.cau.da-lam.dung .da-lam-chu{color:var(--dung)}
+.cau.da-lam.sai .da-lam-chu{color:var(--do)}
+.chon{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+@media(max-width:520px){.chon{grid-template-columns:1fr}}
+.lua{display:flex;gap:10px;align-items:center;text-align:left;min-height:50px;padding:8px 12px;background:#fff;border:2px solid var(--ke);border-radius:10px;line-height:1.35}
+.lua:hover:not(:disabled){border-color:var(--accent)}
+.lua.da-chon{border-color:var(--accent);background:var(--accent-nen)}
+.lua.la-dung{border-color:var(--dung);background:var(--dung-nen)}
+.lua.la-sai{border-color:var(--do);background:var(--sai-nen)}
+.lua:disabled{cursor:default;color:var(--chu)}
+.chu-cai{flex:none;width:26px;height:26px;border-radius:50%;border:2px solid var(--mo);color:var(--mo);display:grid;place-items:center;font-size:.78rem;font-weight:700}
+.lua.da-chon .chu-cai{border-color:var(--accent);background:var(--accent);color:#fff}
+.lua.la-dung .chu-cai{border-color:var(--dung);background:var(--dung);color:#fff}
+.lua.la-sai .chu-cai{border-color:var(--do);background:var(--do);color:#fff}
+.dien{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.dien input{font-weight:600;width:min(100%,230px);min-height:50px;padding:6px 12px;border:2px solid var(--ke);border-radius:10px;background:#fff}
+.dien input:disabled{background:#F6F7FB;color:var(--chu);-webkit-text-fill-color:var(--chu);opacity:1}
+.nut{min-height:48px;padding:8px 18px;border-radius:10px;border:2px solid var(--accent);background:var(--accent);color:#fff;font-weight:700;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center}
+.nut.phu{background:#fff;color:var(--accent)}
+.nut.nho-hon{min-height:44px;padding:4px 14px;font-size:.92rem;justify-self:start}
+.nut:disabled{opacity:.45;cursor:not-allowed}
+.nut-hang{display:flex;flex-wrap:wrap;gap:8px}
+.nut-hang.ba{display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}.nut-hang.ba .nut{padding-inline:6px;min-width:0;width:100%}
+.goi-y{border:0;background:none;padding:8px 0;min-height:44px;color:var(--accent);text-decoration:underline;font-size:.95rem;justify-self:start}
+.goi-y-nd{font-size:.95rem;background:#FFF8D6;border-radius:8px;padding:8px 12px}
+.kq{border-radius:10px;padding:10px 14px;background:var(--sai-nen);line-height:1.5}
+.cau.dung .kq{background:var(--dung-nen)}
+.cau.thu-lai .kq{background:#FFF4CC}
+.kq strong{color:var(--do)}
+.cau.dung .kq strong{color:var(--dung)}
+.cau.thu-lai .kq strong{color:#8A6100}
+.vi-sao{margin-top:4px}
+.kho,.dong{display:flex;flex-wrap:wrap;gap:8px;min-height:60px;padding:8px;border-radius:10px;align-items:center}
+.dong{border:2px dashed #AEB6DC;background:#FAFBFF}
+.dong:empty::before{content:"Bấm lần lượt vào các ô bên dưới theo đúng thứ tự";color:var(--mo);font-size:.9rem}
+.manh{min-height:46px;padding:6px 14px;border-radius:8px;border:2px solid var(--muc);background:#fff;font-weight:600}
+.manh:disabled{cursor:default;color:var(--chu)}
+.noi{display:grid;gap:8px}
+.noi-hang{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:10px;align-items:center}
+.noi-hang label{font-weight:600}
+.noi-hang select{min-height:48px;border:2px solid var(--ke);border-radius:10px;padding:4px 8px;background:#fff;width:100%}
+.noi-hang select.la-dung{border-color:var(--dung);background:var(--dung-nen)}
+.noi-hang select.la-sai{border-color:var(--do);background:var(--sai-nen)}
+@media(max-width:520px){.noi-hang{grid-template-columns:1fr;gap:4px}}
+.xep-hang{display:grid;gap:10px}
+.xep-dong{display:grid;gap:6px;padding:8px 10px;border:1.5px solid var(--ke);border-radius:10px}
+.xep-dong>b{line-height:1.35}
+.xep-dong.la-dung{border-color:var(--dung);background:var(--dung-nen)}
+.xep-dong.la-sai{border-color:var(--do);background:var(--sai-nen)}
+.khuc{display:flex;flex-wrap:wrap;gap:6px}
+.khuc button{flex:1 1 auto;min-height:44px;padding:4px 12px;border:2px solid var(--ke);border-radius:999px;background:#fff;font-weight:600;font-size:.93rem}
+.khuc button[aria-pressed="true"]{background:var(--muc);border-color:var(--muc);color:#fff}
+.khuc button:disabled{cursor:default}
+.tong{background:#fff;border-radius:12px;padding:16px;display:grid;grid-template-columns:auto minmax(0,1fr);gap:8px 18px;align-items:center}
+.tong .diem-do{width:88px;height:88px;font-size:1.9rem}
+.tong p{font-weight:600}
+.tong .nut-hang,.tong ul{grid-column:1/-1}
+.tong ul{margin:0;padding-left:1.2em}
+.bao{background:#FFF1A8;border-radius:10px;padding:10px 14px;font-weight:600}
+
+/* tổng kết chặng */
+.tong-ket{background:#fff;border:2px solid var(--muc);border-radius:18px;padding:20px;display:grid;gap:14px}
+.tong-ket h3{font:400 1.9rem/1.1 var(--tay);color:var(--muc)}
+.tk-sao{font-size:2.6rem;line-height:1;letter-spacing:6px;color:#C9CCDD}
+.tk-sao b{color:var(--sao)}
+.tk-chu{font-weight:600;font-size:1.05rem}
+.tk-lai{display:grid;gap:12px}
+.tk-lai h4{font-size:1.05rem;color:var(--muc)}
+
+/* ---------- Đồ dùng trực quan ---------- */
+.tq,.may{background:#fff;border:2px solid var(--muc);border-radius:16px;padding:16px 18px;display:grid;gap:12px}
+.tq>h3,.may>h3{font:400 1.6rem/1.15 var(--tay);color:var(--muc)}
+.tq .mo-ta,.may .mo-ta{font-size:.95rem;color:var(--mo)}
+.tq svg{justify-self:center;width:100%;max-width:520px;margin-inline:auto}
+.tq .ra{background:var(--accent-nen);border-radius:12px;padding:10px 14px;display:grid;gap:4px;line-height:1.5}
+.tq .ra .lon{font-size:1.45rem;font-weight:700;color:var(--muc)}
+.tq .dem,.may .dem{font-size:.92rem;color:var(--mo)}
+.tq .dem b,.may .dem b{color:var(--dung);font-size:1.1em}
+.hop-dk{display:flex;flex-wrap:wrap;gap:10px 18px;align-items:center}
+.dem-so{display:inline-grid;grid-template-columns:auto auto auto;align-items:center;gap:6px;font-weight:700}
+.dem-so>span:first-child{grid-column:1/-1;font-size:.85rem;color:var(--mo);font-weight:600}
+.dem-so button{width:46px;height:46px;border-radius:50%;border:2px solid var(--muc);background:#fff;font-size:1.4rem;font-weight:700;line-height:1;padding:0}
+.dem-so output{min-width:2.6em;text-align:center;font-size:1.3rem;font-variant-numeric:tabular-nums}
+.truot{display:grid;gap:2px;flex:1 1 200px;font-weight:600;font-size:.92rem}
+.truot input{width:100%;min-height:44px;accent-color:var(--accent)}
+.may .loai{display:flex;flex-wrap:wrap;gap:6px}
+.may .loai button{border:2px solid var(--ke);background:#fff;border-radius:999px;padding:4px 14px;font-weight:600;min-height:44px}
+.may .loai button[aria-pressed="true"]{background:var(--muc);border-color:var(--muc);color:#fff}
+.may .de{font-size:1.2rem;font-weight:700;min-height:1.6em}
+.may .kq{background:var(--sai-nen)}
+.may .kq.ok{background:var(--dung-nen)}
+.may .kq.ok strong{color:var(--dung)}
+/* thẻ lật */
+.tl-the{border:2px solid var(--muc);border-radius:16px;background:#fff;min-height:190px;width:100%;display:grid;place-items:center;align-content:center;gap:6px;padding:16px;text-align:center}
+.tl-the .hinh{font-size:3.2rem;line-height:1.1}
+.tl-the svg{width:120px}
+.tl-the b{font-size:1.5rem;color:var(--muc);line-height:1.25}
+.tl-the span{color:var(--mo);font-size:.9rem}
+.tl-the.lat{background:var(--nho);border-color:#D9A800}
+.tl-the.lat b{color:#3B3300}
+.tl-the b.dai{font-size:1.08rem;font-weight:600;line-height:1.5}
+@keyframes lat{from{transform:rotateY(90deg)}to{transform:none}}
+.tl-the.vua-lat{animation:lat .22s ease-out}
+/* phân loại */
+.pl-the{border:2px solid var(--muc);border-radius:14px;padding:18px 14px;text-align:center;font-size:1.25rem;font-weight:700;color:var(--muc);background:#fff;line-height:1.4;min-height:92px;display:grid;place-items:center}
+.pl-the.ok{background:var(--dung-nen);border-color:var(--dung)}
+.pl-the.ko{background:var(--sai-nen);border-color:var(--do)}
+.pl-ro{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,140px),1fr));gap:8px}
+.pl-ro button{min-height:54px;border:2px solid var(--accent);border-radius:12px;background:var(--accent-nen);font-weight:700;color:var(--muc);padding:6px 10px;line-height:1.25}
+.pl-ro button:disabled{opacity:.55;cursor:default}
+.pl-tien{height:8px;border-radius:4px;background:var(--ke);overflow:hidden}
+.pl-tien i{display:block;height:100%;background:var(--dung);width:0;transition:width .2s}
+
+/* ---------- Sơ đồ, hình, thẻ tác phẩm ---------- */
+.the .luong,.luong{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:10px 28px;counter-reset:l}
+.luong li{counter-increment:l;position:relative;background:var(--accent-nen);border:2px solid var(--accent);border-radius:10px;padding:7px 14px 7px 42px;font-weight:700;color:var(--muc);line-height:1.35}
+.luong li small{font-weight:500}
+.luong li::before{content:counter(l);position:absolute;left:9px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:50%;background:var(--accent);color:#fff;display:grid;place-items:center;font-size:.8rem}
+.luong li:not(:last-child)::after{content:"";position:absolute;right:-21px;top:50%;transform:translateY(-50%);border:7px solid transparent;border-left:10px solid var(--accent)}
+@media(max-width:560px){.the .luong,.luong{flex-direction:column;gap:18px}.luong li:not(:last-child)::after{right:auto;left:20px;top:auto;bottom:-17px;transform:none;border:7px solid transparent;border-top:10px solid var(--accent)}}
+.hinh-luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr));gap:16px}
+.hinh-o{display:grid;grid-template-columns:86px minmax(0,1fr);gap:12px;align-items:start;font-size:.95rem;line-height:1.45}
+.hinh-o b{display:block;color:var(--muc);font-size:1.02rem}
+.nhom{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:12px}
+.nhom>div{background:var(--accent-nen);border-radius:12px;padding:12px 14px;display:grid;gap:6px;align-content:start}
+.nhom h4{font-size:.95rem;color:var(--muc)}
+.nhom .bieu{font-size:1.9rem;line-height:1}
+.nhom p b.to{display:inline-block;min-width:1.6em}
+.vb-luoi{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:14px}
+.vb{background:#fff;border:1.5px solid var(--ke);border-top:6px solid var(--accent);border-radius:12px;padding:14px 16px;display:grid;gap:7px;align-content:start;min-width:0}
+.vb h4{font:400 1.5rem/1.15 var(--tay);color:var(--muc)}
+.vb .vb-hinh{font-size:2.4rem;line-height:1}
+.vb .tg{font-weight:600;font-size:.92rem;color:var(--mo);line-height:1.4}
+.vb p{font-size:.97rem;line-height:1.5}
+.vb .cot-loi{background:var(--accent-nen);border-radius:8px;padding:7px 10px}
+.vb .cot-loi b{color:var(--muc)}
+.so-do{display:grid;gap:8px}
+.so-do .goc{justify-self:start;background:var(--muc);color:#fff;border-radius:8px;padding:4px 16px;font-weight:700}
+.so-do .nhanh{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:10px;border-left:3px solid var(--muc);padding-left:12px}
+.so-do .la{background:var(--accent-nen);border-radius:10px;padding:10px 12px;display:grid;gap:4px;align-content:start;line-height:1.4}
+.so-do .la>b{color:var(--muc)}
+.so-do .la>i{font-style:normal;color:var(--mo);font-size:.95rem}
+.so-do .la .nhanh{margin-top:4px}
+.so-do .la .la{background:#fff}
+
+/* ---------- Chân trang ---------- */
+.chan{background:#fff;border-top:2px solid var(--ke);font-size:.92rem;color:var(--mo)}
+.chan .khung{padding-block:20px 28px;display:grid;gap:8px}
+.chan h2{font-size:1.4rem}
+.chan ul{margin:0;padding-left:1.2em}
+
+:root{--accent:#0F766E;--accent-nen:#DDF3EF}
+
+.the .tq{border:0;padding:0;border-radius:0}
+.td-diem{cursor:pointer}.td-diem .cham{fill:#2C2A72}.td-diem.ok .cham{fill:#0E7C3A;r:11px}.td-diem.ko .cham{fill:#CF2338}
+.td-diem:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.lb-luoi{display:grid;grid-template-columns:repeat(3,minmax(0,96px));gap:8px;justify-content:center}
+.lb-luoi button{aspect-ratio:1;border:2px solid var(--muc);border-radius:14px;background:#fff;display:grid;place-items:center;align-content:center;gap:2px;font-weight:700;color:var(--muc);padding:4px;line-height:1.15;font-size:.85rem}
+.lb-luoi button i{font-style:normal;font-size:1.7rem;line-height:1}
+.lb-luoi button.da{background:var(--dung-nen);border-color:var(--dung);color:#0B5C2B;opacity:1}
+.lb-tam{display:grid;place-items:center;font-size:1.6rem;color:var(--mo)}
+.ht-luoi{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+@media(min-width:760px){.ht-luoi{grid-template-columns:repeat(9,minmax(0,1fr))}}
+.ht-luoi button{display:grid;justify-items:center;align-content:end;gap:5px;min-height:112px;border:2px solid var(--ke);border-radius:12px;background:#fff;padding:8px 3px;font-weight:600;font-size:.84rem;line-height:1.2;color:var(--chu)}
+.ht-luoi button i{display:block;border-radius:50%}
+.ht-luoi button i.vanh{box-shadow:0 0 0 3px #fff,0 0 0 5px #B59B6B}
+.ht-luoi button.td{border-color:var(--accent)}
+.ht-luoi button[aria-pressed="true"]{background:var(--accent-nen);border-color:var(--accent)}
+.ht-luoi button.da{background:var(--dung-nen);border-color:var(--dung)}
+.ht-luoi small{color:var(--mo);min-height:1.2em;font-weight:600}
+
+
+.ben-menu{display:grid;gap:6px;padding-bottom:10px;border-bottom:1.5px solid var(--ke)}
+.ben-nha{display:inline-flex;align-items:center;gap:6px;font-weight:700;font-size:.92rem;color:var(--muc);text-decoration:none;padding:4px 6px;border-radius:8px}
+.ben-nha:hover,.ben-nha:focus-visible{background:var(--accent-nen)}
+.ben-mon-ds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:5px}
+.ben-mon-ds a{display:block;text-align:center;padding:6px;border:1.5px solid var(--ke);border-radius:8px;font-size:.82rem;font-weight:600;color:var(--chu);text-decoration:none;background:#fff;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.ben-mon-ds a:hover,.ben-mon-ds a:focus-visible{border-color:var(--accent)}
+.ben-mon-ds a[aria-current="page"]{background:var(--muc);border-color:var(--muc);color:#fff}
+.menu-mon{grid-column:1/-1;display:flex;flex-wrap:wrap;gap:6px;align-items:center;padding-bottom:10px;border-bottom:1.5px dashed var(--ke)}
+.menu-mon a{font-size:.88rem;font-weight:600;color:var(--muc);text-decoration:none;padding:5px 11px;border-radius:9px;border:1.5px solid var(--ke);background:#fff}
+.menu-mon a:hover,.menu-mon a:focus-visible{border-color:var(--accent)}
+.menu-mon a[aria-current="page"]{background:var(--muc);border-color:var(--muc);color:#fff}
+</style>
+</head>
+<body>
+<script>try{var m=JSON.parse(localStorage.getItem("lop6hk1-sudia6-v1")||"{}")||{};document.body.className=(m.mode==="cuon"?"che-cuon":"che-the")+" o-nha";if(m.co)document.documentElement.className="co-"+m.co}catch(e){document.body.className="che-the o-nha"}</script>
+<div class="app">
+<aside class="ben" id="ben" aria-label="Lộ trình 60 phút"><div class="ben-trong"><nav class="ben-menu" aria-label="Chuyển môn Lớp 6"><a class="ben-nha" href="./">← Trang chủ (4 môn)</a><div class="ben-mon-ds"><a href="Toan6_HK1.html">Toán 6</a><a href="TiengAnh6_HK1.html">Tiếng Anh 6</a><a href="NguVan6_HK1.html">Ngữ văn 6</a><a href="LichSu_DiaLi6_HK1.html" aria-current="page">Sử & Địa 6</a></div></nav>
+<div class="ben-dau"><a class="ben-mon" href="#nha">Sử và Địa 6</a><button type="button" class="ben-dong">Đóng</button></div>
+<ol class="lo-trinh"><li><a href="#chang-1" data-id="c1" data-phut="7"><b>1</b><span class="lt-ten">Lịch sử: vì sao phải học lịch sử?</span><span class="lt-phu">7 phút</span></a></li><li><a href="#chang-2" data-id="c2" data-phut="7"><b>2</b><span class="lt-ten">Lịch sử: xã hội nguyên thuỷ</span><span class="lt-phu">7 phút</span></a></li><li><a href="#chang-3" data-id="c3" data-phut="10"><b>3</b><span class="lt-ten">Lịch sử: xã hội cổ đại</span><span class="lt-phu">10 phút</span></a></li><li><a href="#chang-4" data-id="c4" data-phut="5"><b>4</b><span class="lt-ten">Lịch sử: Đông Nam Á đến thế kỉ X</span><span class="lt-phu">5 phút</span></a></li><li><a href="#chang-5" data-id="c5" data-phut="8"><b>5</b><span class="lt-ten">Địa lí: bản đồ</span><span class="lt-phu">8 phút</span></a></li><li><a href="#chang-6" data-id="c6" data-phut="8"><b>6</b><span class="lt-ten">Địa lí: Trái Đất trong hệ Mặt Trời</span><span class="lt-phu">8 phút</span></a></li><li><a href="#chang-7" data-id="c7" data-phut="7"><b>7</b><span class="lt-ten">Địa lí: cấu tạo Trái Đất và địa hình</span><span class="lt-phu">7 phút</span></a></li><li><a class="kt" href="#kiem-tra" data-id="kt" data-phut="8"><b>KT</b><span class="lt-ten">Bài kiểm tra cuối giờ</span><span class="lt-phu">8 phút</span></a></li></ol>
+<div class="cong-cu">
+<button type="button" class="dong-ho" aria-label="Đồng hồ 60 phút. Bấm để bắt đầu.">Đồng hồ 60:00</button>
+<button type="button" id="co-chu">Cỡ chữ: vừa</button>
+<button type="button" id="che-do">Xem cả trang</button>
+</div></div></aside>
+<div class="chinh">
+<header class="mo-dau" id="nha"><div class="khung"><nav class="menu-mon" aria-label="Chọn môn học Lớp 6"><a href="./">← Trang chủ</a><a href="Toan6_HK1.html">Toán 6</a><a href="TiengAnh6_HK1.html">Tiếng Anh 6</a><a href="NguVan6_HK1.html">Ngữ văn 6</a><a href="LichSu_DiaLi6_HK1.html" aria-current="page">Sử & Địa 6</a></nav>
+<div><p class="lop">Lớp 6, học kì 1. Sách Lịch sử và Địa lí 6, Kết nối tri thức với cuộc sống</p>
+<h1>Lịch sử và Địa lí 6: ôn học kì 1 trong 60 phút</h1>
+<p class="gt">Bốn chặng Lịch sử (từ “lịch sử là gì” đến Đông Nam Á cổ) và ba chặng Địa lí (bản đồ, Trái Đất, địa hình). Mỗi chặng có sơ đồ, bảng so sánh, mẹo nhớ và bài tập máy chấm ngay.</p>
+<div class="md-nut"><a class="nut to" id="bat-dau" href="#chang-1">Bắt đầu học</a><span id="tien-do">Em đã xong 0/7 chặng.</span></div></div>
+<div class="so-diem"><div class="diem-do" id="diem-kt">?<small>điểm</small></div><span>Điểm bài kiểm tra cuối giờ</span></div>
+<div class="vach60" aria-label="60 phút chia theo các chặng"><a href="#chang-1" data-id="c1" style="--p:7" title="Chặng 1: Lịch sử: vì sao phải học lịch sử?, 7 phút"><b>1</b>7′</a><a href="#chang-2" data-id="c2" style="--p:7" title="Chặng 2: Lịch sử: xã hội nguyên thuỷ, 7 phút"><b>2</b>7′</a><a href="#chang-3" data-id="c3" style="--p:10" title="Chặng 3: Lịch sử: xã hội cổ đại, 10 phút"><b>3</b>10′</a><a href="#chang-4" data-id="c4" style="--p:5" title="Chặng 4: Lịch sử: Đông Nam Á đến thế kỉ X, 5 phút"><b>4</b>5′</a><a href="#chang-5" data-id="c5" style="--p:8" title="Chặng 5: Địa lí: bản đồ, 8 phút"><b>5</b>8′</a><a href="#chang-6" data-id="c6" style="--p:8" title="Chặng 6: Địa lí: Trái Đất trong hệ Mặt Trời, 8 phút"><b>6</b>8′</a><a href="#chang-7" data-id="c7" style="--p:7" title="Chặng 7: Địa lí: cấu tạo Trái Đất và địa hình, 7 phút"><b>7</b>7′</a><a class="kt" href="#kiem-tra" data-id="kt" style="--p:8" title="Bài kiểm tra cuối giờ, 8 phút"><b>KT</b>8′</a></div>
+<ol class="cach-hoc">
+<li><b>Xem một thẻ</b>Mỗi thẻ một ý, có hình, có đồ dùng để tự tay thử.</li>
+<li><b>Thử ngay một câu</b>Sai lần đầu thì có gợi ý và được làm lại.</li>
+<li><b>Tổng kết chặng</b>Nhận sao, làm lại các câu sai rồi đi tiếp.</li>
+</ol>
+</div></header>
+<div class="thanh" id="thanh"><div class="khung">
+<button type="button" class="nut-ben" id="mo-ben" aria-label="Mở lộ trình các chặng"><span></span></button>
+<div class="thanh-chu"><span id="t-chang"></span><b id="t-ten"></b></div>
+<button type="button" class="dong-ho" aria-label="Đồng hồ 60 phút. Bấm để bắt đầu.">60:00</button>
+<div class="vach" id="vach" aria-hidden="true"></div>
+</div></div>
+<main>
+<section class="chang" id="chang-1" data-ten="Lịch sử: vì sao phải học lịch sử?"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">1</span><h2><span class="an">Chặng 1: </span>Lịch sử: vì sao phải học lịch sử?</h2>
+<p class="chang-phu"><b>7 phút</b>. Trong sách: phần Lịch sử, Bài 1 đến Bài 3 (Chương 1).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c1-1" data-ten="Lịch sử là gì? Học lịch sử để làm gì?">
+<div class="the">
+  <h3>Lịch sử là gì? Học lịch sử để làm gì? <small>Bài 1</small></h3>
+  <ul>
+    <li><b>Lịch sử</b> là tất cả những gì đã xảy ra trong quá khứ.</li>
+    <li><b>Môn Lịch sử</b> là môn khoa học tìm hiểu về lịch sử loài người: con người và xã hội ngày xưa đã sống, làm việc, thay đổi như thế nào.</li>
+    <li><b>Học lịch sử để:</b> biết tổ tiên, quê hương, đất nước mình từ đâu mà có. Hiểu ông cha đã lao động và đấu tranh thế nào để có ngày nay. Rút ra bài học cho hiện tại và tương lai.</li>
+  </ul>
+</div>
+</div>
+<div class="buoc-the" id="c1-2" data-ten="Dựa vào đâu để biết chuyện ngày xưa?">
+<div class="the">
+  <h3>Dựa vào đâu để biết chuyện ngày xưa? <small>Bài 2</small></h3>
+  <div class="nhom">
+    <div><h4>Tư liệu hiện vật</h4><p>Di tích, đồ vật của người xưa còn giữ được. Ví dụ: trống đồng, rìu đá, thành cổ.</p></div>
+    <div><h4>Tư liệu chữ viết</h4><p>Sách, bản ghi chép, chữ khắc trên bia đá. Ví dụ: các bộ sử cũ.</p></div>
+    <div><h4>Tư liệu truyền miệng</h4><p>Truyền thuyết, cổ tích, thần thoại được kể từ đời này sang đời khác. Ví dụ: truyện Thánh Gióng.</p></div>
+    <div><h4>Tư liệu gốc</h4><p>Tư liệu ra đời đúng lúc sự kiện xảy ra, liên quan trực tiếp đến sự kiện. Đây là loại <b>đáng tin cậy nhất</b>.</p></div>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c1-3" data-ten="Trò chơi: đây là loại tư liệu nào?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: đây là loại tư liệu nào?" data-bo="tulieu"></div>
+</div>
+<div class="buoc-the" id="c1-4" data-ten="Thời gian trong lịch sử">
+<div class="the">
+  <h3>Thời gian trong lịch sử <small>Bài 3</small></h3>
+  <svg viewBox="0 0 380 146" role="img" aria-label="Trục thời gian. Năm 1 là mốc Công nguyên. Bên trái là trước Công nguyên: 221 TCN, 179 TCN. Bên phải là Công nguyên: năm 40, năm 938, năm 2025">
+    <line x1="12" y1="70" x2="360" y2="70" stroke="#22223A" stroke-width="2.5"/>
+    <path d="M358 63l14 7-14 7z" fill="#22223A"/>
+    <path d="M190 50v40" stroke="#CF2338" stroke-width="3"/>
+    <text x="190" y="42" font-size="13" font-weight="700" text-anchor="middle" fill="#CF2338">mốc Công nguyên</text>
+    <path d="M44 62v16M116 62v16M226 62v16M282 62v16M340 62v16" stroke="#22223A" stroke-width="2.5"/>
+    <g font-size="14" font-weight="700" text-anchor="middle" fill="#22223A">
+      <text x="44" y="98">221 TCN</text><text x="116" y="98">179 TCN</text><text x="190" y="108" fill="#CF2338">Năm 1</text><text x="226" y="98">40</text><text x="282" y="98">938</text><text x="340" y="98">2025</text>
+    </g>
+    <text x="92" y="18" font-size="13.5" font-weight="700" text-anchor="middle" fill="#0F766E">Trước Công nguyên (TCN)</text>
+    <text x="284" y="18" font-size="13.5" font-weight="700" text-anchor="middle" fill="#0F766E">Công nguyên (CN)</text>
+    <g font-size="12.5" text-anchor="middle" fill="#55577A"><text x="88" y="126">càng lùi về trước,</text><text x="88" y="141">số năm càng lớn</text><text x="290" y="126">càng về sau,</text><text x="290" y="141">số năm càng lớn</text></g>
+  </svg>
+
+  <ul>
+    <li><b>Âm lịch</b> tính theo chu kì Mặt Trăng quay quanh Trái Đất. <b>Dương lịch</b> tính theo chu kì Trái Đất quay quanh Mặt Trời. Thế giới dùng chung Công lịch (là dương lịch).</li>
+    <li><b>Công nguyên</b> lấy năm 1 làm mốc. Các năm trước mốc đó ghi thêm chữ TCN (trước Công nguyên).</li>
+    <li><span class="nhan">1 thập kỉ = 10 năm</span> <span class="nhan">1 thế kỉ = 100 năm</span> <span class="nhan">1 thiên niên kỉ = 1 000 năm</span></li>
+  </ul>
+</div>
+</div>
+<div class="buoc-the" id="c1-5" data-ten="Tự tay thử: máy tính thời gian">
+<div class="tq" data-tq="thoi-gian" data-ten="Tự tay thử: máy tính thời gian"></div>
+</div>
+<div class="buoc-the" id="c1-6" data-ten="Ví dụ mẫu: tính thế kỉ và tính khoảng cách thời gian">
+<div class="vidu">
+  <h3>Ví dụ mẫu: tính thế kỉ và tính khoảng cách thời gian</h3>
+  <ol class="buoc">
+    <li><span><b>Năm 938 thuộc thế kỉ mấy?</b> Lấy số trăm cộng thêm 1: 9 + 1 = 10. Năm 938 thuộc thế kỉ X. (Riêng năm tròn trăm thì không cộng: năm 1000 thuộc thế kỉ X.)</span></li>
+    <li><span><b>Năm 938 cách năm 2025 bao nhiêu năm?</b> Hai năm đều sau Công nguyên thì lấy năm lớn trừ năm nhỏ: 2025 − 938 = 1 087 năm.</span></li>
+    <li><span><b>Năm 179 TCN cách năm 2025 bao nhiêu năm?</b> Một năm trước, một năm sau Công nguyên thì cộng lại (cách tính ở lớp 6): 179 + 2025 = 2 204 năm.</span></li>
+  </ol>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Âm lịch nhìn Mặt Trăng. Dương lịch nhìn Mặt Trời. Tính thế kỉ: lấy số trăm cộng 1.</div>
+</div>
+<div class="buoc-the luyen" id="c1-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c1"></div></div>
+<div class="buoc-the tk" id="c1-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c1"></div></div>
+</div></div></section><section class="chang" id="chang-2" data-ten="Lịch sử: xã hội nguyên thuỷ"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">2</span><h2><span class="an">Chặng 2: </span>Lịch sử: xã hội nguyên thuỷ</h2>
+<p class="chang-phu"><b>7 phút</b>. Trong sách: phần Lịch sử, Bài 4 đến Bài 6 (Chương 2).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c2-1" data-ten="Từ vượn thành người: ba chặng">
+<div class="the">
+  <h3>Từ vượn thành người: ba chặng <small>Bài 4</small></h3>
+  <div class="vb-luoi">
+    <div class="vb"><h4>1. Vượn người</h4><p class="tg">Cách nay khoảng 5 đến 6 triệu năm</p><p>Đi bằng hai chân sau, hai chi trước cầm nắm được. Vẫn còn giống loài vượn.</p></div>
+    <div class="vb"><h4>2. Người tối cổ</h4><p class="tg">Cách nay khoảng 4 triệu năm</p><p>Đi thẳng bằng hai chân. Biết ghè đẽo đá làm công cụ. Biết tạo ra lửa.</p></div>
+    <div class="vb"><h4>3. Người tinh khôn</h4><p class="tg">Cách nay khoảng 15 vạn năm (150 000 năm)</p><p>Hình dáng như người ngày nay, bộ não lớn. Biết làm công cụ tinh xảo hơn.</p></div>
+  </div>
+  <p><b>Dấu tích ở nước ta:</b> răng Người tối cổ ở hang Thẩm Khuyên, Thẩm Hai (Lạng Sơn). Công cụ đá ở Núi Đọ (Thanh Hoá), An Khê (Gia Lai), Xuân Lộc (Đồng Nai). Vậy Việt Nam là một trong những nơi có người sinh sống từ rất sớm.</p>
+</div>
+</div>
+<div class="buoc-the" id="c2-2" data-ten="Người nguyên thuỷ sống thế nào?">
+<div class="the">
+  <h3>Người nguyên thuỷ sống thế nào? <small>Bài 5</small></h3>
+  <div class="cuon">
+    <table class="bs">
+      <tr><th></th><th>Bầy người nguyên thuỷ</th><th>Công xã thị tộc</th></tr>
+      <tr><td><b>Của ai</b></td><td>Người tối cổ</td><td>Người tinh khôn</td></tr>
+      <tr><td><b>Tổ chức</b></td><td>Sống thành bầy gồm vài gia đình, có người đứng đầu.</td><td>Thị tộc gồm những người cùng dòng máu, đứng đầu là tộc trưởng. Nhiều thị tộc hợp thành bộ lạc, đứng đầu là tù trưởng.</td></tr>
+      <tr><td><b>Công cụ</b></td><td>Đá ghè đẽo thô sơ.</td><td>Đá mài sắc, cung tên, đồ gốm.</td></tr>
+      <tr><td><b>Kiếm sống</b></td><td>Săn bắt, hái lượm.</td><td>Săn bắn, hái lượm, rồi biết trồng trọt và chăn nuôi.</td></tr>
+      <tr><td><b>Của cải</b></td><td colspan="2">Làm chung, hưởng chung. Chưa có người giàu, người nghèo.</td></tr>
+    </table>
+  </div>
+  <p><b>Đời sống tinh thần:</b> người nguyên thuỷ đã biết làm đồ trang sức, vẽ tranh trên vách hang, chôn người chết kèm theo công cụ.</p>
+</div>
+</div>
+<div class="buoc-the" id="c2-3" data-ten="Kim loại xuất hiện, xã hội nguyên thuỷ tan rã">
+<div class="the">
+  <h3>Kim loại xuất hiện, xã hội nguyên thuỷ tan rã <small>Bài 6</small></h3>
+  <p><b>Con người lần lượt tìm ra:</b></p>
+  <ol class="luong"><li>Đồng đỏ<br><small>thiên niên kỉ IV TCN</small></li><li>Đồng thau<br><small>đầu thiên niên kỉ II TCN</small></li><li>Sắt<br><small>cuối thiên niên kỉ II, đầu thiên niên kỉ I TCN</small></li></ol>
+  <p><b>Chuyện gì xảy ra sau đó?</b></p>
+  <ol class="luong"><li>Có công cụ kim loại</li><li>Làm ra nhiều hơn, có của dư</li><li>Một số người chiếm của dư</li><li>Có người giàu, người nghèo</li><li>Xã hội nguyên thuỷ tan rã, xã hội có giai cấp ra đời</li></ol>
+  <p><b>Ở Việt Nam:</b> thời kì này gắn với ba nền văn hoá <mark>Phùng Nguyên, Đồng Đậu, Gò Mun</mark>. Người Việt cổ dùng đồ đồng, mở rộng xuống đồng bằng và trồng lúa nước.</p>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Thứ tự vật liệu làm công cụ: đá, rồi đồng đỏ, rồi đồng thau, rồi sắt. Có của dư thì sinh ra giàu nghèo.</div>
+</div>
+<div class="buoc-the" id="c2-4" data-ten="Trò chơi: Người tối cổ hay Người tinh khôn?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: Người tối cổ hay Người tinh khôn?" data-bo="nguoi"></div>
+</div>
+<div class="buoc-the luyen" id="c2-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c2"></div></div>
+<div class="buoc-the tk" id="c2-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c2"></div></div>
+</div></div></section><section class="chang" id="chang-3" data-ten="Lịch sử: xã hội cổ đại"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">3</span><h2><span class="an">Chặng 3: </span>Lịch sử: xã hội cổ đại</h2>
+<p class="chang-phu"><b>10 phút</b>. Trong sách: phần Lịch sử, Bài 7 đến Bài 10 (Chương 3).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c3-1" data-ten="Năm nền văn minh cổ đại nhìn trong một bảng">
+<div class="the">
+  <h3>Năm nền văn minh cổ đại nhìn trong một bảng <small>Bài 7 đến Bài 10</small></h3>
+  <div class="cuon">
+    <table class="bs">
+      <tr><th>Nơi</th><th>Ở đâu</th><th>Gắn với</th><th>Một thành tựu dễ nhớ</th></tr>
+      <tr><td><b>Ai Cập</b></td><td>Đông Bắc châu Phi</td><td>sông Nin</td><td>kim tự tháp</td></tr>
+      <tr><td><b>Lưỡng Hà</b></td><td>Tây Nam Á</td><td>sông Ơ-phrát và sông Ti-grơ</td><td>hệ đếm 60</td></tr>
+      <tr><td><b>Ấn Độ</b></td><td>Nam Á</td><td>sông Ấn và sông Hằng</td><td>chữ số 0</td></tr>
+      <tr><td><b>Trung Quốc</b></td><td>Đông Á</td><td>Hoàng Hà và Trường Giang</td><td>kĩ thuật làm giấy</td></tr>
+      <tr><td><b>Hy Lạp và La Mã</b></td><td>Nam Âu</td><td>biển Địa Trung Hải</td><td>chữ cái A, B, C</td></tr>
+    </table>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c3-2" data-ten="Thành tựu của từng nền văn minh">
+<div class="vb-luoi" data-ten="Thành tựu của từng nền văn minh">
+  <div class="vb">
+    <h4>Ai Cập</h4>
+    <p class="tg">Bài 7. Bên sông Nin</p>
+    <p>Sông Nin đem phù sa và nước tưới nên nghề nông phát triển sớm. Khoảng năm 3200 TCN, vua Na-mơ (còn gọi là Mê-nét) thống nhất Ai Cập. Vua gọi là <b>pha-ra-ông</b>, nắm mọi quyền hành.</p>
+    <p class="cot-loi"><b>Thành tựu:</b> chữ tượng hình viết trên giấy pa-pi-rút. Giỏi hình học. Hệ đếm thập phân. Kĩ thuật ướp xác. Kim tự tháp, tượng Nhân sư.</p>
+  </div>
+  <div class="vb">
+    <h4>Lưỡng Hà</h4>
+    <p class="tg">Bài 7. Giữa hai sông Ơ-phrát và Ti-grơ</p>
+    <p>Lưỡng Hà nghĩa là vùng đất giữa hai con sông. Khoảng thiên niên kỉ IV TCN, người Xu-me đến đây và lập các nhà nước thành bang.</p>
+    <p class="cot-loi"><b>Thành tựu:</b> chữ hình nêm viết trên đất sét. Giỏi số học. Hệ đếm 60 (nên 1 giờ có 60 phút). Bộ luật Ha-mu-ra-bi. Vườn treo Ba-bi-lon.</p>
+  </div>
+  <div class="vb">
+    <h4>Ấn Độ</h4>
+    <p class="tg">Bài 8. Bên sông Ấn và sông Hằng</p>
+    <p>Giữa thiên niên kỉ II TCN, người A-ri-a tràn vào và đặt ra chế độ đẳng cấp Vác-na. Bốn đẳng cấp từ cao xuống thấp: Bra-man (tăng lữ), Ksa-tri-a (quý tộc, chiến binh), Vai-si-a (nông dân, thương nhân, thợ thủ công), Su-đra (những người có địa vị thấp nhất).</p>
+    <p class="cot-loi"><b>Thành tựu:</b> chữ Phạn. Phật giáo và Hin-đu giáo. Hai bộ sử thi Ma-ha-bha-ra-ta và Ra-ma-y-a-na. Mười chữ số, đặc biệt là số 0.</p>
+  </div>
+  <div class="vb">
+    <h4>Trung Quốc</h4>
+    <p class="tg">Bài 9. Bên Hoàng Hà và Trường Giang</p>
+    <p>Năm 221 TCN, <b>Tần Thuỷ Hoàng</b> thống nhất Trung Quốc, rồi thống nhất đo lường, tiền tệ, chữ viết. Xã hội có địa chủ và nông dân lĩnh canh: chế độ phong kiến được xác lập. Sau nhà Tần là: Hán, Tam quốc, Tấn, Nam – Bắc triều, Tuỳ.</p>
+    <p class="cot-loi"><b>Thành tựu:</b> Nho giáo của Khổng Tử. Chữ khắc trên mai rùa, xương thú. Bộ Sử kí của Tư Mã Thiên. Kĩ thuật làm giấy, la bàn, dụng cụ đo động đất. Vạn Lí Trường Thành.</p>
+  </div>
+  <div class="vb">
+    <h4>Hy Lạp và La Mã</h4>
+    <p class="tg">Bài 10. Ven biển Địa Trung Hải</p>
+    <p>Đất ít đồng bằng nhưng có nhiều vũng, vịnh, hải cảng tốt nên mạnh về buôn bán đường biển và thủ công nghiệp. Hy Lạp gồm nhiều nhà nước thành bang. Thành bang A-ten có nền <b>dân chủ</b>: công dân họp Đại hội nhân dân để quyết định việc lớn. La Mã từ một thành bang ở bán đảo I-ta-li-a lớn dần thành <b>đế chế</b>. Năm 27 TCN, Ốc-ta-vi-út nắm mọi quyền hành, trở thành hoàng đế.</p>
+    <p class="cot-loi"><b>Thành tựu:</b> chữ cái La-tinh (A, B, C) và chữ số La Mã (I, V, X). Dương lịch. Các nhà khoa học Ta-lét, Pi-ta-go, Ác-si-mét. Sử thi I-li-át và Ô-đi-xê. Đền Pác-tê-nông, đấu trường Cô-li-dê.</p>
+  </div>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Phương Đông (Ai Cập, Lưỡng Hà, Ấn Độ, Trung Quốc): ở bên sông lớn, làm ruộng, vua nắm mọi quyền. Phương Tây (Hy Lạp, La Mã): ở bên biển, buôn bán, có nền dân chủ.</div>
+</div>
+<div class="buoc-the" id="c3-3" data-ten="Trò chơi: thành tựu này của ai?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: thành tựu này của ai?" data-bo="vanminh"></div>
+</div>
+<div class="buoc-the luyen" id="c3-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c3"></div></div>
+<div class="buoc-the tk" id="c3-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c3"></div></div>
+</div></div></section><section class="chang" id="chang-4" data-ten="Lịch sử: Đông Nam Á đến thế kỉ X"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">4</span><h2><span class="an">Chặng 4: </span>Lịch sử: Đông Nam Á đến thế kỉ X</h2>
+<p class="chang-phu"><b>5 phút</b>. Trong sách: phần Lịch sử, Bài 11 đến Bài 13 (Chương 4).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c4-1" data-ten="Đông Nam Á và các quốc gia sơ kì">
+<div class="the">
+  <h3>Đông Nam Á và các quốc gia sơ kì <small>Bài 11</small></h3>
+  <ul>
+    <li>Đông Nam Á nằm giữa <b>Ấn Độ Dương và Thái Bình Dương</b>, là cầu nối giữa Trung Quốc và Ấn Độ. Vì vậy nơi đây được ví như “ngã tư đường” của thế giới.</li>
+    <li>Khí hậu gió mùa, mưa nhiều, hợp với <b>cây lúa nước</b>. Trồng lúa nước là nghề chính.</li>
+    <li>Từ khoảng thế kỉ VII TCN đến thế kỉ VII, các <b>quốc gia sơ kì</b> lần lượt ra đời. Trên đất Việt Nam ngày nay có <mark>Văn Lang, Âu Lạc, Chăm-pa, Phù Nam</mark>.</li>
+    <li>Các quốc gia này ra đời nhờ nghề trồng lúa nước, nghề rèn sắt, đúc đồng và việc buôn bán với Ấn Độ, Trung Quốc.</li>
+  </ul>
+</div>
+</div>
+<div class="buoc-the" id="c4-2" data-ten="Các vương quốc phong kiến, thế kỉ VII đến thế kỉ X">
+<div class="the">
+  <h3>Các vương quốc phong kiến, thế kỉ VII đến thế kỉ X <small>Bài 12</small></h3>
+  <ul>
+    <li>Nhiều vương quốc phong kiến hình thành, ví dụ Sri Vi-giay-a và Ca-lin-ga (ở In-đô-nê-xi-a ngày nay), Chân Lạp (Cam-pu-chia), Pa-gan (Mi-an-ma), Chăm-pa (Việt Nam).</li>
+    <li>Kinh tế dựa vào trồng lúa nước và <b>buôn bán đường biển</b>. Mặt hàng nổi tiếng là gia vị và hương liệu. Tuyến đường biển này về sau được gọi là Con đường Gia vị.</li>
+  </ul>
+</div>
+</div>
+<div class="buoc-the" id="c4-3" data-ten="Giao lưu văn hoá: học hỏi rồi sáng tạo">
+<div class="the">
+  <h3>Giao lưu văn hoá: học hỏi rồi sáng tạo <small>Bài 13</small></h3>
+  <div class="cuon">
+    <table class="bs">
+      <tr><th>Lĩnh vực</th><th>Đông Nam Á đã làm gì</th></tr>
+      <tr><td><b>Tín ngưỡng, tôn giáo</b></td><td>Vốn có tín ngưỡng riêng như thờ cúng tổ tiên, thờ các thần tự nhiên. Tiếp nhận thêm Phật giáo và Hin-đu giáo từ Ấn Độ.</td></tr>
+      <tr><td><b>Chữ viết</b></td><td>Học chữ Phạn của Ấn Độ rồi tạo ra chữ riêng (chữ Chăm cổ, chữ Khơ-me cổ). Người Việt tiếp thu chữ Hán.</td></tr>
+      <tr><td><b>Văn học</b></td><td>Dựa vào sử thi Ấn Độ để sáng tác những tác phẩm của mình.</td></tr>
+      <tr><td><b>Kiến trúc, điêu khắc</b></td><td>Xây nhiều đền, tháp nổi tiếng như đền Bô-rô-bu-đua (In-đô-nê-xi-a), thánh địa Mỹ Sơn (Việt Nam).</td></tr>
+    </table>
+  </div>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Đông Nam Á: ở giữa hai đại dương, giữa hai nền văn minh lớn. Trồng lúa nước, bán gia vị, học hỏi Ấn Độ và Trung Quốc rồi làm ra cái riêng.</div>
+</div>
+<div class="buoc-the luyen" id="c4-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c4"></div></div>
+<div class="buoc-the tk" id="c4-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c4"></div></div>
+</div></div></section><section class="chang" id="chang-5" data-ten="Địa lí: bản đồ"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">5</span><h2><span class="an">Chặng 5: </span>Địa lí: bản đồ</h2>
+<p class="chang-phu"><b>8 phút</b>. Trong sách: phần Địa lí, Bài 1 đến Bài 5 (Chương 1).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c5-1" data-ten="Kinh tuyến, vĩ tuyến, toạ độ địa lí">
+<div class="the co-hinh">
+  <h3>Kinh tuyến, vĩ tuyến, toạ độ địa lí <small>Bài 1</small></h3>
+  <div class="chu">
+    <ul>
+      <li><b>Kinh tuyến</b> là các nửa đường tròn nối cực Bắc với cực Nam (các đường dọc).</li>
+      <li><b>Vĩ tuyến</b> là các vòng tròn bao quanh quả Địa Cầu, song song với Xích đạo (các đường ngang).</li>
+      <li><b>Kinh tuyến gốc</b> là kinh tuyến 0°, đi qua đài thiên văn Grin-uých ở nước Anh. Bên phải nó là các kinh tuyến đông, bên trái là các kinh tuyến tây.</li>
+      <li><b>Vĩ tuyến gốc</b> là Xích đạo, 0°. Phía trên là nửa cầu Bắc, phía dưới là nửa cầu Nam.</li>
+      <li><b>Toạ độ địa lí</b> của một điểm gồm vĩ độ và kinh độ của điểm đó. Ví dụ Hà Nội ở khoảng 21°B, 106°Đ.</li>
+    </ul>
+  </div>
+  <svg viewBox="0 0 270 270" role="img" aria-label="Quả Địa Cầu với các đường kinh tuyến dọc và vĩ tuyến ngang. Xích đạo là vĩ tuyến gốc 0 độ, chia Trái Đất thành nửa cầu Bắc và nửa cầu Nam. Kinh tuyến gốc 0 độ nối cực Bắc với cực Nam">
+    <circle cx="135" cy="135" r="100" fill="#DDF3EF" stroke="#2C2A72" stroke-width="2.5"/>
+    <g fill="none" stroke="#7BA9A3" stroke-width="1.5">
+      <ellipse cx="135" cy="135" rx="40" ry="100"/><ellipse cx="135" cy="135" rx="75" ry="100"/>
+      <path d="M43.4 95h183.2M68.9 60h132.2M43.4 175h183.2M68.9 210h132.2"/>
+    </g>
+    <path d="M35 135h200" stroke="#0F766E" stroke-width="3.5"/>
+    <path d="M135 35v200" stroke="#CF2338" stroke-width="3.5"/>
+    <g font-size="12.5" font-weight="700" paint-order="stroke" stroke="#fff" stroke-width="4" stroke-linejoin="round">
+      <text x="135" y="24" text-anchor="middle" fill="#22223A">Cực Bắc</text>
+      <text x="135" y="258" text-anchor="middle" fill="#22223A">Cực Nam</text>
+      <text x="142" y="152" fill="#0F766E">Xích đạo 0°</text>
+      <text x="141" y="78" fill="#CF2338">Kinh tuyến gốc 0°</text>
+      <text x="58" y="118" fill="#22223A">Nửa cầu Bắc</text>
+      <text x="58" y="196" fill="#22223A">Nửa cầu Nam</text>
+    </g>
+  </svg>
+</div>
+</div>
+<div class="buoc-the" id="c5-2" data-ten="Tự tay thử: tìm điểm theo toạ độ">
+<div class="tq" data-tq="toa-do" data-ten="Tự tay thử: tìm điểm theo toạ độ"></div>
+</div>
+<div class="buoc-the" id="c5-3" data-ten="Bản đồ và phương hướng trên bản đồ">
+<div class="the co-hinh">
+  <h3>Bản đồ và phương hướng trên bản đồ <small>Bài 2</small></h3>
+  <div class="chu">
+    <ul>
+      <li><b>Bản đồ</b> là hình vẽ thu nhỏ một phần hoặc toàn bộ bề mặt Trái Đất lên mặt phẳng.</li>
+      <li>Bản đồ có lưới kinh, vĩ tuyến: đầu trên của kinh tuyến chỉ hướng <b>bắc</b>, đầu dưới chỉ hướng <b>nam</b>. Bên phải của vĩ tuyến là hướng <b>đông</b>, bên trái là hướng <b>tây</b>.</li>
+      <li>Bản đồ không vẽ lưới kinh, vĩ tuyến: tìm mũi tên chỉ hướng bắc rồi suy ra các hướng còn lại.</li>
+    </ul>
+  </div>
+  <svg viewBox="0 0 250 220" role="img" aria-label="Tám hướng chính: Bắc ở trên, Nam ở dưới, Đông bên phải, Tây bên trái, và bốn hướng phụ Đông Bắc, Đông Nam, Tây Nam, Tây Bắc">
+    <polygon points="160,70 134,110 160,150 120,124 80,150 106,110 80,70 120,96" fill="#DDF3EF" stroke="#7BA9A3" stroke-width="1.5"/>
+    <polygon points="120,40 130,100 190,110 130,120 120,180 110,120 50,110 110,100" fill="#fff" stroke="#2C2A72" stroke-width="2.5" stroke-linejoin="round"/>
+    <polygon points="120,40 130,100 110,100" fill="#CF2338"/>
+    <g font-size="15" font-weight="700" fill="#22223A">
+      <text x="120" y="30" text-anchor="middle" fill="#CF2338">Bắc</text>
+      <text x="120" y="200" text-anchor="middle">Nam</text>
+      <text x="196" y="115">Đông</text>
+      <text x="44" y="115" text-anchor="end">Tây</text>
+    </g>
+    <g font-size="12" fill="#55577A">
+      <text x="165" y="64">Đông Bắc</text><text x="165" y="164">Đông Nam</text>
+      <text x="75" y="164" text-anchor="end">Tây Nam</text><text x="75" y="64" text-anchor="end">Tây Bắc</text>
+    </g>
+  </svg>
+</div>
+</div>
+<div class="buoc-the" id="c5-4" data-ten="Trò chơi: tìm hướng trên bản đồ">
+<div class="tq" data-tq="la-ban" data-ten="Trò chơi: tìm hướng trên bản đồ"></div>
+</div>
+<div class="buoc-the" id="c5-5" data-ten="Tỉ lệ bản đồ">
+<div class="the">
+  <h3>Tỉ lệ bản đồ <small>Bài 3</small></h3>
+  <ul>
+    <li>Tỉ lệ bản đồ cho biết khoảng cách trên bản đồ đã thu nhỏ bao nhiêu lần so với thực tế. Có hai dạng: tỉ lệ số (ví dụ 1 : 100 000) và tỉ lệ thước.</li>
+    <li><span class="nhan">1 : 100 000</span> nghĩa là 1 cm trên bản đồ ứng với 100 000 cm, tức 1 km, ngoài thực tế.</li>
+    <li>Mẫu số càng nhỏ thì tỉ lệ càng lớn và bản đồ càng chi tiết. Bản đồ 1 : 10 000 chi tiết hơn bản đồ 1 : 1 000 000.</li>
+  </ul>
+</div>
+</div>
+<div class="buoc-the" id="c5-6" data-ten="Ví dụ mẫu: tính khoảng cách thực tế">
+<div class="vidu">
+  <h3>Ví dụ mẫu: tính khoảng cách thực tế</h3>
+  <p class="de">Trên bản đồ tỉ lệ 1 : 200 000, hai điểm cách nhau 5 cm. Ngoài thực tế, hai điểm cách nhau bao nhiêu km?</p>
+  <ol class="buoc">
+    <li><span>1 cm trên bản đồ ứng với 200 000 cm ngoài thực tế.</span></li>
+    <li><span>5 cm ứng với 5 · 200 000 = 1 000 000 cm.</span></li>
+    <li><span>Đổi ra km: bỏ đi 5 chữ số 0 (vì 1 km = 100 000 cm). 1 000 000 cm = <b>10 km</b>.</span></li>
+  </ol>
+</div>
+</div>
+<div class="buoc-the" id="c5-7" data-ten="Tự tay thử: máy đổi tỉ lệ bản đồ">
+<div class="tq" data-tq="ti-le" data-ten="Tự tay thử: máy đổi tỉ lệ bản đồ"></div>
+</div>
+<div class="buoc-the" id="c5-8" data-ten="Kí hiệu, bảng chú giải, lược đồ trí nhớ">
+<div class="the">
+  <h3>Kí hiệu, bảng chú giải, lược đồ trí nhớ <small>Bài 4, Bài 5</small></h3>
+  <div class="nhom">
+    <div><h4>Kí hiệu điểm</h4><p>Cho những thứ nằm ở một chỗ: sân bay, thủ đô, mỏ khoáng sản.</p></div>
+    <div><h4>Kí hiệu đường</h4><p>Cho những thứ kéo dài: sông, đường ô tô, đường biên giới.</p></div>
+    <div><h4>Kí hiệu diện tích</h4><p>Cho những vùng rộng: vùng trồng lúa, rừng, đất cát.</p></div>
+  </div>
+  <p><b>Cách đọc bản đồ:</b></p>
+  <ol class="luong"><li>Đọc tên bản đồ</li><li>Xem tỉ lệ</li><li>Đọc bảng chú giải</li><li>Tìm đối tượng cần xem</li></ol>
+  <p><b>Lược đồ trí nhớ</b> là hình ảnh về một nơi mà em nhớ trong đầu rồi vẽ lại, ví dụ đường từ nhà đến trường. Có hai loại: lược đồ trí nhớ đường đi và lược đồ trí nhớ khu vực.</p>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Kinh tuyến chạy dọc, vĩ tuyến chạy ngang. Trên bản đồ: trên bắc, dưới nam, phải đông, trái tây.</div>
+</div>
+<div class="buoc-the" id="c5-9" data-ten="Trò chơi: kí hiệu điểm, đường hay diện tích?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: kí hiệu điểm, đường hay diện tích?" data-bo="kihieu"></div>
+</div>
+<div class="buoc-the luyen" id="c5-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c5"></div></div>
+<div class="buoc-the tk" id="c5-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c5"></div></div>
+</div></div></section><section class="chang" id="chang-6" data-ten="Địa lí: Trái Đất trong hệ Mặt Trời"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">6</span><h2><span class="an">Chặng 6: </span>Địa lí: Trái Đất trong hệ Mặt Trời</h2>
+<p class="chang-phu"><b>8 phút</b>. Trong sách: phần Địa lí, Bài 6 đến Bài 9 (Chương 2).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c6-1" data-ten="Trái Đất trong hệ Mặt Trời">
+<div class="the">
+  <h3>Trái Đất trong hệ Mặt Trời <small>Bài 6</small></h3>
+  <div class="tq" data-tq="hanh-tinh"></div>
+
+  <ul>
+    <li>Hệ Mặt Trời có <b>8 hành tinh</b>. Tính từ Mặt Trời ra, Trái Đất đứng <b>thứ 3</b>.</li>
+    <li>Trái Đất có dạng <b>hình cầu</b>. Bán kính ở Xích đạo là 6 378 km. Diện tích bề mặt khoảng 510 triệu km².</li>
+  </ul>
+</div>
+</div>
+<div class="buoc-the" id="c6-2" data-ten="Hai chuyển động của Trái Đất">
+<div class="hai-cot" data-ten="Hai chuyển động của Trái Đất">
+  <div class="the">
+    <h3>Trái Đất tự quay quanh trục <small>Bài 7</small></h3>
+    <ul>
+      <li>Hướng quay: từ <b>tây sang đông</b>.</li>
+      <li>Quay một vòng hết <b>24 giờ</b> (một ngày đêm).</li>
+      <li>Trục Trái Đất nghiêng 66°33′ so với mặt phẳng quỹ đạo.</li>
+    </ul>
+    <p><b>Ba hệ quả:</b></p>
+    <ol>
+      <li><b>Ngày đêm luân phiên.</b> Trái Đất hình cầu nên lúc nào cũng chỉ một nửa được chiếu sáng. Nhờ tự quay mà nơi nào cũng lần lượt có ngày, có đêm.</li>
+      <li><b>Giờ trên Trái Đất.</b> Bề mặt Trái Đất chia thành 24 khu vực giờ. Việt Nam ở khu vực giờ số 7.</li>
+      <li><b>Vật chuyển động bị lệch hướng.</b> Ở nửa cầu Bắc lệch về bên phải, ở nửa cầu Nam lệch về bên trái.</li>
+    </ol>
+  </div>
+  <div class="the">
+    <h3>Trái Đất quay quanh Mặt Trời <small>Bài 8</small></h3>
+    <ul>
+      <li>Quỹ đạo hình elip gần tròn.</li>
+      <li>Hướng chuyển động: từ <b>tây sang đông</b>.</li>
+      <li>Quay một vòng hết <b>365 ngày 6 giờ</b> (một năm).</li>
+      <li>Trong khi quay, trục Trái Đất luôn nghiêng và không đổi hướng.</li>
+    </ul>
+    <p><b>Hai hệ quả:</b></p>
+    <ol>
+      <li><b>Các mùa.</b> Nửa cầu nào ngả về phía Mặt Trời thì nhận nhiều ánh sáng và nhiệt: đó là mùa nóng. Hai nửa cầu có mùa trái ngược nhau.</li>
+      <li><b>Ngày đêm dài ngắn theo mùa.</b> Mùa nóng ngày dài, đêm ngắn. Mùa lạnh ngày ngắn, đêm dài.</li>
+    </ol>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c6-3" data-ten="Trò chơi: hệ quả của chuyển động nào?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: hệ quả của chuyển động nào?" data-bo="quay"></div>
+</div>
+<div class="buoc-the" id="c6-4" data-ten="Bốn ngày đặc biệt trong năm (ở nửa cầu Bắc)">
+<div class="the">
+  <h3>Bốn ngày đặc biệt trong năm (ở nửa cầu Bắc)</h3>
+  <div class="cuon">
+    <table class="bs">
+      <tr><th>Ngày</th><th>Tên gọi</th><th>Ở nửa cầu Bắc</th></tr>
+      <tr><td>21 tháng 3</td><td>Xuân phân</td><td>Ngày dài bằng đêm.</td></tr>
+      <tr><td>22 tháng 6</td><td>Hạ chí</td><td>Nửa cầu Bắc ngả về phía Mặt Trời nhiều nhất: mùa nóng, ngày dài nhất.</td></tr>
+      <tr><td>23 tháng 9</td><td>Thu phân</td><td>Ngày dài bằng đêm.</td></tr>
+      <tr><td>22 tháng 12</td><td>Đông chí</td><td>Nửa cầu Bắc chếch xa Mặt Trời nhất: mùa lạnh, ngày ngắn nhất.</td></tr>
+    </table>
+  </div>
+  <p>Ở nửa cầu Nam thì ngược lại. Riêng ở Xích đạo, quanh năm ngày và đêm dài bằng nhau.</p>
+</div>
+</div>
+<div class="buoc-the" id="c6-5" data-ten="Tự tay thử: trục nghiêng làm nên mùa">
+<div class="tq" data-tq="mua" data-ten="Tự tay thử: trục nghiêng làm nên mùa"></div>
+</div>
+<div class="buoc-the" id="c6-6" data-ten="Tìm phương hướng ngoài thực tế">
+<div class="the">
+  <h3>Tìm phương hướng ngoài thực tế <small>Bài 9</small></h3>
+  <ul>
+    <li><b>Dùng la bàn:</b> kim nam châm của la bàn luôn nằm theo hướng bắc – nam. Xoay la bàn cho vạch chữ N (bắc) trùng với đầu kim chỉ hướng bắc rồi đọc các hướng còn lại.</li>
+    <li><b>Dựa vào Mặt Trời:</b> buổi sáng Mặt Trời mọc ở hướng đông, buổi chiều lặn ở hướng tây. Em đứng dang hai tay, <b>tay phải chỉ về phía Mặt Trời mọc</b>: tay phải là đông, tay trái là tây, trước mặt là bắc, sau lưng là nam.</li>
+  </ul>
+</div>
+<div class="nho"><b>Mẹo nhớ</b>Tự quay quanh trục: 24 giờ, sinh ra ngày và đêm. Quay quanh Mặt Trời: 365 ngày 6 giờ, sinh ra các mùa. Cả hai đều theo hướng từ tây sang đông.</div>
+</div>
+<div class="buoc-the luyen" id="c6-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c6"></div></div>
+<div class="buoc-the tk" id="c6-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c6"></div></div>
+</div></div></section><section class="chang" id="chang-7" data-ten="Địa lí: cấu tạo Trái Đất và địa hình"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true">7</span><h2><span class="an">Chặng 7: </span>Địa lí: cấu tạo Trái Đất và địa hình</h2>
+<p class="chang-phu"><b>7 phút</b>. Trong sách: phần Địa lí, Bài 10 đến Bài 14 (Chương 3).</p></div>
+<div class="khoi">
+<div class="buoc-the" id="c7-1" data-ten="Bên trong Trái Đất có gì?">
+<div class="the">
+  <h3>Bên trong Trái Đất có gì? <small>Bài 10</small></h3>
+  <svg class="hinh-vua" viewBox="0 0 400 230" role="img" aria-label="Trái Đất cắt ngang gồm ba lớp từ ngoài vào trong: vỏ Trái Đất dày 5 đến 70 ki-lô-mét, ở thể rắn; lớp man-ti dày khoảng 2900 ki-lô-mét, từ quánh dẻo đến rắn; nhân có bán kính khoảng 3400 ki-lô-mét, từ lỏng đến rắn">
+    <circle cx="112" cy="115" r="102" fill="#7A5A3A"/>
+    <circle cx="112" cy="115" r="96" fill="#E8894A"/>
+    <circle cx="112" cy="115" r="53" fill="#F6C945"/>
+    <g stroke="#22223A" stroke-width="1.5"><path d="M196 62h34M176 115h54M140 150l90 26"/></g>
+    <circle cx="196" cy="62" r="3" fill="#22223A"/><circle cx="176" cy="115" r="3" fill="#22223A"/><circle cx="140" cy="150" r="3" fill="#22223A"/>
+    <g font-size="14" fill="#22223A">
+      <text x="236" y="58" font-weight="700">Vỏ Trái Đất</text><text x="236" y="76" font-size="12.5">dày 5 đến 70 km, rắn</text>
+      <text x="236" y="112" font-weight="700">Man-ti</text><text x="236" y="130" font-size="12.5">dày khoảng 2 900 km,</text><text x="236" y="146" font-size="12.5">quánh dẻo đến rắn</text>
+      <text x="236" y="176" font-weight="700">Nhân</text><text x="236" y="194" font-size="12.5">bán kính khoảng 3 400 km,</text><text x="236" y="210" font-size="12.5">lỏng đến rắn</text>
+    </g>
+  </svg>
+  <ul>
+    <li>Trái Đất có <b>ba lớp</b>. Từ ngoài vào trong: vỏ Trái Đất, man-ti, nhân.</li>
+    <li>Lớp vỏ không liền một khối mà gồm nhiều <b>mảng kiến tạo</b> nằm kề nhau. Có <b>7 mảng lớn</b>: Âu – Á, Thái Bình Dương, Ấn Độ – Ô-xtrây-li-a, Phi, Bắc Mỹ, Nam Mỹ, Nam Cực. Việt Nam nằm trên mảng Âu – Á.</li>
+    <li>Các mảng di chuyển rất chậm. Chúng có thể <b>xô vào nhau</b> hoặc <b>tách xa nhau</b>. Nơi các mảng tiếp xúc hay có núi cao, núi lửa và động đất.</li>
+  </ul>
+</div>
+</div>
+<div class="buoc-the" id="c7-2" data-ten="Nội sinh và ngoại sinh">
+<div class="hai-cot" data-ten="Nội sinh và ngoại sinh">
+  <div class="the">
+    <h3>Quá trình nội sinh <small>Bài 11</small></h3>
+    <p>Xảy ra <b>trong lòng</b> Trái Đất.</p>
+    <p>Làm cho bề mặt <b>gồ ghề hơn</b>: nâng lên thành núi, gây ra núi lửa, động đất.</p>
+  </div>
+  <div class="the">
+    <h3>Quá trình ngoại sinh <small>Bài 11</small></h3>
+    <p>Xảy ra <b>bên ngoài</b>, ngay trên bề mặt, do mưa, gió, nước chảy, nắng nóng.</p>
+    <p>Phá huỷ đá, cuốn đi rồi bồi đắp chỗ khác, làm cho bề mặt <b>bằng phẳng hơn</b>.</p>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c7-3" data-ten="Trò chơi: nội sinh hay ngoại sinh?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: nội sinh hay ngoại sinh?" data-bo="noingoai"></div>
+</div>
+<div class="buoc-the" id="c7-4" data-ten="Núi lửa và động đất">
+<div class="the">
+  <h3>Núi lửa và động đất <small>Bài 12</small></h3>
+  <ul>
+    <li><b>Núi lửa:</b> vật chất nóng chảy (mac-ma) ở dưới sâu phun trào lên mặt đất.</li>
+    <li><b>Động đất:</b> mặt đất rung chuyển đột ngột, mạnh, làm đổ nhà cửa, đường sá.</li>
+    <li>Cả hai hay xảy ra ở nơi các mảng kiến tạo tiếp xúc nhau, nhiều nhất là quanh Thái Bình Dương (“Vành đai lửa Thái Bình Dương”).</li>
+    <li><b>Khi có động đất:</b> đang ở trong nhà thì chui xuống gầm bàn chắc chắn và che đầu, tránh xa cửa kính, không dùng thang máy. Đang ở ngoài trời thì tránh xa nhà cao tầng, cột điện.</li>
+  </ul>
+</div>
+</div>
+<div class="buoc-the" id="c7-5" data-ten="Bốn dạng địa hình chính">
+<div class="the">
+  <h3>Bốn dạng địa hình chính <small>Bài 13</small></h3>
+  <svg viewBox="0 0 396 212" role="img" aria-label="Lát cắt minh hoạ bốn dạng địa hình: đồng bằng thấp và phẳng, đồi đỉnh tròn sườn thoải, cao nguyên cao trên 500 mét có bề mặt khá phẳng và sườn dốc, núi cao trên 500 mét có đỉnh nhọn và sườn dốc">
+    <g transform="scale(.6 1)"><path d="M0 176L24 166H150Q172 144 194 156Q216 138 240 158Q256 164 276 164L296 104L306 100Q364 94 424 100L444 156H468L506 44L530 84L560 26L606 126L640 156H660V190H0Z" fill="#DDF3EF" stroke="#2C2A72" stroke-width="2.5" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g>
+    <path d="M0 176H396" stroke="#4D6FD0" stroke-width="2" stroke-dasharray="6 4"/>
+    <path d="M0 156H396M0 126H396" stroke="#9AA0B8" stroke-width="1" stroke-dasharray="3 5"/>
+    <g font-size="12" fill="#55577A"><text x="4" y="206">Nét đứt màu xanh: mực nước biển (0 m)</text><text x="4" y="152">200 m</text><text x="4" y="122">500 m</text></g>
+    <g font-size="14" font-weight="700" text-anchor="middle" fill="#22223A">
+      <text x="62" y="112">Đồng bằng</text><text x="128" y="134">Đồi</text><text x="216" y="84">Cao nguyên</text><text x="336" y="16">Núi</text>
+    </g>
+  </svg>
+
+  <div class="cuon">
+    <table class="bs">
+      <tr><th>Dạng địa hình</th><th>Độ cao</th><th>Hình dáng</th></tr>
+      <tr><td><b>Núi</b></td><td>Trên 500 m so với mực nước biển</td><td>Nhô cao rõ rệt, đỉnh nhọn, sườn dốc</td></tr>
+      <tr><td><b>Đồi</b></td><td>Không quá 200 m so với vùng đất xung quanh</td><td>Đỉnh tròn, sườn thoải</td></tr>
+      <tr><td><b>Cao nguyên</b></td><td>Trên 500 m so với mực nước biển</td><td>Bề mặt khá bằng phẳng hoặc gợn sóng, sườn dốc</td></tr>
+      <tr><td><b>Đồng bằng</b></td><td>Thường dưới 200 m so với mực nước biển</td><td>Thấp, bằng phẳng hoặc hơi gợn sóng</td></tr>
+    </table>
+  </div>
+</div>
+</div>
+<div class="buoc-the" id="c7-6" data-ten="Khoáng sản và lược đồ địa hình">
+<div class="the">
+  <h3>Khoáng sản và lược đồ địa hình <small>Bài 13, Bài 14</small></h3>
+  <p><b>Khoáng sản</b> chia thành ba nhóm:</p>
+  <div class="nhom">
+    <div><h4>Năng lượng</h4><p>than đá, dầu mỏ, khí đốt</p></div>
+    <div><h4>Kim loại</h4><p>sắt, đồng, bô-xít, vàng</p></div>
+    <div><h4>Phi kim loại</h4><p>đá vôi, cát, muối mỏ, a-pa-tit</p></div>
+  </div>
+  <p><b>Đọc lược đồ địa hình (Bài 14):</b> đường đồng mức là đường nối những điểm có cùng độ cao. Các đường đồng mức càng gần nhau thì sườn càng dốc, càng xa nhau thì sườn càng thoải.</p>
+</div>
+</div>
+<div class="buoc-the" id="c7-7" data-ten="Trò chơi: khoáng sản thuộc nhóm nào?">
+<div class="tq" data-tq="phan-loai" data-ten="Trò chơi: khoáng sản thuộc nhóm nào?" data-bo="khoangsan"></div>
+<div class="nho"><b>Mẹo nhớ</b>Nội sinh ở trong, làm đất nhô lên. Ngoại sinh ở ngoài, làm đất mòn đi. Núi và cao nguyên đều cao trên 500 m, nhưng núi thì nhọn, cao nguyên thì phẳng.</div>
+</div>
+<div class="buoc-the luyen" id="c7-lt" data-ten="Luyện tập thêm"><div class="quiz" data-quiz="c7"></div></div>
+<div class="buoc-the tk" id="c7-tk" data-ten="Tổng kết chặng"><div class="tong-ket" data-tk="c7"></div></div>
+</div></div></section>
+<section class="chang" id="kiem-tra" data-ten="Bài kiểm tra cuối giờ"><div class="khung">
+<div class="chang-dau"><span class="chang-so" aria-hidden="true" style="background:var(--do);font-size:26px">KT</span><h2>Bài kiểm tra cuối giờ</h2>
+<p class="chang-phu"><b>8 phút</b>. 19 câu lấy từ cả 7 chặng.</p></div>
+<div class="khoi"><div class="buoc-the" id="kt-1" data-ten="Bài kiểm tra"><div class="quiz" id="bai-kt"></div></div></div></div></section>
+</main>
+</div>
+<footer class="chan"><div class="khung"><h2>Nguồn và phạm vi</h2>
+<p>Sách Lịch sử và Địa lí 6 chỉ có một quyển cho cả năm. Trang này gồm phần thường học trong học kì 1: Lịch sử từ Bài 1 đến Bài 13 (Chương 1 đến Chương 4) và Địa lí từ Bài 1 đến Bài 14 (Chương 1 đến Chương 3). Mỗi trường có thể chia chương trình hơi khác nhau, vì vậy học sinh nên hỏi thầy cô xem bài kiểm tra học kì của trường mình dừng ở bài nào. Lời giảng, sơ đồ và câu hỏi do người soạn tự viết theo nội dung sách. Các hình vẽ là hình minh hoạ, không vẽ đúng tỉ lệ.</p><ul><li><a href="https://loigiaihay.com/sgk-lich-su-va-dia-li-6-pdf-lich-su-va-dia-li-6-ket-noi-tri-thuc-a176369.html">Sách giáo khoa Lịch sử và Địa lí 6, Kết nối tri thức (bản xem trực tuyến trên loigiaihay.com)</a></li><li><a href="https://vietjack.com/lich-su-6-ket-noi/giai-lich-su-va-dia-li-6-ket-noi.jsp">Mục lục Lịch sử và Địa lí 6 Kết nối tri thức (vietjack.com)</a></li><li><a href="https://vietjack.com/lich-su-6-ket-noi/ly-thuyet-bai-9-trung-quoc-tu-thoi-co-dai-den-the-ki-vii.jsp">Lý thuyết Lịch sử 6 Kết nối tri thức, Bài 9 (vietjack.com)</a></li><li><a href="https://vietjack.com/lich-su-6-ket-noi/ly-thuyet-bai-7-ai-cap-va-luong-ha-co-dai.jsp">Lý thuyết Lịch sử 6 Kết nối tri thức, Bài 7 (vietjack.com)</a></li><li><a href="https://vietjack.com/dia-li-6-ket-noi/ly-thuyet-bai-8-chuyen-dong-cua-trai-dat-quanh-mat-troi-va-he-qua.jsp">Lý thuyết Địa lí 6 Kết nối tri thức, Chương 2 và Bài 8 (vietjack.com)</a></li><li><a href="https://vietjack.com/dia-li-6-ket-noi/ly-thuyet-bai-13-cac-dang-dia-hinh-chinh-tren-trai-dat-khoang-san.jsp">Lý thuyết Địa lí 6 Kết nối tri thức, Bài 13 (vietjack.com)</a></li></ul>
+<p>Tiến độ và điểm chỉ lưu trên trình duyệt của máy này. Đổi máy hoặc xoá dữ liệu trình duyệt thì tiến độ bắt đầu lại.</p></div></footer>
+</div>
+<div class="man" id="man"></div>
+<nav class="day" id="day" aria-label="Chuyển thẻ"><div class="khung">
+<button type="button" class="nut phu" id="lui">Trước</button>
+<span id="vi-tri" aria-live="polite"></span><button type="button" class="nghe" id="nghe" hidden>Nghe đọc</button>
+<button type="button" class="nut" id="toi">Tiếp</button>
+</div></nav>
+<script>
+window.LESSON = {id: "sudia6", ten: "Lịch sử và Địa lí 6 học kì 1 trong 60 phút"};
+(function (L) {
+  L.quiz = {
+    c1: [
+      { t: 'mc', q: 'Lịch sử là gì?', a: ['Những gì đã xảy ra trong quá khứ', 'Những gì sẽ xảy ra trong tương lai', 'Những câu chuyện do con người tưởng tượng ra', 'Các hiện tượng thời tiết'], why: 'Lịch sử là tất cả những gì đã xảy ra trong quá khứ.' },
+      { t: 'match', q: 'Ghép mỗi thứ với loại tư liệu của nó.', pairs: [['Trống đồng Đông Sơn', 'Tư liệu hiện vật'], ['Truyện Thánh Gióng', 'Tư liệu truyền miệng'], ['Bộ sách sử cũ', 'Tư liệu chữ viết']], why: 'Trống đồng là đồ vật người xưa để lại: hiện vật. Truyện Thánh Gióng được kể từ đời này sang đời khác: truyền miệng. Sách sử là bản ghi chép: chữ viết.' },
+      { t: 'mc', q: 'Loại tư liệu nào đáng tin cậy nhất?', a: ['Tư liệu gốc', 'Phim cổ trang', 'Tiểu thuyết lịch sử', 'Truyện tranh'], why: 'Tư liệu gốc ra đời đúng lúc sự kiện xảy ra và liên quan trực tiếp đến sự kiện nên đáng tin cậy nhất.' },
+      { t: 'fill', q: 'Một thế kỉ có bao nhiêu năm?', ans: ['100'], unit: 'năm', why: '1 thập kỉ = 10 năm. 1 thế kỉ = 100 năm. 1 thiên niên kỉ = 1 000 năm.' },
+      { t: 'mc', q: 'Năm 938 (chiến thắng Bạch Đằng) thuộc thế kỉ nào?', a: ['Thế kỉ X', 'Thế kỉ IX', 'Thế kỉ VIII', 'Thế kỉ XI'], hint: 'Lấy số trăm cộng thêm 1.', why: 'Số trăm là 9. Lấy 9 + 1 = 10. Năm 938 thuộc thế kỉ X.' },
+      { t: 'fill', q: 'Khởi nghĩa Hai Bà Trưng nổ ra năm 40. Sự kiện đó cách năm 2025 bao nhiêu năm?', ans: ['1985'], show: '1 985', unit: 'năm', expr: '2025-40', why: 'Hai năm đều sau Công nguyên nên lấy năm lớn trừ năm nhỏ: 2025 − 40 = 1 985 năm.' },
+      { t: 'mc', q: 'Dương lịch được tính dựa vào đâu?', a: ['Chu kì Trái Đất quay quanh Mặt Trời', 'Chu kì Mặt Trăng quay quanh Trái Đất', 'Mùa lúa chín', 'Mực nước sông lên xuống'], why: 'Dương lịch dựa vào chuyển động của Trái Đất quanh Mặt Trời. Âm lịch dựa vào chuyển động của Mặt Trăng quanh Trái Đất.' }
+    ],
+    c2: [
+      { t: 'order', q: 'Sắp xếp ba chặng tiến hoá từ vượn thành người theo thứ tự từ sớm đến muộn.', items: ['Vượn người', 'Người tối cổ', 'Người tinh khôn'], sep: ' → ', why: 'Vượn người (5 đến 6 triệu năm trước), rồi Người tối cổ (khoảng 4 triệu năm trước), rồi Người tinh khôn (khoảng 15 vạn năm trước).' },
+      { t: 'mc', q: 'Người tinh khôn xuất hiện cách nay khoảng bao lâu?', a: ['15 vạn năm', '4 triệu năm', '5 đến 6 triệu năm', '2 000 năm'], why: 'Người tinh khôn xuất hiện cách nay khoảng 15 vạn năm, tức 150 000 năm.' },
+      { t: 'mc', q: 'Ở Việt Nam, răng của Người tối cổ được tìm thấy ở đâu?', a: ['Hang Thẩm Khuyên, Thẩm Hai (Lạng Sơn)', 'Cố đô Huế', 'Thành Cổ Loa (Hà Nội)', 'Thánh địa Mỹ Sơn (Quảng Nam)'], why: 'Các nhà khảo cổ tìm thấy răng Người tối cổ trong hang Thẩm Khuyên và Thẩm Hai ở Lạng Sơn.' },
+      { t: 'mc', q: 'Người tinh khôn sống theo tổ chức xã hội nào?', a: ['Công xã thị tộc', 'Bầy người nguyên thuỷ', 'Nhà nước thành bang', 'Đế chế'], why: 'Người tối cổ sống thành bầy người nguyên thuỷ. Người tinh khôn sống thành thị tộc, nhiều thị tộc hợp thành bộ lạc.' },
+      { t: 'order', q: 'Sắp xếp các kim loại theo thứ tự con người tìm ra và sử dụng.', items: ['đồng đỏ', 'đồng thau', 'sắt'], sep: ' → ', why: 'Đồng đỏ (thiên niên kỉ IV TCN), rồi đồng thau (đầu thiên niên kỉ II TCN), rồi sắt (cuối thiên niên kỉ II, đầu thiên niên kỉ I TCN).' },
+      { t: 'mc', q: 'Vì sao xã hội nguyên thuỷ tan rã?', a: ['Vì công cụ kim loại giúp làm ra của dư, từ đó có người giàu và người nghèo', 'Vì con người bỏ nghề săn bắt', 'Vì không còn đá để làm công cụ', 'Vì thời tiết lạnh đi'], why: 'Nhờ công cụ kim loại, con người làm ra nhiều hơn mức cần dùng. Một số người chiếm phần dư đó nên giàu lên. Xã hội chia thành người giàu, người nghèo và xã hội nguyên thuỷ tan rã.' }
+    ],
+    c3: [
+      { t: 'match', q: 'Ghép mỗi nền văn minh với dòng sông của nó.', pairs: [['Ai Cập', 'sông Nin'], ['Lưỡng Hà', 'sông Ơ-phrát và Ti-grơ'], ['Ấn Độ', 'sông Ấn và sông Hằng'], ['Trung Quốc', 'Hoàng Hà và Trường Giang']], why: 'Bốn nền văn minh phương Đông đều ra đời bên những con sông lớn, nơi đất đai màu mỡ, dễ trồng trọt.' },
+      { t: 'mc', q: 'Vua Ai Cập cổ đại được gọi là gì?', a: ['Pha-ra-ông', 'Thiên tử', 'Tù trưởng', 'Tộc trưởng'], why: 'Vua Ai Cập gọi là pha-ra-ông, có quyền lực cao nhất.' },
+      { t: 'mc', q: 'Hệ đếm lấy số 60 làm cơ sở (nên 1 giờ có 60 phút) là thành tựu của cư dân nào?', a: ['Lưỡng Hà', 'Ai Cập', 'Ấn Độ', 'Hy Lạp'], why: 'Người Lưỡng Hà giỏi số học và dùng hệ đếm 60. Người Ai Cập dùng hệ đếm thập phân.' },
+      { t: 'order', q: 'Sắp xếp bốn đẳng cấp ở Ấn Độ cổ đại từ cao xuống thấp.', items: ['Bra-man', 'Ksa-tri-a', 'Vai-si-a', 'Su-đra'], sep: ' → ', why: 'Bra-man (tăng lữ), Ksa-tri-a (quý tộc, chiến binh), Vai-si-a (nông dân, thương nhân, thợ thủ công), Su-đra (những người có địa vị thấp nhất).' },
+      { t: 'mc', q: 'Ai thống nhất Trung Quốc vào năm 221 TCN?', a: ['Tần Thuỷ Hoàng', 'Khổng Tử', 'Tư Mã Thiên', 'Lưu Bang'], why: 'Năm 221 TCN, Tần Thuỷ Hoàng thống nhất Trung Quốc. Khổng Tử lập ra Nho giáo. Tư Mã Thiên viết bộ Sử kí. Lưu Bang lập ra nhà Hán.' },
+      { t: 'mc', q: 'Chữ số 0 là thành tựu của nền văn minh nào?', a: ['Ấn Độ', 'Ai Cập', 'La Mã', 'Lưỡng Hà'], why: 'Người Ấn Độ sáng tạo ra hệ thống mười chữ số, đặc biệt là chữ số 0.' },
+      { t: 'mc', q: 'Vì sao Hy Lạp và La Mã mạnh về buôn bán đường biển?', a: ['Vì có nhiều vũng, vịnh, hải cảng tốt', 'Vì có đồng bằng phù sa rất rộng', 'Vì có nhiều sa mạc', 'Vì nằm xa biển'], why: 'Bờ biển Hy Lạp và La Mã khúc khuỷu, nhiều vũng vịnh kín gió, tiện cho tàu thuyền đi lại, buôn bán.' },
+      { t: 'match', q: 'Ghép công trình với nơi xây dựng.', pairs: [['Kim tự tháp', 'Ai Cập'], ['Vườn treo Ba-bi-lon', 'Lưỡng Hà'], ['Vạn Lí Trường Thành', 'Trung Quốc'], ['Đền Pác-tê-nông', 'Hy Lạp']], why: 'Kim tự tháp ở Ai Cập. Vườn treo Ba-bi-lon ở Lưỡng Hà. Vạn Lí Trường Thành ở Trung Quốc. Đền Pác-tê-nông ở Hy Lạp.' }
+    ],
+    c4: [
+      { t: 'mc', q: 'Đông Nam Á nằm giữa hai đại dương nào?', a: ['Ấn Độ Dương và Thái Bình Dương', 'Đại Tây Dương và Ấn Độ Dương', 'Thái Bình Dương và Đại Tây Dương', 'Bắc Băng Dương và Thái Bình Dương'], why: 'Đông Nam Á nằm giữa Ấn Độ Dương và Thái Bình Dương, nối Trung Quốc với Ấn Độ.' },
+      { t: 'multi', q: 'Chọn <u>tất cả</u> các quốc gia sơ kì ra đời trên đất Việt Nam ngày nay.', a: ['Văn Lang', 'Chăm-pa', 'Phù Nam', 'Pa-gan', 'Sri Vi-giay-a'], ok: [0, 1, 2], why: 'Văn Lang, Âu Lạc, Chăm-pa, Phù Nam ra đời trên đất Việt Nam ngày nay. Pa-gan ở Mi-an-ma. Sri Vi-giay-a ở In-đô-nê-xi-a.' },
+      { t: 'mc', q: 'Nghề chính của cư dân Đông Nam Á thời cổ là gì?', a: ['Trồng lúa nước', 'Chăn nuôi du mục', 'Khai thác mỏ', 'Đánh bắt cá voi'], why: 'Khí hậu gió mùa, mưa nhiều rất hợp với cây lúa nước.' },
+      { t: 'mc', q: 'Mặt hàng nổi tiếng mà các vương quốc Đông Nam Á bán cho thương nhân nước ngoài là gì?', a: ['Gia vị và hương liệu', 'Lụa tơ tằm', 'Giấy viết', 'Ngựa chiến'], why: 'Gia vị, hương liệu của Đông Nam Á rất được ưa chuộng. Tuyến đường biển buôn bán các mặt hàng này về sau gọi là Con đường Gia vị.' },
+      { t: 'mc', q: 'Hai tôn giáo từ Ấn Độ truyền vào Đông Nam Á là:', a: ['Phật giáo và Hin-đu giáo', 'Nho giáo và Đạo giáo', 'Thiên Chúa giáo và Hồi giáo', 'Không có tôn giáo nào'], why: 'Cùng với việc buôn bán, Phật giáo và Hin-đu giáo từ Ấn Độ được truyền vào Đông Nam Á.' }
+    ],
+    c5: [
+      { t: 'mc', q: 'Kinh tuyến gốc (0°) đi qua nơi nào?', a: ['Đài thiên văn Grin-uých ở nước Anh', 'Thủ đô Hà Nội', 'Cực Bắc và thủ đô Bắc Kinh', 'Đường Xích đạo'], why: 'Kinh tuyến gốc là kinh tuyến 0°, đi qua đài thiên văn Grin-uých ở ngoại ô Luân Đôn, nước Anh.' },
+      { t: 'mc', q: 'Vĩ tuyến gốc (0°) còn có tên là gì?', a: ['Xích đạo', 'Kinh tuyến gốc', 'Chí tuyến Bắc', 'Vòng cực Nam'], why: 'Vĩ tuyến gốc là Xích đạo, chia Trái Đất thành nửa cầu Bắc và nửa cầu Nam.' },
+      { t: 'mc', q: 'Trên bản đồ có lưới kinh, vĩ tuyến, đầu trên của kinh tuyến chỉ hướng nào?', a: ['Bắc', 'Nam', 'Đông', 'Tây'], why: 'Đầu trên kinh tuyến chỉ hướng bắc, đầu dưới chỉ hướng nam.' },
+      { t: 'fill', q: 'Bản đồ có tỉ lệ 1 : 100 000. Hai điểm cách nhau 3 cm trên bản đồ thì ngoài thực tế cách nhau bao nhiêu km?', unit: 'km', ans: ['3'], expr: '3*100000/100000', why: '1 cm ứng với 100 000 cm = 1 km. Vậy 3 cm ứng với 3 km.' },
+      { t: 'fill', q: 'Bản đồ có tỉ lệ 1 : 500 000. Hai điểm cách nhau 4 cm trên bản đồ thì ngoài thực tế cách nhau bao nhiêu km?', unit: 'km', ans: ['20'], expr: '4*500000/100000', hint: '1 km = 100 000 cm.', why: '4 · 500 000 = 2 000 000 cm. Bỏ 5 chữ số 0 để đổi ra km: 20 km.' },
+      { t: 'match', q: 'Ghép đối tượng với loại kí hiệu bản đồ thường dùng.', pairs: [['Sân bay', 'Kí hiệu điểm'], ['Con sông', 'Kí hiệu đường'], ['Vùng trồng lúa', 'Kí hiệu diện tích']], why: 'Sân bay nằm ở một chỗ: kí hiệu điểm. Sông kéo dài: kí hiệu đường. Vùng trồng lúa trải rộng: kí hiệu diện tích.' },
+      { t: 'mc', q: 'Bản đồ nào vẽ chi tiết nhất?', a: ['Tỉ lệ 1 : 10 000', 'Tỉ lệ 1 : 100 000', 'Tỉ lệ 1 : 500 000', 'Tỉ lệ 1 : 1 000 000'], fixed: true, why: 'Mẫu số càng nhỏ thì tỉ lệ càng lớn, bản đồ càng chi tiết. Trong bốn bản đồ, 10 000 là mẫu số nhỏ nhất.' }
+    ],
+    c6: [
+      { t: 'mc', q: 'Tính từ Mặt Trời ra, Trái Đất là hành tinh thứ mấy?', a: ['Thứ 3', 'Thứ 2', 'Thứ 4', 'Thứ 5'], fixed: true, why: 'Thứ tự: Thuỷ tinh, Kim tinh, Trái Đất. Trái Đất đứng thứ 3.' },
+      { t: 'mc', q: 'Trái Đất tự quay một vòng quanh trục hết bao lâu?', a: ['24 giờ', '12 giờ', '30 ngày', '365 ngày'], why: 'Trái Đất tự quay một vòng hết 24 giờ, tức một ngày đêm.' },
+      { t: 'mc', q: 'Vì sao khắp nơi trên Trái Đất đều lần lượt có ngày và đêm?', a: ['Vì Trái Đất hình cầu và tự quay quanh trục', 'Vì Mặt Trời quay quanh Trái Đất', 'Vì Mặt Trăng che Mặt Trời', 'Vì Trái Đất đứng yên'], why: 'Trái Đất hình cầu nên chỉ một nửa được chiếu sáng. Nhờ Trái Đất tự quay mà nơi nào cũng lần lượt quay ra phía sáng rồi phía tối.' },
+      { t: 'mc', q: 'Trái Đất quay một vòng quanh Mặt Trời hết bao lâu?', a: ['365 ngày 6 giờ', '24 giờ', '30 ngày', '100 ngày'], why: 'Một vòng quanh Mặt Trời hết 365 ngày 6 giờ, tức một năm.' },
+      { t: 'mc', q: 'Ngày 22 tháng 6, ở nửa cầu Bắc là mùa gì và ngày, đêm thế nào?', a: ['Mùa nóng, ngày dài hơn đêm', 'Mùa lạnh, ngày ngắn hơn đêm', 'Mùa nóng, ngày ngắn hơn đêm', 'Mùa lạnh, ngày dài hơn đêm'], why: 'Ngày 22 tháng 6, nửa cầu Bắc ngả về phía Mặt Trời nhiều nhất nên là mùa nóng và có ngày dài, đêm ngắn.' },
+      { t: 'mc', q: 'Việt Nam nằm ở khu vực giờ số mấy?', a: ['Số 7', 'Số 0', 'Số 9', 'Số 12'], why: 'Việt Nam nằm ở khu vực giờ số 7.' },
+      { t: 'mc', q: 'Buổi sáng, em đứng dang hai tay, tay phải chỉ về phía Mặt Trời mọc. Trước mặt em là hướng nào?', a: ['Bắc', 'Nam', 'Đông', 'Tây'], why: 'Mặt Trời mọc ở hướng đông. Tay phải chỉ hướng đông thì tay trái là tây, trước mặt là bắc, sau lưng là nam.' }
+    ],
+    c7: [
+      { t: 'order', q: 'Sắp xếp ba lớp của Trái Đất theo thứ tự từ ngoài vào trong.', items: ['Vỏ Trái Đất', 'Man-ti', 'Nhân'], sep: ' → ', why: 'Ngoài cùng là vỏ Trái Đất, ở giữa là man-ti, trong cùng là nhân.' },
+      { t: 'mc', q: 'Trái Đất có bao nhiêu mảng kiến tạo lớn?', a: ['7', '5', '9', '12'], fixed: true, why: 'Có 7 mảng lớn: Âu – Á, Thái Bình Dương, Ấn Độ – Ô-xtrây-li-a, Phi, Bắc Mỹ, Nam Mỹ, Nam Cực.' },
+      { t: 'mc', q: 'Quá trình nội sinh làm bề mặt Trái Đất thay đổi thế nào?', a: ['Gồ ghề hơn, ví dụ tạo ra núi', 'Bằng phẳng hơn do bị bào mòn', 'Không thay đổi gì', 'Lạnh đi'], why: 'Nội sinh xảy ra trong lòng Trái Đất, nâng bề mặt lên thành núi, gây núi lửa, động đất. Ngoại sinh mới làm bề mặt bằng phẳng hơn.' },
+      { t: 'mc', q: 'Đang ngồi trong lớp thì có động đất. Em nên làm gì?', a: ['Chui xuống gầm bàn, lấy cặp che đầu', 'Chạy ra đứng cạnh cửa kính', 'Đi thang máy xuống sân', 'Đứng dưới quạt trần'], why: 'Gầm bàn chắc chắn che cho em khỏi vật rơi. Cửa kính, thang máy, quạt trần đều rất nguy hiểm khi có động đất.' },
+      { t: 'match', q: 'Ghép dạng địa hình với đặc điểm.', pairs: [['Núi', 'Cao trên 500 m, đỉnh nhọn, sườn dốc'], ['Cao nguyên', 'Cao trên 500 m, bề mặt khá phẳng'], ['Đồi', 'Đỉnh tròn, sườn thoải'], ['Đồng bằng', 'Thấp, bằng phẳng']], why: 'Núi và cao nguyên đều cao trên 500 m, nhưng núi có đỉnh nhọn còn cao nguyên có bề mặt khá phẳng. Đồi thấp, đỉnh tròn. Đồng bằng thấp và phẳng.' },
+      { t: 'match', q: 'Ghép khoáng sản với nhóm của nó.', pairs: [['Than đá', 'Khoáng sản năng lượng'], ['Sắt', 'Khoáng sản kim loại'], ['Đá vôi', 'Khoáng sản phi kim loại']], why: 'Than đá dùng làm chất đốt: năng lượng. Sắt là kim loại. Đá vôi là phi kim loại, dùng làm vật liệu xây dựng.' },
+      { t: 'mc', q: 'Trên lược đồ địa hình, các đường đồng mức càng gần nhau thì:', a: ['Sườn càng dốc', 'Sườn càng thoải', 'Nơi đó càng thấp', 'Nơi đó càng nhiều sông'], why: 'Đường đồng mức nối các điểm cùng độ cao. Chúng càng gần nhau nghĩa là độ cao thay đổi càng nhanh: sườn càng dốc.' }
+    ]
+  };
+
+  L.kt = [
+    { c: 1, t: 'mc', q: 'Truyền thuyết “Con Rồng cháu Tiên” thuộc loại tư liệu nào?', a: ['Tư liệu truyền miệng', 'Tư liệu hiện vật', 'Tư liệu chữ viết'], why: 'Truyền thuyết được kể từ đời này sang đời khác: tư liệu truyền miệng.' },
+    { c: 1, t: 'fill', q: 'Một thiên niên kỉ có bao nhiêu năm?', unit: 'năm', ans: ['1000'], show: '1 000', why: '1 thiên niên kỉ = 1 000 năm = 10 thế kỉ.' },
+    { c: 1, t: 'mc', q: 'Năm 1010 (vua Lý Thái Tổ dời đô về Thăng Long) thuộc thế kỉ nào?', a: ['Thế kỉ XI', 'Thế kỉ X', 'Thế kỉ IX', 'Thế kỉ XII'], why: 'Số trăm là 10. Lấy 10 + 1 = 11. Năm 1010 thuộc thế kỉ XI.' },
+    { c: 2, t: 'mc', q: 'Người tối cổ đã biết làm gì?', a: ['Ghè đẽo đá làm công cụ và tạo ra lửa', 'Luyện sắt', 'Viết chữ', 'Xây kim tự tháp'], why: 'Người tối cổ biết ghè đẽo đá làm công cụ và biết tạo ra lửa.' },
+    { c: 2, t: 'mc', q: 'Kim loại đầu tiên con người tìm ra và sử dụng là:', a: ['Đồng đỏ', 'Sắt', 'Đồng thau', 'Nhôm'], why: 'Khoảng thiên niên kỉ IV TCN, con người phát hiện ra đồng đỏ. Sau đó mới đến đồng thau và sắt.' },
+    { c: 2, t: 'mc', q: 'Nhiều thị tộc sống gần nhau hợp lại thành:', a: ['Bộ lạc', 'Bầy người', 'Đế chế', 'Thành bang'], why: 'Nhiều thị tộc hợp thành bộ lạc, đứng đầu là tù trưởng.' },
+    { c: 3, t: 'mc', q: 'Chữ hình nêm viết trên đất sét là của cư dân nào?', a: ['Lưỡng Hà', 'Ai Cập', 'Trung Quốc', 'Hy Lạp'], why: 'Người Lưỡng Hà dùng chữ hình nêm. Người Ai Cập dùng chữ tượng hình viết trên giấy pa-pi-rút.' },
+    { c: 3, t: 'mc', q: 'Phật giáo ra đời ở đâu?', a: ['Ấn Độ', 'Trung Quốc', 'Ai Cập', 'La Mã'], why: 'Phật giáo ra đời ở Ấn Độ rồi lan sang nhiều nước châu Á.' },
+    { c: 3, t: 'order', q: 'Sắp xếp các thời kì của Trung Quốc sau nhà Tần theo đúng thứ tự.', items: ['Hán', 'Tam quốc', 'Tấn', 'Nam – Bắc triều', 'Tuỳ'], sep: ' → ', why: 'Sau nhà Tần là nhà Hán, rồi thời Tam quốc, nhà Tấn, thời Nam – Bắc triều và nhà Tuỳ.' },
+    { c: 3, t: 'mc', q: 'Thành bang A-ten (Hy Lạp) nổi tiếng với điều gì?', a: ['Nền dân chủ: công dân cùng họp để quyết định việc lớn', 'Chế độ đẳng cấp Vác-na', 'Kĩ thuật ướp xác', 'Hệ đếm 60'], why: 'A-ten có nền dân chủ. Chế độ Vác-na là của Ấn Độ, ướp xác của Ai Cập, hệ đếm 60 của Lưỡng Hà.' },
+    { c: 4, t: 'mc', q: 'Vì sao Đông Nam Á được ví như “ngã tư đường”?', a: ['Vì nằm giữa Ấn Độ Dương và Thái Bình Dương, nối Trung Quốc với Ấn Độ', 'Vì có rất nhiều ngã tư', 'Vì chỉ có bốn quốc gia', 'Vì có bốn mùa rõ rệt'], why: 'Đông Nam Á nằm trên đường biển nối hai đại dương và hai nền văn minh lớn nên thuyền buôn các nước thường đi qua.' },
+    { c: 4, t: 'mc', q: 'Thánh địa Mỹ Sơn (Việt Nam) và đền Bô-rô-bu-đua (In-đô-nê-xi-a) cho thấy Đông Nam Á chịu ảnh hưởng văn hoá của nước nào?', a: ['Ấn Độ', 'Hy Lạp', 'Ai Cập', 'La Mã'], why: 'Hai công trình này gắn với Hin-đu giáo và Phật giáo, những tôn giáo truyền từ Ấn Độ sang.' },
+    { c: 5, t: 'mc', q: 'Các vòng tròn song song với Xích đạo trên quả Địa Cầu gọi là gì?', a: ['Vĩ tuyến', 'Kinh tuyến', 'Đường đồng mức', 'Quỹ đạo'], why: 'Vĩ tuyến là các vòng tròn nằm ngang, song song với Xích đạo. Kinh tuyến là các đường dọc nối hai cực.' },
+    { c: 5, t: 'fill', q: 'Bản đồ có tỉ lệ 1 : 200 000. Hai điểm cách nhau 6 cm trên bản đồ thì ngoài thực tế cách nhau bao nhiêu km?', unit: 'km', ans: ['12'], expr: '6*200000/100000', why: '6 · 200 000 = 1 200 000 cm = 12 km.' },
+    { c: 6, t: 'mc', q: 'Trái Đất tự quay quanh trục theo hướng nào?', a: ['Từ tây sang đông', 'Từ đông sang tây', 'Từ bắc xuống nam', 'Từ nam lên bắc'], why: 'Trái Đất tự quay quanh trục và quay quanh Mặt Trời đều theo hướng từ tây sang đông.' },
+    { c: 6, t: 'mc', q: 'Khi nửa cầu Bắc đang là mùa nóng thì nửa cầu Nam là:', a: ['Mùa lạnh', 'Mùa nóng', 'Không có mùa', 'Mùa mưa bão'], why: 'Hai nửa cầu có mùa trái ngược nhau.' },
+    { c: 7, t: 'mc', q: 'Lớp vỏ Trái Đất ở trạng thái nào?', a: ['Rắn', 'Lỏng', 'Khí', 'Quánh dẻo'], why: 'Vỏ Trái Đất là lớp đá rắn chắc ở ngoài cùng, dày từ 5 đến 70 km.' },
+    { c: 7, t: 'mc', q: 'Dạng địa hình thấp, bằng phẳng, thường cao dưới 200 m so với mực nước biển là:', a: ['Đồng bằng', 'Cao nguyên', 'Núi', 'Đồi'], why: 'Đồng bằng thấp và bằng phẳng. Cao nguyên cũng phẳng nhưng cao trên 500 m.' },
+    { c: 7, t: 'mc', q: 'Dầu mỏ thuộc nhóm khoáng sản nào?', a: ['Năng lượng', 'Kim loại', 'Phi kim loại'], why: 'Dầu mỏ, than đá, khí đốt là khoáng sản năng lượng (nhiên liệu).' }
+  ];
+})(window.LESSON);
+
+/* Đồ dùng trực quan môn Lịch sử và Địa lí */
+(function (L) {
+  function laMa(n) { var v = [[10, 'X'], [9, 'IX'], [5, 'V'], [4, 'IV'], [1, 'I']], s = ''; v.forEach(function (p) { while (n >= p[0]) { s += p[1]; n -= p[0]; } }); return s; }
+
+  L.tq = {
+    /* Năm nào thuộc thế kỉ nào, cách nay bao lâu */
+    'thoi-gian': function (h, U) {
+      h.appendChild(U.el('h3', '', 'Máy tính thời gian'));
+      h.appendChild(U.el('p', 'mo-ta', 'Gõ một năm (từ 1 đến 3000), chọn trước Công nguyên hay Công nguyên rồi bấm “Tính”. Hoặc bấm một năm có sẵn.'));
+      var nay = new Date().getFullYear(), tcn = false, row = U.el('div', 'dien'), inp = U.el('input'), tinh = U.btn('nut', 'Tính'), ra = U.el('div', 'ra'), san = U.el('div', 'khuc');
+      inp.type = 'text'; inp.id = 'tg' + U.uid(); inp.setAttribute('inputmode', 'numeric'); inp.autocomplete = 'off'; inp.value = '938'; inp.setAttribute('aria-label', 'Năm');
+      ra.setAttribute('aria-live', 'polite');
+      var k = U.khuc(['Công nguyên', 'Trước Công nguyên'], 0, function (i) { tcn = i === 1; ve(); });
+      row.appendChild(inp); row.appendChild(tinh);
+      function ve() {
+        var n = U.normNum(inp.value);
+        if (n === null || n !== Math.floor(n) || n < 1 || n > 3000) { ra.innerHTML = '<span>Em gõ một năm từ 1 đến 3000 nhé.</span>'; return; }
+        var tk = Math.ceil(n / 100), tnk = Math.ceil(n / 1000), duoi = tcn ? ' TCN' : '', ten = 'Năm ' + n + duoi;
+        var cach = tcn ? n + ' + ' + nay + ' = <b>' + U.soVN(n + nay) + ' năm</b> (cách tính ở lớp 6: cộng số năm trước Công nguyên với số năm Công nguyên)'
+          : n <= nay ? nay + ' − ' + n + ' = <b>' + U.soVN(nay - n) + ' năm</b>' : 'năm này chưa tới, còn <b>' + (n - nay) + ' năm</b> nữa';
+        ra.innerHTML = '<span class="lon">' + ten + ' thuộc thế kỉ ' + laMa(tk) + duoi + '</span>' +
+          '<span>Cách tìm thế kỉ: ' + (n % 100 === 0 ? n + ' : 100 = ' + tk + ', chia hết nên là thế kỉ ' + tk + '.' : 'lấy số trăm của năm rồi cộng 1: ' + Math.floor(n / 100) + ' + 1 = ' + tk + '.') + ' Thế kỉ viết bằng số La Mã: ' + laMa(tk) + '.</span>' +
+          '<span>Thuộc thiên niên kỉ ' + laMa(tnk) + duoi + '.</span>' +
+          '<span>' + ten + ' cách năm nay (' + nay + '): ' + cach + '.</span>';
+      }
+      [[221, 1], [179, 1], [40, 0], [938, 0], [1945, 0]].forEach(function (y) {
+        var b = U.btn('', y[0] + (y[1] ? ' TCN' : '')); b.addEventListener('click', function () { inp.value = String(y[0]); k.pick(y[1]); ve(); }); san.appendChild(b);
+      });
+      tinh.addEventListener('click', ve);
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); ve(); } });
+      h.appendChild(row); h.appendChild(k); h.appendChild(san); h.appendChild(ra); ve();
+    },
+
+    /* Tìm điểm theo toạ độ địa lí */
+    'toa-do': function (h, U) {
+      h.appendChild(U.el('h3', '', 'Tìm điểm theo toạ độ'));
+      h.appendChild(U.el('p', 'mo-ta', 'Toạ độ địa lí viết vĩ độ trước, kinh độ sau. Đọc toạ độ rồi bấm vào đúng giao điểm trên lưới.'));
+      var KD = [-60, -40, -20, 0, 20, 40, 60], VD = [40, 20, 0, -20, -40], de = U.el('div', 'ra'), ve = U.el('div', ''), kq = U.el('div', 'kq'), dem = U.el('p', 'dem', ''), moi = U.btn('nut phu nho-hon', 'Điểm khác');
+      var dich = null, dung = 0, xong = false; kq.hidden = true; kq.setAttribute('role', 'status'); de.setAttribute('aria-live', 'polite');
+      function tv(v) { return v === 0 ? '0°' : Math.abs(v) + '°' + (v > 0 ? 'B' : 'N'); }
+      function tk(k) { return k === 0 ? '0°' : Math.abs(k) + '°' + (k > 0 ? 'Đ' : 'T'); }
+      function doc(v, k) { return (v === 0 ? 'Xích đạo' : Math.abs(v) + ' độ ' + (v > 0 ? 'Bắc' : 'Nam')) + ', ' + (k === 0 ? 'kinh tuyến gốc' : Math.abs(k) + ' độ ' + (k > 0 ? 'Đông' : 'Tây')); }
+      function X(k) { return 190 + k * 2.4; } function Y(v) { return 150 - v * 2.6; }
+      function luoi() {
+        var s = '';
+        KD.forEach(function (k) { s += '<path d="M' + X(k) + ' 30V270" stroke="' + (k === 0 ? '#CF2338' : '#7C83A8') + '" stroke-width="' + (k === 0 ? 3 : 1.5) + '"/><text x="' + X(k) + '" y="20" font-size="13" font-weight="700" text-anchor="middle" fill="' + (k === 0 ? '#CF2338' : '#22223A') + '">' + tk(k) + '</text>'; });
+        VD.forEach(function (v) { s += '<path d="M34 ' + Y(v) + 'H346" stroke="' + (v === 0 ? '#0F766E' : '#7C83A8') + '" stroke-width="' + (v === 0 ? 3 : 1.5) + '"/><text x="376" y="' + (Y(v) + 5) + '" font-size="13" font-weight="700" text-anchor="end" fill="' + (v === 0 ? '#0F766E' : '#22223A') + '">' + tv(v) + '</text>'; });
+        VD.forEach(function (v) { KD.forEach(function (k) { s += '<g class="td-diem" role="button" tabindex="0" data-v="' + v + '" data-k="' + k + '" aria-label="Giao điểm: ' + doc(v, k) + '"><circle cx="' + X(k) + '" cy="' + Y(v) + '" r="23" fill="transparent"/><circle class="cham" cx="' + X(k) + '" cy="' + Y(v) + '" r="7"/></g>'; }); });
+        s += '<text x="190" y="292" font-size="13.5" text-anchor="middle" fill="#55577A">Đường đỏ: kinh tuyến gốc. Đường xanh: Xích đạo.</text>';
+        ve.innerHTML = '<svg viewBox="0 0 380 298" role="group" aria-label="Lưới kinh tuyến, vĩ tuyến">' + s + '</svg>';
+      }
+      function hoi() {
+        var v, k; do { v = U.pick(VD); k = U.pick(KD); } while (dich && dich[0] === v && dich[1] === k);
+        dich = [v, k]; xong = false; kq.hidden = true; luoi();
+        de.innerHTML = '<span class="lon">Tìm điểm (' + tv(v) + ', ' + tk(k) + ')</span><span>Vĩ độ ' + tv(v) + (v === 0 ? ' là Xích đạo' : v > 0 ? ': phía trên Xích đạo' : ': phía dưới Xích đạo') + '. Kinh độ ' + tk(k) + (k === 0 ? ' là kinh tuyến gốc' : k > 0 ? ': bên phải kinh tuyến gốc' : ': bên trái kinh tuyến gốc') + '.</span>';
+        dem.innerHTML = 'Đã tìm đúng <b>' + dung + '</b> điểm.';
+      }
+      function bam(g) {
+        if (xong || !g) return;
+        var v = +g.getAttribute('data-v'), k = +g.getAttribute('data-k');
+        kq.hidden = false;
+        if (v === dich[0] && k === dich[1]) { xong = true; dung++; g.classList.add('ok'); kq.className = 'kq ok'; kq.innerHTML = '<strong>Đúng rồi!</strong> Đó là điểm (' + tv(v) + ', ' + tk(k) + ').'; dem.innerHTML = 'Đã tìm đúng <b>' + dung + '</b> điểm.'; }
+        else { g.classList.add('ko'); kq.className = 'kq'; kq.innerHTML = '<strong>Chưa đúng.</strong> Điểm em vừa bấm có toạ độ (' + tv(v) + ', ' + tk(k) + '). Em tìm lại vĩ tuyến ' + tv(dich[0]) + ' và kinh tuyến ' + tk(dich[1]) + ' nhé.'; }
+      }
+      ve.addEventListener('click', function (e) { bam(e.target.closest('.td-diem')); });
+      ve.addEventListener('keydown', function (e) { if (e.key === 'Enter' || e.key === ' ') { var g = e.target.closest('.td-diem'); if (g) { e.preventDefault(); bam(g); } } });
+      moi.addEventListener('click', hoi);
+      h.appendChild(de); h.appendChild(ve); h.appendChild(kq); h.appendChild(dem); h.appendChild(moi); hoi();
+      h._tq = { dich: function () { return dich; } };
+    },
+
+    /* Tỉ lệ bản đồ: từ cm trên bản đồ ra km ngoài thực tế */
+    'ti-le': function (h, U) {
+      h.appendChild(U.el('h3', '', 'Máy đổi tỉ lệ bản đồ'));
+      h.appendChild(U.el('p', 'mo-ta', 'Chọn tỉ lệ bản đồ rồi kéo thanh trượt để đổi khoảng cách đo được trên bản đồ.'));
+      var TL = [10000, 100000, 500000, 1000000], t = 1, cm = 3, ra = U.el('div', 'ra'), dk = U.el('div', 'hop-dk'); ra.setAttribute('aria-live', 'polite');
+      function ve() {
+        var m = TL[t], thuc = cm * m, km = thuc / 100000;
+        ra.innerHTML = '<span class="lon">' + cm + ' cm trên bản đồ = ' + U.soVN(km) + ' km ngoài thực tế</span>' +
+          '<span>Tỉ lệ 1 : ' + U.soVN(m) + ' nghĩa là 1 cm trên bản đồ bằng ' + U.soVN(m) + ' cm ngoài thực tế, tức là ' + (m >= 100000 ? U.soVN(m / 100000) + ' km' : U.soVN(m / 100) + ' m') + '.</span>' +
+          '<span>Phép tính: ' + cm + ' · ' + U.soVN(m) + ' = ' + U.soVN(thuc) + ' cm = ' + U.soVN(thuc / 100) + ' m = <b>' + U.soVN(km) + ' km</b>.</span>' +
+          '<span>Nhớ: 1 km = 100 000 cm. Mẫu số càng lớn thì bản đồ vẽ được vùng càng rộng nhưng càng ít chi tiết.</span>';
+      }
+      h.appendChild(U.khuc(TL.map(function (m) { return '1 : ' + U.soVN(m); }), t, function (i) { t = i; ve(); }));
+      dk.appendChild(U.truot('Khoảng cách trên bản đồ (cm)', 1, 10, cm, function (v) { cm = v; ve(); }));
+      h.appendChild(dk); h.appendChild(ra); ve();
+    },
+
+    /* La bàn: tìm hướng khi chỉ biết hướng Bắc */
+    'la-ban': function (h, U) {
+      h.appendChild(U.el('h3', '', 'Biết hướng Bắc, tìm các hướng còn lại'));
+      h.appendChild(U.el('p', 'mo-ta', 'Trên bản đồ thường chỉ vẽ mũi tên chỉ hướng Bắc. Em hãy bấm vào ô đúng với hướng máy hỏi.'));
+      var H = [['Tây Bắc', '↖'], ['Bắc', '↑'], ['Đông Bắc', '↗'], ['Tây', '←'], null, ['Đông', '→'], ['Tây Nam', '↙'], ['Nam', '↓'], ['Đông Nam', '↘']];
+      var luoi = U.el('div', 'lb-luoi'), de = U.el('div', 'ra'), kq = U.el('div', 'kq'), con = [], dich = -1, nut = [], lai = U.btn('nut phu nho-hon', 'Chơi lại');
+      kq.hidden = true; kq.setAttribute('role', 'status'); de.setAttribute('aria-live', 'polite');
+      function hoi() {
+        kq.hidden = true;
+        if (!con.length) { dich = -1; de.innerHTML = '<span class="lon">Em đã tìm đủ 8 hướng!</span><span>Mẹo: nhìn vào bản đồ, trên là Bắc, dưới là Nam, phải là Đông, trái là Tây.</span>'; return; }
+        dich = con.splice(Math.floor(Math.random() * con.length), 1)[0];
+        de.innerHTML = '<span class="lon">Bấm vào hướng ' + H[dich][0] + '</span><span>Còn ' + (con.length + 1) + ' hướng cần tìm.</span>';
+      }
+      function dung() {
+        luoi.innerHTML = ''; nut = []; con = [0, 2, 3, 5, 6, 7, 8];
+        H.forEach(function (d, i) {
+          if (!d) { luoi.appendChild(U.el('span', 'lb-tam', '✦')); return; }
+          var b = U.btn(i === 1 ? 'da' : '', '<i aria-hidden="true">' + d[1] + '</i><span>' + (i === 1 ? 'Bắc' : '?') + '</span>');
+          b.setAttribute('aria-label', i === 1 ? 'Hướng Bắc' : 'Ô số ' + (i + 1)); if (i === 1) b.disabled = true;
+          b.addEventListener('click', function () {
+            if (dich < 0) return;
+            if (i === dich) { b.className = 'da'; b.disabled = true; b.lastChild.textContent = d[0]; b.setAttribute('aria-label', 'Hướng ' + d[0]); hoi(); }
+            else { kq.hidden = false; kq.innerHTML = '<strong>Chưa đúng.</strong> Em nhớ lại: Bắc ở trên, Nam ở dưới, Đông bên phải, Tây bên trái. Hướng ghép hai tên thì nằm ở giữa hai hướng đó.'; }
+          });
+          nut[i] = b; luoi.appendChild(b);
+        });
+        hoi();
+      }
+      lai.addEventListener('click', dung);
+      h.appendChild(de); h.appendChild(luoi); h.appendChild(kq); h.appendChild(lai); dung();
+      h._tq = { dich: function () { return dich; }, nut: function () { return nut; } };
+    },
+
+    /* Hệ Mặt Trời: bấm để xem, hoặc xếp lại theo thứ tự */
+    'hanh-tinh': function (h, U) {
+      var P = [['Mặt Trời', '#F6B73C', 50, 'Ngôi sao ở trung tâm, tự phát ra ánh sáng. Tám hành tinh quay quanh Mặt Trời.'], ['Thuỷ tinh', '#9A9AA8', 16, 'Hành tinh thứ 1: gần Mặt Trời nhất và nhỏ nhất.'], ['Kim tinh', '#D9A566', 24, 'Hành tinh thứ 2: nằm giữa Thuỷ tinh và Trái Đất.'],
+        ['Trái Đất', '#0F766E', 26, 'Hành tinh thứ 3. Đến nay, đây là hành tinh duy nhất được biết là có sự sống.'], ['Hoả tinh', '#C8553D', 20, 'Hành tinh thứ 4: nằm ngay bên ngoài Trái Đất.'], ['Mộc tinh', '#D8B08C', 46, 'Hành tinh thứ 5: lớn nhất trong hệ Mặt Trời.'],
+        ['Thổ tinh', '#E3C98F', 40, 'Hành tinh thứ 6: có vành đai rất dễ nhận ra.'], ['Thiên Vương tinh', '#8FCFD1', 32, 'Hành tinh thứ 7.'], ['Hải Vương tinh', '#4D6FD0', 30, 'Hành tinh thứ 8: xa Mặt Trời nhất.']];
+      var luoi = U.el('div', 'ht-luoi'), ra = U.el('div', 'ra'), doMode = false, tiep = 1; ra.setAttribute('aria-live', 'polite');
+      function nut(i, an) {
+        var p = P[i], b = U.btn(i === 3 ? 'td' : '', '<i style="width:' + p[2] + 'px;height:' + p[2] + 'px;background:' + p[1] + '"' + (i === 6 ? ' class="vanh"' : '') + '></i><span>' + p[0] + '</span><small>' + (i === 0 || an ? '' : 'thứ ' + i) + '</small>');
+        b.addEventListener('click', function () {
+          if (!doMode) { [].forEach.call(luoi.children, function (x) { x.setAttribute('aria-pressed', 'false'); }); b.setAttribute('aria-pressed', 'true'); ra.innerHTML = '<span class="lon">' + p[0] + '</span><span>' + p[3] + '</span>'; return; }
+          if (i === tiep) { b.disabled = true; b.classList.add('da'); b.lastChild.textContent = 'thứ ' + i; tiep++; ra.innerHTML = tiep > 8 ? '<span class="lon">Đúng cả 8 hành tinh!</span><span>Thứ tự xa dần Mặt Trời: ' + P.slice(1).map(function (x) { return x[0]; }).join(', ') + '.</span>' : '<span class="lon">Đúng! Tiếp theo là hành tinh thứ ' + tiep + '</span><span>' + p[3] + '</span>'; }
+          else ra.innerHTML = '<span class="lon">Chưa đúng, thử lại</span><span>Em đang tìm hành tinh thứ ' + tiep + ' tính từ Mặt Trời ra. ' + p[0] + ' không ở vị trí đó.</span>';
+        });
+        return b;
+      }
+      function dung() {
+        luoi.innerHTML = ''; tiep = 1;
+        if (!doMode) { P.forEach(function (p, i) { luoi.appendChild(nut(i)); }); ra.innerHTML = '<span class="lon">Trái Đất đứng thứ 3</span><span>Bấm vào Mặt Trời hoặc một hành tinh để xem ghi chú.</span>'; }
+        else { U.shuffle([1, 2, 3, 4, 5, 6, 7, 8]).forEach(function (i) { luoi.appendChild(nut(i, true)); }); ra.innerHTML = '<span class="lon">Bấm hành tinh thứ 1</span><span>Các hành tinh đã bị xáo trộn. Em bấm lần lượt từ hành tinh gần Mặt Trời nhất đến xa nhất.</span>'; }
+      }
+      h.appendChild(U.khuc(['Xem thứ tự', 'Đố em xếp lại'], 0, function (i) { doMode = i === 1; dung(); }));
+      h.appendChild(luoi); h.appendChild(ra); dung();
+    },
+
+    /* Bốn ngày đặc biệt: trục nghiêng và mùa */
+    mua: function (h, U) {
+      var N = [['21 tháng 3', 0, 'Xuân phân', 'Hai nửa cầu nhận ánh sáng và nhiệt như nhau.', 'Khắp nơi trên Trái Đất có ngày dài bằng đêm.'], ['22 tháng 6', -1, 'Hạ chí', 'Nửa cầu Bắc ngả về phía Mặt Trời: mùa nóng. Nửa cầu Nam chếch xa Mặt Trời: mùa lạnh.', 'Nửa cầu Bắc: ngày dài hơn đêm. Nửa cầu Nam: ngày ngắn hơn đêm.'],
+        ['23 tháng 9', 0, 'Thu phân', 'Hai nửa cầu nhận ánh sáng và nhiệt như nhau.', 'Khắp nơi trên Trái Đất có ngày dài bằng đêm.'], ['22 tháng 12', 1, 'Đông chí', 'Nửa cầu Nam ngả về phía Mặt Trời: mùa nóng. Nửa cầu Bắc chếch xa Mặt Trời: mùa lạnh.', 'Nửa cầu Bắc: ngày ngắn hơn đêm. Nửa cầu Nam: ngày dài hơn đêm.']];
+      h.appendChild(U.el('h3', '', 'Trục nghiêng làm nên mùa'));
+      h.appendChild(U.el('p', 'mo-ta', 'Chọn một ngày để xem nửa cầu nào ngả về phía Mặt Trời. Tên mùa trong hình tính theo nửa cầu Bắc, nơi có Việt Nam.'));
+      var ve = U.el('div', ''), ra = U.el('div', 'ra'); ra.setAttribute('aria-live', 'polite');
+      function veLai(i) {
+        var d = N[i], g = d[1] * 23.5, s = '';
+        s += '<circle cx="34" cy="110" r="44" fill="#F6B73C"/><text x="36" y="182" font-size="14" font-weight="700" text-anchor="middle" fill="#22223A">Mặt Trời</text>';
+        [70, 90, 110, 130, 150].forEach(function (y) { s += '<path d="M92 ' + y + 'H168" stroke="#E09B00" stroke-width="2.5"/><path d="M166 ' + (y - 5) + 'l9 5-9 5z" fill="#E09B00"/>'; });
+        s += '<circle cx="270" cy="110" r="72" fill="#7FC8E8" stroke="#22223A" stroke-width="2"/>';
+        s += '<path d="M270 38A72 72 0 0 1 270 182Z" fill="rgba(34,34,58,.55)"/>';
+        s += '<g transform="rotate(' + g + ' 270 110)"><path d="M270 18V202" stroke="#CF2338" stroke-width="3"/><path d="M198 110H342" stroke="#0F766E" stroke-width="2.5" stroke-dasharray="7 4"/>' +
+          '<text x="270" y="13" font-size="14" font-weight="700" text-anchor="middle" fill="#CF2338">Bắc</text><text x="270" y="218" font-size="14" font-weight="700" text-anchor="middle" fill="#CF2338">Nam</text></g>';
+        s += '<text x="224" y="' + (d[1] < 0 ? 96 : d[1] > 0 ? 132 : 92) + '" font-size="14" font-weight="700" text-anchor="middle" fill="#22223A">ngày</text><text x="316" y="' + (d[1] < 0 ? 142 : d[1] > 0 ? 100 : 92) + '" font-size="14" font-weight="700" text-anchor="middle" fill="#fff">đêm</text>';
+        ve.innerHTML = '<svg viewBox="0 0 380 224" role="img" aria-label="Mặt Trời chiếu sáng Trái Đất ngày ' + d[0] + '. ' + d[3] + '">' + s + '</svg>';
+        ra.innerHTML = '<span class="lon">Ngày ' + d[0] + ': ' + d[2] + '</span><span>' + d[3] + '</span><span>' + d[4] + '</span>' + (d[1] ? '' : '<span>Trục Trái Đất vẫn nghiêng, nhưng hôm nay không nửa cầu nào ngả về phía Mặt Trời, nên hai nửa cầu được chiếu sáng như nhau.</span>');
+      }
+      h.appendChild(U.khuc(N.map(function (d) { return d[0]; }), 1, veLai)); h.appendChild(ve); h.appendChild(ra); veLai(1);
+    }
+  };
+
+  L.pl = {
+    tulieu: { ten: 'Đây là loại tư liệu nào?', de: 'Đồ vật còn lại là tư liệu hiện vật. Sách, báo, bản ghi chép là tư liệu chữ viết. Chuyện kể từ đời này sang đời khác là tư liệu truyền miệng.', cats: ['Hiện vật', 'Chữ viết', 'Truyền miệng'],
+      items: [['Chiếc rìu đá', 0], ['Bình gốm cổ', 0], ['Mũi tên đồng', 0], ['Cuốn sách sử chép tay', 1], ['Tờ báo in năm 1945', 1], ['Truyền thuyết Con Rồng cháu Tiên', 2], ['Truyện Sơn Tinh, Thuỷ Tinh', 2], ['Lời kể của ông bà về làng xưa', 2]] },
+    nguoi: { ten: 'Người tối cổ hay Người tinh khôn?', de: 'Đọc đặc điểm trên thẻ rồi chọn nhóm người phù hợp.', cats: ['Người tối cổ', 'Người tinh khôn'],
+      items: [['Sống thành bầy', 0], ['Công cụ đá ghè đẽo thô sơ', 0], ['Xuất hiện cách nay khoảng 4 triệu năm', 0], ['Xuất hiện cách nay khoảng 15 vạn năm', 1], ['Sống thành thị tộc, bộ lạc', 1], ['Biết trồng trọt và chăn nuôi', 1], ['Biết làm đồ gốm, dệt vải', 1], ['Cơ thể giống người ngày nay', 1]] },
+    vanminh: { ten: 'Thành tựu này của nền văn minh nào?', de: 'Đọc tên thành tựu rồi chọn nền văn minh đã tạo ra nó.', cats: ['Ai Cập', 'Lưỡng Hà', 'Ấn Độ', 'Trung Quốc'],
+      items: [['Kim tự tháp', 0], ['Chữ viết trên giấy pa-pi-rút', 0], ['Kĩ thuật ướp xác', 0], ['Hệ đếm lấy số 60 làm cơ sở', 1], ['Vườn treo Ba-bi-lon', 1], ['Bộ luật Ha-mu-ra-bi', 1], ['Chữ số 0', 2], ['Phật giáo', 2], ['Chữ Phạn', 2], ['Vạn Lí Trường Thành', 3], ['Kĩ thuật làm giấy', 3], ['Chữ viết trên mai rùa, xương thú', 3]] },
+    kihieu: { ten: 'Kí hiệu điểm, đường hay diện tích?', de: 'Vật ở một chỗ nhỏ: kí hiệu điểm. Vật kéo dài: kí hiệu đường. Vật trải rộng: kí hiệu diện tích.', cats: ['Kí hiệu điểm', 'Kí hiệu đường', 'Kí hiệu diện tích'],
+      items: [['Cảng biển', 0], ['Thủ đô', 0], ['Mỏ than', 0], ['Nhà máy thuỷ điện', 0], ['Đường sắt', 1], ['Đường ô tô', 1], ['Biên giới quốc gia', 1], ['Vùng rừng', 2], ['Vùng trồng cà phê', 2], ['Bãi cát ven biển', 2]] },
+    quay: { ten: 'Hệ quả của chuyển động nào?', de: 'Trái Đất có hai chuyển động: tự quay quanh trục và quay quanh Mặt Trời. Mỗi thẻ là kết quả của chuyển động nào?', cats: ['Tự quay quanh trục', 'Quay quanh Mặt Trời'],
+      items: [['Ngày và đêm luân phiên nhau', 0], ['Mỗi khu vực có một giờ riêng', 0], ['Vật chuyển động bị lệch hướng', 0], ['Hết một vòng là 24 giờ', 0], ['Các mùa trong năm', 1], ['Ngày, đêm dài ngắn theo mùa', 1], ['Hết một vòng là 365 ngày 6 giờ', 1]] },
+    noingoai: { ten: 'Nội sinh hay ngoại sinh?', de: 'Nội sinh: lực từ bên trong Trái Đất. Ngoại sinh: tác động từ bên ngoài như mưa, gió, nước chảy, sóng biển.', cats: ['Nội sinh', 'Ngoại sinh'],
+      items: [['Núi lửa phun trào', 0], ['Động đất', 0], ['Hai mảng kiến tạo xô vào nhau tạo thành núi', 0], ['Mưa và gió bào mòn đá', 1], ['Sông bồi đắp phù sa thành đồng bằng', 1], ['Sóng biển mài mòn bờ đá', 1], ['Nước chảy làm xói mòn sườn đồi', 1]] },
+    khoangsan: { ten: 'Khoáng sản này thuộc nhóm nào?', de: 'Đốt lên để lấy nhiệt, lấy điện: năng lượng. Luyện ra kim loại: kim loại. Còn lại: phi kim loại.', cats: ['Năng lượng', 'Kim loại', 'Phi kim loại'],
+      items: [['Dầu mỏ', 0], ['Khí đốt', 0], ['Than đá', 0], ['Đồng', 1], ['Bô-xít', 1, 'Bô-xít là quặng để luyện nhôm.'], ['Vàng', 1], ['Sắt', 1], ['Cát', 2], ['Muối mỏ', 2], ['A-pa-tit', 2, 'A-pa-tit dùng để làm phân bón.'], ['Đá vôi', 2]] }
+  };
+
+  L.sau = {
+    c1: ['Lịch sử là gì', 'Dựa vào đâu', 'Dựa vào đâu', 'Thời gian', 'Ví dụ mẫu', 'Ví dụ mẫu', 'Thời gian'],
+    c2: ['Từ vượn', 'Từ vượn', 'Từ vượn', 'Người nguyên thuỷ', 'Kim loại', 'Kim loại'],
+    c3: ['Năm nền', 'Thành tựu', 'Thành tựu', 'Thành tựu', null, null, 'Năm nền', null],
+    c4: ['Đông Nam Á', 'Đông Nam Á', 'Đông Nam Á', 'Các vương quốc', 'Giao lưu'],
+    c5: ['Kinh tuyến', 'Kinh tuyến', 'Bản đồ và phương hướng', 'Tỉ lệ', 'Ví dụ mẫu', 'Kí hiệu', 'Tỉ lệ'],
+    c6: ['Trái Đất trong', 'Hai chuyển động', 'Hai chuyển động', 'Hai chuyển động', 'Bốn ngày', null, 'Tìm phương hướng'],
+    c7: ['Bên trong', 'Bên trong', 'Nội sinh', 'Núi lửa', 'Bốn dạng', 'Khoáng sản', 'Khoáng sản']
+  };
+
+  L.goiy = {
+    c1: ['Lịch sử nói về thời gian nào: đã qua, đang diễn ra hay sắp tới?', 'Hiện vật là đồ vật còn lại. Chữ viết là sách, bia đá. Truyền miệng là chuyện kể từ đời này sang đời khác.', 'Loại tư liệu ra đời đúng vào lúc sự kiện xảy ra thì đáng tin nhất.', '1 thập kỉ = 10 năm. 1 thiên niên kỉ = 1 000 năm. Thế kỉ nằm ở giữa.', null, 'Hai năm cùng thuộc Công nguyên thì lấy năm lớn trừ năm nhỏ: 2025 − 40.', 'Âm lịch nhìn Mặt Trăng. Dương lịch nhìn Mặt Trời.'],
+    c2: ['Tên gọi đã gợi ý: “vượn” có trước, “tối cổ” là rất xưa, “tinh khôn” gần với chúng ta nhất.', 'Vượn người và Người tối cổ tính bằng triệu năm. Người tinh khôn xuất hiện muộn hơn nhiều, tính bằng vạn năm.', 'Hai hang này ở một tỉnh miền núi phía Bắc, giáp Trung Quốc.', 'Người tối cổ sống thành bầy. Người tinh khôn sống thành nhóm có chung dòng máu, gọi là thị tộc.', 'Kim loại dễ tìm, dễ nấu chảy thì được dùng trước. Sắt cứng nhất nên được dùng sau cùng.', 'Có công cụ kim loại thì làm ra nhiều của cải hơn mức cần dùng. Điều gì xảy ra khi có của dư?'],
+    c3: ['Ai Cập gắn với sông Nin. Lưỡng Hà nghĩa là vùng đất giữa hai con sông.', 'Tên gọi này phiên âm từ tiếng Ai Cập cổ, bắt đầu bằng chữ P.', 'Cư dân vùng đất giữa hai sông Ơ-phrát và Ti-grơ rất giỏi tính toán.', 'Cao nhất là tăng lữ, tiếp theo là vua chúa và chiến binh, rồi đến người làm ruộng, buôn bán, cuối cùng là những người có địa vị thấp nhất.', 'Ông là hoàng đế đầu tiên của Trung Quốc, triều đại của ông là nhà Tần.', 'Nền văn minh này cũng sáng tạo ra 10 chữ số mà ngày nay ta đang dùng.', 'Hy Lạp và La Mã nằm ven Địa Trung Hải, bờ biển khúc khuỷu.', 'Kim tự tháp là lăng mộ của các pha-ra-ông. Vạn Lí Trường Thành là bức tường thành rất dài.'],
+    c4: ['Phía tây Đông Nam Á là đại dương mang tên một nước, phía đông là đại dương lớn nhất thế giới.', 'Ba quốc gia này nằm ở ba miền Bắc, Trung, Nam của nước ta ngày nay.', 'Đông Nam Á có khí hậu gió mùa, mưa nhiều, nhiều đồng bằng ven sông.', 'Đông Nam Á nổi tiếng với hồ tiêu, quế, trầm hương.', 'Một tôn giáo do Thích Ca Mâu Ni sáng lập. Tôn giáo kia thờ nhiều vị thần của Ấn Độ.'],
+    c5: ['Kinh tuyến gốc đi qua một đài thiên văn ở ngoại ô Luân Đôn.', 'Đây là vĩ tuyến dài nhất, chia Trái Đất thành nửa cầu Bắc và nửa cầu Nam.', 'Kinh tuyến nối cực Bắc với cực Nam. Đầu trên chỉ về cực nào?', 'Tỉ lệ 1 : 100 000 nghĩa là 1 cm trên bản đồ bằng 100 000 cm, tức 1 km ngoài thực tế.', null, 'Vật ở một chỗ nhỏ: kí hiệu điểm. Vật kéo dài: kí hiệu đường. Vật trải rộng: kí hiệu diện tích.', 'Mẫu số của tỉ lệ càng nhỏ thì bản đồ càng chi tiết.'],
+    c6: ['Đọc tên theo thứ tự xa dần Mặt Trời: Thuỷ tinh, Kim tinh, rồi đến hành tinh nào?', 'Một vòng tự quay chính là một ngày đêm.', 'Trái Đất hình cầu nên Mặt Trời chỉ chiếu sáng được một nửa. Nhờ đâu mà nửa đang tối lại được chiếu sáng?', 'Một vòng quanh Mặt Trời là một năm.', 'Ngày 22 tháng 6, nửa cầu Bắc ngả về phía Mặt Trời nên nhận được nhiều ánh sáng và nhiệt hơn.', 'Giờ Việt Nam sớm hơn giờ gốc 7 giờ.', 'Mặt Trời mọc ở hướng Đông. Tay phải chỉ hướng Đông thì tay trái chỉ hướng Tây.'],
+    c7: ['Lớp ngoài cùng mỏng và cứng, ta đang sống trên đó. Lớp trong cùng nóng nhất.', 'Số mảng kiến tạo lớn bằng số ngày trong một tuần.', 'Nội sinh là lực sinh ra từ bên trong Trái Đất, đẩy mặt đất nhô lên.', 'Cần bảo vệ đầu trước tiên và tránh xa cửa kính, đồ vật có thể rơi.', 'Núi và cao nguyên đều cao trên 500 m. Núi có đỉnh nhọn, cao nguyên có bề mặt khá phẳng.', 'Thứ đốt lên để lấy nhiệt là khoáng sản năng lượng. Thứ luyện ra kim loại là khoáng sản kim loại.', 'Đường đồng mức sát nhau nghĩa là đi một quãng ngắn mà độ cao đã thay đổi nhiều.']
+  };
+})(window.LESSON);
+
+</script>
+<script>
+(function () {
+  'use strict';
+  var L = window.LESSON;
+  if (!L) return;
+  var D = document, B = D.body, H = D.documentElement;
+
+  /* ---------- Lưu tiến độ trên máy của học sinh ---------- */
+  var KEY = 'lop6hk1-' + L.id + '-v1', store;
+  try { store = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { store = {}; }
+  if (!store.c) store.c = {};
+  if (!store.q) store.q = {};
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(store)); } catch (e) {} }
+
+  /* ---------- Tiện ích ---------- */
+  function $(s, r) { return (r || D).querySelector(s); }
+  function $$(s, r) { return [].slice.call((r || D).querySelectorAll(s)); }
+  function el(tag, cls, html) { var e = D.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; }
+  function btn(cls, html) { var b = el('button', cls, html); b.type = 'button'; return b; }
+  function shuffle(a) { a = a.slice(); for (var i = a.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = a[i]; a[i] = a[j]; a[j] = t; } return a; }
+  function pick(a) { return a[Math.floor(Math.random() * a.length)]; }
+  function plain(html) { var d = D.createElement('div'); d.innerHTML = html; return d.textContent; }
+  function rep(s, n) { var o = ''; while (n-- > 0) o += s; return o; }
+  var uid = 0;
+  var KHEN = ['Đúng rồi!', 'Chính xác!', 'Giỏi lắm!', 'Tuyệt vời!'];
+
+  function normNum(s) {
+    s = String(s).replace(/\s+/g, '').replace(/[−–—]/g, '-');
+    if (/^-?\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
+    s = s.replace(',', '.');
+    if (!/^[-+]?(\d+\.?\d*|\.\d+)$/.test(s)) return null;
+    return parseFloat(s);
+  }
+  function normText(s) {
+    return String(s).normalize('NFC').toLowerCase().replace(/[’‘`´]/g, "'").replace(/[.!?;,]+$/g, '').replace(/\s+/g, ' ').trim();
+  }
+  function fillRight(q, v) {
+    if (q.kind === 'text') { var t = normText(v); return q.ans.some(function (a) { return normText(a) === t; }); }
+    var n = normNum(v); if (n === null) return false;
+    return q.ans.some(function (a) { return normNum(a) === n; });
+  }
+  function fmt10(x) { return (Math.round(x * 10) / 10).toString().replace('.', ','); }
+  function soVN(x) { var s = (Math.round(x * 100) / 100).toString().split('.'); s[0] = s[0].replace(/\B(?=(\d{3})+(?!\d))/g, ' '); return s.join(',').replace('-', '−'); }
+
+  /* các nút điều khiển dùng chung cho đồ dùng trực quan */
+  function khuc(labels, idx, cb) {
+    var w = el('div', 'khuc'); w.setAttribute('role', 'group');
+    labels.forEach(function (t, i) {
+      var b = btn('', t); b.setAttribute('aria-pressed', String(i === idx));
+      b.addEventListener('click', function () { [].forEach.call(w.children, function (x, j) { x.setAttribute('aria-pressed', String(j === i)); }); cb(i); });
+      w.appendChild(b);
+    });
+    w.pick = function (i) { w.children[i].click(); };
+    return w;
+  }
+  function demSo(label, min, max, val, cb) {
+    var w = el('div', 'dem-so'), o = el('output', '', ''), m = btn('', '−'), p = btn('', '+');
+    w.appendChild(el('span', '', label)); m.setAttribute('aria-label', 'Giảm ' + label); p.setAttribute('aria-label', 'Tăng ' + label);
+    function set(v) { val = Math.max(min, Math.min(max, v)); o.textContent = val < 0 ? '−' + (-val) : String(val); m.disabled = val <= min; p.disabled = val >= max; }
+    m.addEventListener('click', function () { set(val - 1); cb(val); });
+    p.addEventListener('click', function () { set(val + 1); cb(val); });
+    w.appendChild(m); w.appendChild(o); w.appendChild(p); set(val);
+    w.set = set;
+    return w;
+  }
+  function truot(label, min, max, val, cb) {
+    var id = 'tr' + (++uid), w = el('label', 'truot'), s = el('span', '', ''), inp = el('input');
+    w.setAttribute('for', id); inp.type = 'range'; inp.id = id; inp.min = min; inp.max = max; inp.step = 1; inp.value = val;
+    function txt() { s.textContent = label + ': ' + inp.value; }
+    inp.addEventListener('input', function () { txt(); cb(+inp.value); });
+    w.appendChild(s); w.appendChild(inp); txt();
+    w.inp = inp;
+    w.setMax = function (m) { inp.max = m; if (+inp.value > m) inp.value = m; txt(); };
+    w.set = function (v) { inp.value = v; txt(); };
+    return w;
+  }
+
+  /* ---------- Giọng đọc ---------- */
+  var coGiong = ('speechSynthesis' in window) && !!window.SpeechSynthesisUtterance;
+  function giong(re) { var vs = []; try { vs = speechSynthesis.getVoices() || []; } catch (e) {} return vs.filter(function (v) { return re.test(v.lang); })[0] || null; }
+  function say(text) {
+    if (!coGiong) return;
+    try {
+      var u = new SpeechSynthesisUtterance(text), v = giong(/^en[-_]GB/i) || giong(/^en/i);
+      u.lang = v ? v.lang : 'en-GB'; if (v) u.voice = v; u.rate = 0.85;
+      speechSynthesis.cancel(); speechSynthesis.speak(u);
+    } catch (e) {}
+  }
+  var U = { $: $, $$: $$, el: el, btn: btn, shuffle: shuffle, pick: pick, khuc: khuc, demSo: demSo, truot: truot, say: say, soVN: soVN, normNum: normNum, coLoa: false, uid: function () { return ++uid; } };
+
+  /* ---------- Một câu hỏi ----------
+     'luyen': chấm ngay, sai lần đầu được gợi ý và thử lại một lần.  'thi': chỉ chấm khi nộp bài. */
+  function dauCau(q, n) {
+    var head = el('div', 'cau-de');
+    head.appendChild(el('span', 'cau-so', String(n)));
+    head.appendChild(el('div', 'cau-hoi', q.q));
+    return head;
+  }
+  function makeQ(q, n, mode, onDone) {
+    var box = el('div', 'cau');
+    box.appendChild(dauCau(q, n));
+    var body = el('div', 'cau-than'); box.appendChild(body);
+    var kq = el('div', 'kq'); kq.hidden = true; kq.setAttribute('role', 'status');
+    var api = { box: box, q: q, done: false, right: false, tries: 0 };
+    var luyen = mode === 'luyen';
+    var maxTries = luyen && !(q.t === 'tf' || (q.t === 'mc' && q.a.length < 3)) ? 2 : 1;
+    var lock = function () {};
+    var checkBtn = null;
+    function last(ok) { return ok || api.tries + 1 >= maxTries; }
+
+    function finish(isRight, correctHtml) {
+      if (api.done) return;
+      api.done = true; api.right = isRight; lock();
+      if (checkBtn) checkBtn.hidden = true;
+      if (api.hintBtn) { api.hintBtn.hidden = true; api.hintBox.hidden = true; }
+      box.classList.remove('thieu', 'thu-lai');
+      box.classList.add(isRight ? 'dung' : 'sai');
+      kq.hidden = false;
+      kq.innerHTML = '<strong>' + (isRight ? (api.tries > 1 ? 'Đúng rồi, ở lần thử thứ hai.' : pick(KHEN)) : (api.blank ? 'Em chưa làm câu này.' : 'Chưa đúng.')) + '</strong>' +
+        (isRight ? '' : ' Đáp án đúng: <b>' + correctHtml + '</b>.') +
+        (q.why ? '<div class="vi-sao">' + q.why + '</div>' : '');
+      if (onDone) onDone(isRight, api.tries);
+    }
+    function attempt(isRight, correctHtml) {
+      api.tries++;
+      if (isRight || api.tries >= maxTries) { finish(isRight, correctHtml); return; }
+      box.classList.remove('thieu'); box.classList.add('thu-lai');
+      if (api.hintBtn) { api.hintBtn.hidden = true; api.hintBox.hidden = true; }
+      kq.hidden = false;
+      kq.innerHTML = '<strong>Chưa đúng.</strong> Em thử lại một lần nữa nhé.' + (q.hint ? '<div class="vi-sao"><b>Gợi ý:</b> ' + q.hint + '</div>' : '');
+    }
+    function addCheck(isReady) {
+      if (!luyen) return null;
+      checkBtn = btn('nut', 'Kiểm tra');
+      checkBtn.addEventListener('click', function () {
+        if (api.done) return;
+        if (!isReady()) { box.classList.add('thieu'); return; }
+        api.grade();
+      });
+      return checkBtn;
+    }
+
+    if (q.t === 'mc' || q.t === 'tf') {
+      var opts = q.t === 'tf'
+        ? [{ x: 'Đúng', ok: q.ok === true }, { x: 'Sai', ok: q.ok === false }]
+        : q.a.map(function (x, i) { return { x: x, ok: i === (q.ok || 0) }; });
+      if (q.t === 'mc' && !q.fixed) opts = shuffle(opts);
+      var wrap = el('div', 'chon'), chosen = null;
+      opts.forEach(function (o, i) {
+        var b = btn('lua', (q.t === 'tf' ? '' : '<span class="chu-cai">' + 'ABCDEF'.charAt(i) + '</span>') + '<span>' + o.x + '</span>');
+        b.setAttribute('aria-pressed', 'false');
+        b.addEventListener('click', function () {
+          if (api.done) return;
+          chosen = o;
+          opts.forEach(function (p) { p.b.classList.remove('da-chon'); p.b.setAttribute('aria-pressed', 'false'); });
+          b.classList.add('da-chon'); b.setAttribute('aria-pressed', 'true'); box.classList.remove('thieu');
+          if (luyen) api.grade();
+        });
+        o.b = b; wrap.appendChild(b);
+      });
+      body.appendChild(wrap);
+      var good = opts.filter(function (o) { return o.ok; })[0];
+      api.answered = function () { return !!chosen; };
+      api.grade = function () {
+        api.blank = !chosen;
+        var ok = !!chosen && chosen.ok;
+        if (last(ok)) { good.b.classList.add('la-dung'); if (chosen && !chosen.ok) chosen.b.classList.add('la-sai'); }
+        else { chosen.b.classList.remove('da-chon'); chosen.b.classList.add('la-sai'); chosen.b.disabled = true; chosen = null; }
+        attempt(ok, good.x);
+      };
+      lock = function () { opts.forEach(function (o) { o.b.disabled = true; }); };
+      api.act = function (ok) { var o = opts.filter(function (p) { return p.ok === !!ok && !p.b.disabled; })[0]; if (o) o.b.click(); };
+    }
+
+    else if (q.t === 'multi') {
+      var mo = shuffle(q.a.map(function (x, i) { return { x: x, ok: q.ok.indexOf(i) >= 0, on: false }; }));
+      var mw = el('div', 'chon');
+      mo.forEach(function (o) {
+        var b = btn('lua', '<span class="chu-cai">✓</span><span>' + o.x + '</span>');
+        b.setAttribute('aria-pressed', 'false');
+        b.addEventListener('click', function () {
+          if (api.done) return;
+          o.on = !o.on; b.classList.toggle('da-chon', o.on); b.setAttribute('aria-pressed', String(o.on)); box.classList.remove('thieu');
+        });
+        o.b = b; mw.appendChild(b);
+      });
+      body.appendChild(mw);
+      api.answered = function () { return mo.some(function (o) { return o.on; }); };
+      api.grade = function () {
+        api.blank = !api.answered();
+        var ok = mo.every(function (o) { return o.on === o.ok; });
+        if (last(ok)) mo.forEach(function (o) { if (o.ok) o.b.classList.add('la-dung'); else if (o.on) o.b.classList.add('la-sai'); });
+        attempt(ok, mo.filter(function (o) { return o.ok; }).map(function (o) { return o.x; }).join('; '));
+      };
+      lock = function () { mo.forEach(function (o) { o.b.disabled = true; }); };
+      var c1 = addCheck(api.answered); if (c1) body.appendChild(c1);
+      api.act = function (ok) { mo.forEach(function (o) { if (o.on !== (ok ? o.ok : !o.ok)) o.b.click(); }); if (checkBtn) checkBtn.click(); };
+    }
+
+    else if (q.t === 'fill') {
+      var row = el('div', 'dien'), inp = el('input');
+      inp.type = 'text'; inp.id = 'tl' + (++uid); inp.autocomplete = 'off'; inp.setAttribute('autocapitalize', 'off'); inp.spellcheck = false;
+      inp.setAttribute('inputmode', q.kind === 'text' || q.neg ? 'text' : 'decimal');
+      inp.placeholder = q.ph || (q.kind === 'text' ? 'Gõ câu trả lời' : 'Gõ số');
+      inp.setAttribute('aria-label', 'Câu trả lời cho câu ' + n);
+      row.appendChild(inp);
+      if (q.unit) row.appendChild(el('span', '', q.unit));
+      var c2 = addCheck(function () { return inp.value.trim() !== ''; }); if (c2) row.appendChild(c2);
+      inp.addEventListener('keydown', function (e) { if (e.key === 'Enter' && checkBtn) { e.preventDefault(); checkBtn.click(); } });
+      inp.addEventListener('input', function () { box.classList.remove('thieu'); });
+      body.appendChild(row);
+      api.answered = function () { return inp.value.trim() !== ''; };
+      api.grade = function () { api.blank = !api.answered(); attempt(fillRight(q, inp.value), q.show || q.ans[0]); };
+      lock = function () { inp.disabled = true; };
+      api.act = function (ok) { inp.value = ok ? plain(q.ans[q.ans.length - 1]) : 'zzz'; if (checkBtn) checkBtn.click(); };
+    }
+
+    else if (q.t === 'order') {
+      var tiles = q.items.map(function (x) { return { x: x }; }), sh = shuffle(tiles), tries = 0;
+      while (tiles.length > 1 && tries++ < 8 && sh.every(function (t, i) { return t.x === q.items[i]; })) sh = shuffle(tiles);
+      var dong = el('div', 'dong'), kho = el('div', 'kho');
+      dong.setAttribute('aria-label', 'Câu trả lời của em');
+      sh.forEach(function (t) {
+        var b = btn('manh', t.x); b._x = t.x; t.b = b;
+        b.addEventListener('click', function () {
+          if (api.done) return;
+          (b.parentNode === kho ? dong : kho).appendChild(b); box.classList.remove('thieu');
+        });
+        kho.appendChild(b);
+      });
+      body.appendChild(dong); body.appendChild(kho);
+      api.answered = function () { return kho.children.length === 0; };
+      api.grade = function () {
+        api.blank = dong.children.length === 0;
+        var cur = [].map.call(dong.children, function (c) { return c._x; });
+        attempt(cur.length === q.items.length && cur.every(function (x, i) { return x === q.items[i]; }), q.items.join(q.sep || ' '));
+      };
+      lock = function () { tiles.forEach(function (t) { t.b.disabled = true; }); };
+      var c3 = addCheck(api.answered); if (c3) body.appendChild(c3);
+      api.act = function (ok) {
+        [].slice.call(dong.children).forEach(function (c) { kho.appendChild(c); });
+        var seq = ok ? q.items.slice() : q.items.slice().reverse();
+        seq.forEach(function (x) { var b = [].filter.call(kho.children, function (c) { return c._x === x; })[0]; if (b) b.click(); });
+        if (checkBtn) checkBtn.click();
+      };
+    }
+
+    else if (q.t === 'match') {
+      var rights = shuffle(q.pairs.map(function (p) { return p[1]; })), rows = [];
+      var nw = el('div', 'noi');
+      shuffle(q.pairs).forEach(function (p) {
+        var r = el('div', 'noi-hang'), id = 'tl' + (++uid);
+        var lb = el('label', '', p[0]); lb.setAttribute('for', id);
+        var s = el('select'); s.id = id;
+        s.appendChild(new Option('Chọn…', ''));
+        rights.forEach(function (x) { s.appendChild(new Option(x, x)); });
+        s.addEventListener('change', function () { box.classList.remove('thieu'); s.classList.remove('la-dung', 'la-sai'); });
+        r.appendChild(lb); r.appendChild(s); nw.appendChild(r); rows.push({ p: p, s: s });
+      });
+      body.appendChild(nw);
+      api.answered = function () { return rows.every(function (r) { return r.s.value !== ''; }); };
+      api.grade = function () {
+        api.blank = rows.every(function (r) { return r.s.value === ''; });
+        var ok = rows.every(function (r) { return r.s.value === r.p[1]; });
+        rows.forEach(function (r) { r.s.classList.remove('la-dung', 'la-sai'); r.s.classList.add(r.s.value === r.p[1] ? 'la-dung' : 'la-sai'); });
+        attempt(ok, q.pairs.map(function (p) { return p[0] + ' – ' + p[1]; }).join('; '));
+      };
+      lock = function () { rows.forEach(function (r) { r.s.disabled = true; }); };
+      var c4 = addCheck(api.answered); if (c4) body.appendChild(c4);
+      api.act = function (ok) {
+        rows.forEach(function (r, i) { r.s.value = ok ? r.p[1] : rows[(i + 1) % rows.length].p[1]; });
+        if (checkBtn) checkBtn.click();
+      };
+    }
+
+    else if (q.t === 'sort') {
+      var srows = shuffle(q.items).map(function (it) {
+        var r = el('div', 'xep-dong'), o = { it: it, r: r, cur: -1 };
+        r.appendChild(el('b', '', it[0]));
+        o.k = khuc(q.cats, -1, function (i) { o.cur = i; r.classList.remove('la-dung', 'la-sai'); box.classList.remove('thieu'); });
+        r.appendChild(o.k);
+        return o;
+      });
+      var sw = el('div', 'xep-hang');
+      srows.forEach(function (o) { sw.appendChild(o.r); });
+      body.appendChild(sw);
+      api.answered = function () { return srows.every(function (o) { return o.cur >= 0; }); };
+      api.grade = function () {
+        api.blank = srows.every(function (o) { return o.cur < 0; });
+        var ok = srows.every(function (o) { return o.cur === o.it[1]; });
+        srows.forEach(function (o) { o.r.classList.remove('la-dung', 'la-sai'); o.r.classList.add(o.cur === o.it[1] ? 'la-dung' : 'la-sai'); });
+        attempt(ok, q.items.map(function (it) { return it[0] + ': ' + q.cats[it[1]]; }).join('; '));
+      };
+      lock = function () { srows.forEach(function (o) { $$('button', o.k).forEach(function (b) { b.disabled = true; }); }); };
+      var c5 = addCheck(api.answered); if (c5) body.appendChild(c5);
+      api.act = function (ok) { srows.forEach(function (o) { o.k.pick(ok ? o.it[1] : (o.it[1] + 1) % q.cats.length); }); if (checkBtn) checkBtn.click(); };
+    }
+
+    api.solve = function (ok) { api.act(ok); if (!api.done && luyen) api.act(ok); };
+
+    if (q.hint && luyen) {
+      var hb = btn('goi-y', 'Xem gợi ý'), hd = el('div', 'goi-y-nd', q.hint); hd.hidden = true;
+      hb.addEventListener('click', function () { hd.hidden = !hd.hidden; hb.textContent = hd.hidden ? 'Xem gợi ý' : 'Ẩn gợi ý'; });
+      api.hintBtn = hb; api.hintBox = hd; box.appendChild(hb); box.appendChild(hd);
+    }
+    box.appendChild(kq);
+    return api;
+  }
+
+  /* ---------- Các chặng, các thẻ và câu "Thử ngay" ---------- */
+  var stations = [], byId = {}, tests = {};
+  function buildModel() {
+    $$('section.chang').forEach(function (sec) {
+      var kt = sec.id === 'kiem-tra', id = kt ? 'kt' : 'c' + sec.id.replace('chang-', '');
+      var st = { id: id, kt: kt, sec: sec, n: kt ? 'KT' : id.slice(1), title: sec.getAttribute('data-ten') || '' };
+      var all = $$('.buoc-the', sec);
+      if (kt) st.seq = all;
+      else {
+        st.content = all.filter(function (e) {
+          if (e.classList.contains('luyen') || e.classList.contains('tk')) return false;
+          var co = [].some.call(e.children, function (c) { return !c.hidden; });
+          if (!co) e.classList.add('bo');
+          return co;
+        });
+        st.lt = $('.buoc-the.luyen', sec); st.tk = $('.buoc-the.tk', sec); st.tkBox = $('.tong-ket', sec);
+        st.qs = (L.quiz || {})[id] || [];
+        ((L.goiy || {})[id] || []).forEach(function (g, i) { if (g && st.qs[i] && !st.qs[i].hint) st.qs[i].hint = g; });
+      }
+      stations.push(st); byId[id] = st;
+    });
+  }
+
+  function fillSlot(st, i, fresh) {
+    var slot = st.slots[i], q = st.qs[i], saved = (store.q[st.id] || {})[i];
+    slot.innerHTML = '';
+    if (saved != null && !fresh) {
+      var d = el('div', 'cau da-lam ' + (saved ? 'dung' : 'sai'));
+      d.appendChild(dauCau(q, st.num[i]));
+      d.appendChild(el('p', 'da-lam-chu', saved === 1 ? 'Em đã làm đúng câu này ngay lần đầu.' : saved === 2 ? 'Em đã làm đúng câu này sau khi thử lại.' : 'Lần trước em làm chưa đúng câu này.'));
+      var b = btn('nut phu nho-hon', 'Làm lại câu này');
+      b.addEventListener('click', function () { delete store.q[st.id][i]; save(); fillSlot(st, i, true); refresh(st); });
+      d.appendChild(b); slot.appendChild(d); st.apis[i] = null;
+      return;
+    }
+    var a = makeQ(q, st.num[i], 'luyen', function (ok, tries) {
+      if (!store.q[st.id]) store.q[st.id] = {};
+      store.q[st.id][i] = ok ? (tries > 1 ? 2 : 1) : 0; save(); refresh(st);
+    });
+    st.apis[i] = a; slot.appendChild(a.box);
+  }
+
+  function renderStation(st) {
+    var map = (L.sau || {})[st.id] || [];
+    $$('.thu', st.sec).forEach(function (t) { t.parentNode.removeChild(t); });
+    var list = $('.quiz', st.lt); list.innerHTML = '';
+    list.appendChild(el('div', 'quiz-dau', '<h3>Luyện tập thêm</h3><p>Mấy câu cuối trước khi tổng kết chặng.</p>'));
+    var left = 0; st.slots = []; st.where = []; st.apis = []; st.num = []; st.lac = [];
+    function tim(k) {
+      if (!k) return null;
+      if (typeof k === 'number') return st.content[k - 1] || null;
+      var r = st.content.filter(function (c) { return (c.getAttribute('data-ten') || '').indexOf(k) === 0; })[0] || null;
+      if (!r) st.lac.push(k);
+      return r;
+    }
+    var dich = st.qs.map(function (q, i) { return tim(map[i]); }), thuTu = st.qs.map(function (q, i) { return i; });
+    thuTu.sort(function (a, b) { var x = dich[a] ? st.content.indexOf(dich[a]) : 999, y = dich[b] ? st.content.indexOf(dich[b]) : 999; return x - y || a - b; });
+    thuTu.forEach(function (i, k) { st.num[i] = k + 1; });
+    thuTu.forEach(function (i) {
+      var q = st.qs[i], stepEl = dich[i], host;
+      if (stepEl) { host = $('.thu', stepEl); if (!host) { host = el('div', 'thu', '<h4>Thử ngay</h4>'); stepEl.appendChild(host); } }
+      else { host = list; stepEl = st.lt; left++; }
+      var slot = el('div', 'cho'); host.appendChild(slot);
+      st.slots[i] = slot; st.where[i] = stepEl;
+      fillSlot(st, i);
+    });
+    st.lt.classList.toggle('bo', !left);
+    st.seq = st.content.concat(left ? [st.lt] : [], [st.tk]);
+    tests[st.id] = st;
+  }
+
+  function stat(st) {
+    var s = store.q[st.id] || {}, o = { n: st.qs.length, done: 0, r: 0, first: 0, wrong: [], todo: [] };
+    st.qs.forEach(function (q, i) {
+      var v = s[i];
+      if (v == null) o.todo.push(i);
+      else { o.done++; if (v) { o.r++; if (v === 1) o.first++; } else o.wrong.push(i); }
+    });
+    var tile = o.n ? o.r / o.n : 0;
+    o.sao = o.done < o.n ? 0 : tile >= 0.9 ? 3 : tile >= 0.6 ? 2 : o.r > 0 ? 1 : 0;
+    return o;
+  }
+  function saoHtml(k) { return '<b>' + rep('★', k) + '</b>' + rep('★', 3 - k); }
+
+  function refresh(st) {
+    var s = stat(st);
+    if (s.done === s.n && s.n) store.c[st.id] = { r: s.r, n: s.n }; else delete store.c[st.id];
+    save(); paint();
+    if (st.tkBox._built) renderTK(st);
+  }
+
+  /* ---------- Tổng kết chặng: sao, làm lại câu sai ---------- */
+  function renderTK(st, rebuild) {
+    var box = st.tkBox, s = stat(st);
+    if (rebuild || !box._built) {
+      box.innerHTML = ''; box._built = true; box._redo = 0;
+      box._head = el('div', 'tk-dau'); box._lai = el('div', 'tk-lai'); box._lai.hidden = true;
+      box._head.style.display = 'grid'; box._head.style.gap = '12px';
+      box.appendChild(box._head); box.appendChild(box._lai);
+    }
+    var h = box._head; h.innerHTML = '';
+    h.appendChild(el('h3', '', 'Tổng kết chặng ' + st.n));
+    var hang = el('div', 'nut-hang');
+    if (s.done < s.n) {
+      h.appendChild(el('p', 'tk-chu', 'Em đã làm ' + s.done + '/' + s.n + ' câu, đúng ' + s.r + ' câu. Còn ' + s.todo.length + ' câu chưa làm.'));
+      var t = btn('nut', 'Làm các câu còn lại');
+      t.addEventListener('click', function () { var d = s.todo.slice().sort(function (a, b) { return st.num[a] - st.num[b]; })[0]; go(st, st.seq.indexOf(st.where[d])); });
+      hang.appendChild(t);
+    } else {
+      var sao = el('div', 'tk-sao', saoHtml(s.sao)); sao.setAttribute('role', 'img'); sao.setAttribute('aria-label', s.sao + ' trên 3 sao');
+      h.appendChild(sao);
+      h.appendChild(el('p', 'tk-chu', 'Em làm đúng ' + s.r + '/' + s.n + ' câu, trong đó ' + s.first + ' câu đúng ngay lần đầu.'));
+      h.appendChild(el('p', '', s.sao === 3 ? 'Xuất sắc! Em nắm chắc chặng này rồi.' : s.sao === 2 ? 'Khá tốt. Làm lại mấy câu sai là em sẽ được đủ 3 sao.' : 'Chưa sao cả. Em xem lại các thẻ rồi làm lại câu sai nhé.'));
+    }
+    if (s.wrong.length && !box._redo) {
+      var r = btn(s.done < s.n ? 'nut phu' : 'nut', 'Làm lại ' + s.wrong.length + ' câu sai');
+      r.addEventListener('click', function () { buildRedo(st); renderTK(st); });
+      hang.appendChild(r);
+    }
+    if (s.done) {
+      var x = btn('nut phu', 'Học lại cả chặng'), chac = false;
+      x.addEventListener('click', function () {
+        if (!chac) { chac = true; x.textContent = 'Bấm lần nữa để xoá kết quả chặng này'; return; }
+        store.q[st.id] = {}; save(); renderStation(st); box._built = false; refresh(st); go(st, 0);
+      });
+      hang.appendChild(x);
+    }
+    if (hang.children.length) h.appendChild(hang);
+  }
+  function buildRedo(st) {
+    var box = st.tkBox, s = stat(st);
+    box._lai.innerHTML = ''; box._lai.hidden = false; box._redo = s.wrong.length;
+    box._lai.appendChild(el('h4', '', 'Làm lại các câu sai'));
+    st.redo = [];
+    s.wrong.slice().sort(function (a, b) { return st.num[a] - st.num[b]; }).forEach(function (i) {
+      var a = makeQ(st.qs[i], st.num[i], 'luyen', function (ok) {
+        if (ok) { store.q[st.id][i] = 2; save(); fillSlot(st, i); }
+        box._redo--; refresh(st);
+      });
+      st.redo.push(a); box._lai.appendChild(a.box);
+    });
+  }
+
+  /* ---------- Bài kiểm tra cuối giờ ---------- */
+  function runExam(host) {
+    var qs = shuffle(L.kt || []);
+    host.innerHTML = '';
+    host.appendChild(el('div', 'quiz-dau', '<h3>Bài kiểm tra ' + qs.length + ' câu</h3><p>Làm hết các câu rồi bấm “Nộp bài”. Máy chấm điểm theo thang 10 và chỉ ra phần em cần ôn lại. Ở bài kiểm tra, mỗi câu chỉ được trả lời một lần.</p>'));
+    var list = el('div', 'quiz-ds'), bao = el('div', 'bao'), tong = el('div', 'tong'); bao.hidden = true; tong.hidden = true;
+    var apis = qs.map(function (q, i) { var a = makeQ(q, i + 1, 'thi'); list.appendChild(a.box); return a; });
+    tests.kt = { apis: apis };
+    var nop = btn('nut to', 'Nộp bài'), asked = false;
+    host.appendChild(list); host.appendChild(bao); host.appendChild(el('div', 'nut-hang')).appendChild(nop); host.appendChild(tong);
+    nop.addEventListener('click', function () {
+      var miss = []; apis.forEach(function (a, i) { a.box.classList.remove('thieu'); if (!a.answered()) { miss.push(i + 1); a.box.classList.add('thieu'); } });
+      if (miss.length && !asked) {
+        asked = true; bao.hidden = false;
+        bao.textContent = 'Em còn ' + miss.length + ' câu chưa làm xong: câu ' + miss.join(', ') + '. Làm tiếp, hoặc bấm “Nộp bài” lần nữa nếu em vẫn muốn nộp.';
+        apis[miss[0] - 1].box.scrollIntoView({ block: 'center' });
+        return;
+      }
+      bao.hidden = true; nop.parentNode.hidden = true;
+      var r = 0, weak = {};
+      apis.forEach(function (a) { a.grade(); if (a.right) r++; else if (a.q.c) weak[a.q.c] = (weak[a.q.c] || 0) + 1; });
+      var score = r / qs.length * 10;
+      store.kt = { best: Math.max(score, store.kt ? store.kt.best : 0), last: score }; save(); paint();
+      var msg = score >= 8 ? 'Rất tốt! Em đã nắm vững kiến thức học kì 1.'
+        : score >= 5 ? 'Đạt yêu cầu. Ôn thêm các chặng dưới đây để điểm cao hơn.'
+        : 'Em cần ôn lại. Hãy học lại các chặng dưới đây rồi làm lại bài kiểm tra.';
+      tong.hidden = false; tong.innerHTML = '';
+      tong.appendChild(el('div', 'diem-do', fmt10(score)));
+      tong.appendChild(el('p', '', 'Em làm đúng ' + r + '/' + qs.length + ' câu. ' + msg));
+      var ks = Object.keys(weak).sort();
+      if (ks.length) {
+        var ul = el('ul');
+        ks.forEach(function (k) {
+          var s = byId['c' + k]; if (!s) return;
+          ul.appendChild(el('li', '', '<a href="#chang-' + k + '">Ôn lại chặng ' + k + ': ' + s.title + '</a> (sai ' + weak[k] + ' câu)'));
+        });
+        tong.appendChild(ul);
+      }
+      var hang = el('div', 'nut-hang'), again = btn('nut phu', 'Làm lại bài kiểm tra');
+      again.addEventListener('click', function () { runExam(host); host.scrollIntoView({ block: 'start' }); });
+      hang.appendChild(again); tong.appendChild(hang);
+      tong.scrollIntoView({ block: 'center' });
+    });
+  }
+
+  /* ---------- Máy ra đề (luyện vô hạn) ---------- */
+  function runGens(host) {
+    var ids = (host.getAttribute('data-gens') || '').split(',').map(function (s) { return s.trim(); });
+    var gens = (L.gens || []).filter(function (g) { return ids.indexOf(g.id) >= 0; });
+    if (!gens.length) { host.hidden = true; return; }
+    var cur = gens[0], item = null, streak = 0, total = 0, answered = false;
+    host.innerHTML = '';
+    host.appendChild(el('h3', '', 'Máy ra đề: luyện bao nhiêu câu cũng được'));
+    host.appendChild(el('p', 'mo-ta', 'Mỗi lần bấm “Câu khác” là một đề mới với số mới. Máy chấm và giải từng bước.'));
+    var loai = el('div', 'loai'); host.appendChild(loai);
+    var de = el('div', 'de'), than = el('div', 'dien'), kq = el('div', 'kq'), dem = el('div', 'dem');
+    de.setAttribute('aria-live', 'polite'); kq.hidden = true; kq.setAttribute('role', 'status');
+    host.appendChild(de); host.appendChild(than); host.appendChild(kq); host.appendChild(dem);
+    gens.forEach(function (g) {
+      var b = btn('', g.ten); b.setAttribute('aria-pressed', String(g === cur));
+      b.addEventListener('click', function () { cur = g; $$('button', loai).forEach(function (x) { x.setAttribute('aria-pressed', String(x === b)); }); next(); });
+      loai.appendChild(b);
+    });
+    function count() { dem.innerHTML = 'Đúng liên tiếp: <b>' + streak + '</b> câu. Tổng số câu đúng: <b>' + total + '</b>.'; }
+    function done(ok) {
+      if (answered) return; answered = true;
+      if (ok) { streak++; total++; } else streak = 0;
+      kq.hidden = false; kq.className = 'kq' + (ok ? ' ok' : '');
+      kq.innerHTML = '<strong>' + (ok ? pick(KHEN) : 'Chưa đúng.') + '</strong>' + (ok ? '' : ' Đáp án đúng: <b>' + (item.opts ? item.opts[item.ok] : String(item.ans).replace('-', '−')) + '</b>.') + '<div class="vi-sao">' + item.why + '</div>';
+      $$('input,button.lua,button.cham', than).forEach(function (x) { x.disabled = true; });
+      var nx = btn('nut', 'Câu khác'); nx.addEventListener('click', next); than.appendChild(nx);
+      count();
+    }
+    function next() {
+      item = cur.make(); answered = false; kq.hidden = true; than.innerHTML = '';
+      de.innerHTML = item.q;
+      if (item.opts) {
+        item.opts.forEach(function (o, i) { var b = btn('lua', '<span>' + o + '</span>'); b.addEventListener('click', function () { b.classList.add(i === item.ok ? 'la-dung' : 'la-sai'); done(i === item.ok); }); than.appendChild(b); });
+      } else {
+        var inp = el('input'); inp.type = 'text'; inp.id = 'may' + (++uid); inp.autocomplete = 'off'; inp.setAttribute('inputmode', 'text'); inp.placeholder = 'Gõ số'; inp.setAttribute('aria-label', 'Câu trả lời');
+        var ck = btn('nut cham', 'Kiểm tra');
+        var chk = function () { if (inp.value.trim() === '') return; done(normNum(inp.value) === normNum(item.ans)); };
+        ck.addEventListener('click', chk); inp.addEventListener('keydown', function (e) { if (e.key === 'Enter') { e.preventDefault(); if (!answered) chk(); } });
+        than.appendChild(inp); if (item.unit) than.appendChild(el('span', '', item.unit)); than.appendChild(ck);
+      }
+    }
+    next(); count();
+  }
+
+  /* ---------- Đồ dùng trực quan dùng chung ---------- */
+  var TQ = {};
+  function tuVung(host, canHinh) {
+    return $$('button.o[data-say]', host.closest('section')).map(function (b) {
+      var h = $('.hinh', b), sv = $('svg', b);
+      return { h: h ? h.textContent : '', svg: sv ? sv.outerHTML : '', a: $('b', b).textContent, v: b.lastElementChild.textContent, say: b.getAttribute('data-say') };
+    }).filter(function (c) { return !canHinh || c.h; });
+  }
+  // Thẻ lật: nhớ lại rồi lật; thẻ chưa thuộc sẽ quay lại
+  TQ['the-lat'] = function (host) {
+    var bo = host.getAttribute('data-bo') || 'tu-vung', tv = bo === 'tu-vung', cards;
+    cards = tv ? tuVung(host) : bo === 'vb' ? $$('.vb').map(function (c) { var hh = $('.vb-hinh', c), tg = $('.tg', c); return { a: $('h4', c).textContent, v: tg ? tg.textContent : '', h: hh ? hh.textContent : '', svg: '' }; })
+      : ((L.the || {})[bo] || []).map(function (c) { return { a: c[0], v: c[1], h: c[2] || '', svg: '' }; });
+    if (cards.length < 2) { host.hidden = true; return; }
+    var nguoc = false, queue = [], known = 0, cur = null, flipped = false;
+    host.appendChild(el('h3', '', host.getAttribute('data-ten') || 'Thẻ lật'));
+    host.appendChild(el('p', 'mo-ta', 'Nhìn mặt trước, tự nhớ lại, rồi bấm vào thẻ để lật. Thẻ nào chưa thuộc sẽ quay lại sau.'));
+    if (tv) host.appendChild(khuc(['Tiếng Anh sang tiếng Việt', 'Tiếng Việt sang tiếng Anh'], 0, function (i) { nguoc = i === 1; start(); }));
+    var card = btn('tl-the', ''), row = el('div', 'nut-hang ba'), nghe = btn('nut phu', 'Nghe'), chua = btn('nut phu', 'Chưa thuộc'), roi = btn('nut', 'Thuộc rồi'), dem = el('p', 'dem', '');
+    card.setAttribute('aria-live', 'polite');
+    if (tv && U.coLoa) row.appendChild(nghe);
+    row.appendChild(chua); row.appendChild(roi);
+    host.appendChild(card); host.appendChild(row); host.appendChild(dem);
+    function pic(c) { return c.svg ? c.svg : (c.h ? '<span class="hinh" aria-hidden="true">' + c.h + '</span>' : ''); }
+    function face(vua) {
+      if (!cur) {
+        card.className = 'tl-the lat'; card.innerHTML = '<b>Em đã thuộc cả ' + cards.length + ' thẻ!</b><span>Bấm vào đây để học lại từ đầu.</span>';
+        chua.disabled = roi.disabled = nghe.disabled = true; dem.textContent = ''; return;
+      }
+      var matA = flipped ? nguoc : !nguoc;
+      card.className = 'tl-the' + (flipped ? ' lat' : '') + (vua ? ' vua-lat' : '');
+      if (tv) card.innerHTML = matA ? '<b>' + cur.a + '</b><span>' + (flipped ? '' : 'Từ này nghĩa là gì? Bấm để lật.') + '</span>' : pic(cur) + '<b>' + cur.v + '</b><span>' + (flipped ? '' : 'Tiếng Anh nói thế nào? Bấm để lật.') + '</span>';
+      else card.innerHTML = flipped ? '<b class="dai">' + cur.v + '</b>' : pic(cur) + '<b>' + cur.a + '</b><span>' + (bo === 'vb' ? 'Của ai? Thuộc thể loại gì? Bấm để lật.' : 'Bấm để lật.') + '</span>';
+      chua.disabled = roi.disabled = !flipped; nghe.disabled = false;
+      dem.innerHTML = 'Còn <b>' + (queue.length + 1) + '</b> thẻ. Đã thuộc <b>' + known + '</b> thẻ.';
+    }
+    function next() { cur = queue.shift() || null; flipped = false; face(); }
+    function start() { queue = shuffle(cards); known = 0; next(); }
+    card.addEventListener('click', function () {
+      if (!cur) { start(); return; }
+      flipped = !flipped; face(true);
+      if (tv && flipped && nguoc) say(cur.say);
+    });
+    nghe.addEventListener('click', function () { if (cur) say(cur.say); });
+    chua.addEventListener('click', function () { queue.push(cur); next(); });
+    roi.addEventListener('click', function () { known++; next(); });
+    start();
+  };
+  // Nghe và chọn: chỉ hiện khi máy có giọng đọc
+  TQ['nghe-chon'] = function (host) {
+    var words = tuVung(host, true);
+    if (!U.coLoa || words.length < 4) { host.hidden = true; return; }
+    var target = null, done = false, streak = 0;
+    host.appendChild(el('h3', '', 'Nghe và chọn hình đúng'));
+    host.appendChild(el('p', 'mo-ta', 'Bấm “Nghe từ”, rồi bấm vào hình đúng với từ em nghe được.'));
+    var nghe = btn('nut to', 'Nghe từ'), grid = el('div', 'luoi'), kq = el('div', 'kq'), dem = el('p', 'dem', '');
+    kq.hidden = true; kq.setAttribute('role', 'status');
+    host.appendChild(el('div', 'nut-hang')).appendChild(nghe); host.appendChild(grid); host.appendChild(kq); host.appendChild(dem);
+    function next() {
+      done = false; kq.hidden = true; grid.innerHTML = '';
+      var four = shuffle(words).slice(0, 4); target = four[0];
+      shuffle(four).forEach(function (w) {
+        var b = btn('o khong-loa', '<span class="hinh" aria-hidden="true">' + w.h + '</span><span>' + w.v + '</span>');
+        b.addEventListener('click', function () {
+          if (done) return;
+          if (w === target) {
+            done = true; streak++; b.style.borderColor = 'var(--dung)'; b.style.background = 'var(--dung-nen)';
+            kq.hidden = false; kq.className = 'kq ok'; kq.innerHTML = '<strong>Đúng rồi!</strong> ' + target.a + ' nghĩa là ' + target.v + '. ';
+            var nx = btn('nut nho-hon', 'Từ khác'); nx.addEventListener('click', next); kq.appendChild(nx);
+          } else {
+            streak = 0; b.disabled = true; b.style.borderColor = 'var(--do)'; b.style.background = 'var(--sai-nen)';
+            kq.hidden = false; kq.className = 'kq'; kq.innerHTML = '<strong>Chưa đúng.</strong> Bấm “Nghe từ” để nghe lại rồi chọn hình khác.';
+          }
+          dem.innerHTML = 'Đúng liên tiếp: <b>' + streak + '</b> từ.';
+        });
+        grid.appendChild(b);
+      });
+      dem.innerHTML = 'Đúng liên tiếp: <b>' + streak + '</b> từ.';
+    }
+    nghe.addEventListener('click', function () { if (target) say(target.say); });
+    next();
+  };
+  // Xếp thẻ vào rổ: mỗi lần một thẻ, thẻ sai sẽ quay lại
+  TQ['phan-loai'] = function (host) {
+    var d = (L.pl || {})[host.getAttribute('data-bo')];
+    if (!d) { host.hidden = true; return; }
+    host.appendChild(el('h3', '', d.ten));
+    host.appendChild(el('p', 'mo-ta', d.de));
+    var bar = el('div', 'pl-tien', '<i></i>'), card = el('div', 'pl-the', ''), ro = el('div', 'pl-ro'), kq = el('div', 'kq'), dem = el('p', 'dem', '');
+    card.setAttribute('aria-live', 'polite'); kq.hidden = true; kq.setAttribute('role', 'status');
+    var queue = [], total = 0, ok = 0, miss = 0, cur = null, busy = false, timer = null;
+    var again = btn('nut phu nho-hon', 'Chơi lại');
+    d.cats.forEach(function (c, i) { var b = btn('', c); b.addEventListener('click', function () { choose(i); }); ro.appendChild(b); });
+    host.appendChild(bar); host.appendChild(card); host.appendChild(ro); host.appendChild(kq); host.appendChild(dem); host.appendChild(again);
+    function lockRo(v) { $$('button', ro).forEach(function (b) { b.disabled = v; }); }
+    function prog() { bar.firstChild.style.width = (total ? ok / total * 100 : 0) + '%'; dem.innerHTML = 'Đã xếp đúng <b>' + ok + '</b>/' + total + ' thẻ.'; }
+    function next() {
+      clearTimeout(timer); busy = false; kq.hidden = true; cur = queue.shift() || null;
+      if (!cur) {
+        card.className = 'pl-the ok'; card.innerHTML = 'Xong! Em đã xếp đúng cả ' + total + ' thẻ' + (miss ? ', sai ' + miss + ' lần.' : ', không sai lần nào.');
+        lockRo(true); again.hidden = false; prog(); return;
+      }
+      card.className = 'pl-the'; card.innerHTML = cur[0]; lockRo(false); again.hidden = true; prog();
+    }
+    function choose(i) {
+      if (busy || !cur) return; busy = true; lockRo(true);
+      if (i === cur[1]) { ok++; card.className = 'pl-the ok'; prog(); timer = setTimeout(next, 550); }
+      else {
+        miss++; queue.push(cur); card.className = 'pl-the ko';
+        kq.hidden = false; kq.innerHTML = '<strong>Chưa đúng.</strong> Thẻ này thuộc rổ <b>' + d.cats[cur[1]] + '</b>.' + (cur[2] ? ' ' + cur[2] : '') + ' Thẻ sẽ quay lại sau. ';
+        var t = btn('nut nho-hon', 'Thẻ tiếp theo'); t.addEventListener('click', next); kq.appendChild(t);
+      }
+    }
+    function start() { queue = shuffle(d.items); total = queue.length; ok = 0; miss = 0; next(); }
+    again.addEventListener('click', start);
+    host._tq = { cur: function () { return cur; }, choose: choose, next: next };
+    start();
+  };
+
+  function initTQ() {
+    $$('.tq[data-tq]').forEach(function (h) {
+      var name = h.getAttribute('data-tq'), f = (L.tq || {})[name] || TQ[name];
+      if (!f) { h.hidden = true; return; }
+      try { f(h, U); } catch (e) { h.hidden = true; if (window.console) console.error('Đồ dùng ' + name + ': ' + e.message); }
+    });
+  }
+
+  /* ---------- Bảng: trên điện thoại xếp thành thẻ dọc ---------- */
+  function xepBang() {
+    $$('table.bs').forEach(function (t) {
+      if (t.classList.contains('gon') || t.classList.contains('giu')) return;
+      var rows = $$('tr', t), head = rows[0];
+      if (!head || !$('th', head)) return;
+      head.classList.add('dau');
+      var ths = $$('th', head);
+      if (ths.length === 1) { t.classList.add('xep-o'); return; }
+      t.classList.add('xep');
+      var names = ths.map(function (th) { return th.textContent.trim(); });
+      rows.slice(1).forEach(function (r) {
+        var col = 0;
+        [].forEach.call(r.children, function (td) { if (names[col]) td.setAttribute('data-th', names[col]); col += td.colSpan || 1; });
+      });
+    });
+  }
+
+  /* ---------- Điều hướng: ở nhà, học từng thẻ, xem cả trang ---------- */
+  var mode = store.mode === 'cuon' ? 'cuon' : 'the';
+  var cur = { st: null, b: 0 }, nudged = '', toastT = null;
+  var elChang = $('#t-chang'), elTen = $('#t-ten'), elVach = $('#vach'), elLui = $('#lui'), elToi = $('#toi'), elViTri = $('#vi-tri'), elNghe = $('#nghe');
+
+  function setHash(h) { try { if (location.hash !== '#' + h) location.hash = h; } catch (e) {} }
+  function toast(msg) {
+    var t = $('.bao-nho'); if (!t) { t = el('div', 'bao-nho'); t.setAttribute('role', 'status'); B.appendChild(t); }
+    t.textContent = msg; t.hidden = false; clearTimeout(toastT); toastT = setTimeout(function () { t.hidden = true; }, 4200);
+  }
+  function hideToast() { var t = $('.bao-nho'); if (t) t.hidden = true; }
+  function idx(st) { return stations.indexOf(st); }
+
+  function go(st, b) {
+    if (!st) { home(); return; }
+    if (mode !== 'the') { st.sec.scrollIntoView(); return; }
+    b = Math.max(0, Math.min(b || 0, st.seq.length - 1));
+    dungDoc(); hideToast();
+    cur.st = st; cur.b = b;
+    B.classList.remove('o-nha', 'mo-ben'); B.classList.add('o-the');
+    stations.forEach(function (s) { s.sec.classList.toggle('dang', s === st); (s.seq || []).forEach(function (e) { e.classList.remove('dang'); }); });
+    st.seq[b].classList.add('dang');
+    st.sec.classList.toggle('dau-chang', b === 0);
+    if (!st.kt && st.seq[b] === st.tk) renderTK(st, true);
+    store.pos = { c: st.id, b: b }; save();
+    paint();
+    setHash('buoc-' + st.id + '-' + (b + 1));
+    window.scrollTo(0, 0);
+  }
+  function home() {
+    dungDoc(); hideToast();
+    cur.st = null;
+    B.classList.remove('o-the', 'mo-ben'); B.classList.add('o-nha');
+    paint(); setHash('nha'); window.scrollTo(0, 0);
+  }
+  function chuaLam() {
+    var st = cur.st; if (!st || st.kt) return [];
+    var e = st.seq[cur.b];
+    return (st.apis || []).filter(function (a, i) { return a && !a.done && st.where[i] === e; });
+  }
+  function next() {
+    var st = cur.st; if (!st) return;
+    var key = st.id + '-' + cur.b, cl = chuaLam();
+    if (cl.length && nudged !== key) {
+      nudged = key; cl[0].box.classList.add('thieu'); cl[0].box.scrollIntoView({ block: 'center' });
+      toast('Em còn ' + cl.length + ' câu chưa làm ở thẻ này. Làm thử nhé, hoặc bấm nút lần nữa để đi tiếp.');
+      return;
+    }
+    if (cur.b < st.seq.length - 1) go(st, cur.b + 1);
+    else { var n = stations[idx(st) + 1]; if (n) go(n, 0); else home(); }
+  }
+  function prev() {
+    var st = cur.st; if (!st) return;
+    if (cur.b > 0) go(st, cur.b - 1);
+    else { var p = stations[idx(st) - 1]; if (p) go(p, p.seq.length - 1); else home(); }
+  }
+  function route() {
+    if (mode !== 'the') return;
+    var h = ''; try { h = decodeURIComponent(location.hash.slice(1)); } catch (e) {}
+    var m = /^buoc-(c\d+|kt)-(\d+)$/.exec(h);
+    if (m && byId[m[1]]) { if (!(cur.st === byId[m[1]] && cur.b === m[2] - 1 && B.classList.contains('o-the'))) go(byId[m[1]], m[2] - 1); }
+    else if ((m = /^chang-(\d+)$/.exec(h)) && byId['c' + m[1]]) go(byId['c' + m[1]], 0);
+    else if (h === 'kiem-tra' && byId.kt) go(byId.kt, 0);
+    else if (!B.classList.contains('o-nha')) home();
+  }
+  function setMode(m) {
+    var at = cur.st;
+    mode = m; store.mode = m; save(); dungDoc();
+    B.classList.toggle('che-the', m === 'the'); B.classList.toggle('che-cuon', m === 'cuon');
+    B.classList.remove('mo-ben');
+    if (m === 'cuon') {
+      B.classList.remove('o-the'); B.classList.add('o-nha');
+      stations.forEach(function (s) { if (!s.kt && s.tkBox) renderTK(s, true); });
+      paint();
+      if (at) at.sec.scrollIntoView(); else window.scrollTo(0, 0);
+    } else home();
+    nhanCheDo();
+  }
+  function nhanCheDo() { var b = $('#che-do'); if (b) b.textContent = mode === 'the' ? 'Xem cả trang' : 'Học từng thẻ'; }
+
+  /* ---------- Vẽ lại các chỗ hiện tiến độ ---------- */
+  function paint() {
+    var doneN = 0, all = 0;
+    stations.forEach(function (st) {
+      var a = $('.lo-trinh a[data-id="' + st.id + '"]'), v = $('.vach60 a[data-id="' + st.id + '"]'), phu = a ? $('.lt-phu', a) : null, xong = false, txt;
+      if (st.kt) {
+        xong = !!store.kt; txt = xong ? 'Điểm cao nhất: ' + fmt10(store.kt.best) : a.getAttribute('data-phut') + ' phút';
+        if (phu) phu.textContent = txt;
+      } else {
+        all++;
+        var s = stat(st), cu = store.c[st.id];
+        xong = s.n > 0 && s.done === s.n;
+        if (xong) doneN++;
+        if (phu) {
+          if (xong) phu.innerHTML = '<span class="sao">' + saoHtml(s.sao) + '</span> đúng ' + s.r + '/' + s.n + ' câu';
+          else if (s.done) phu.textContent = 'đang học: làm ' + s.done + '/' + s.n + ' câu';
+          else if (cu) phu.textContent = 'lần trước: đúng ' + cu.r + '/' + cu.n + ' câu';
+          else phu.textContent = a.getAttribute('data-phut') + ' phút';
+        }
+      }
+      if (a) { a.classList.toggle('xong', xong); a.classList.toggle('dang', cur.st === st && B.classList.contains('o-the')); }
+      if (v) v.classList.toggle('xong', xong);
+    });
+    var d = $('#diem-kt'), t = $('#tien-do'), bd = $('#bat-dau');
+    if (d) d.innerHTML = store.kt ? fmt10(store.kt.best) + '<small>điểm</small>' : '?<small>điểm</small>';
+    if (t) t.textContent = 'Em đã xong ' + doneN + '/' + all + ' chặng.';
+    var p = store.pos && byId[store.pos.c];
+    if (bd) bd.textContent = p ? (p.kt ? 'Học tiếp: bài kiểm tra' : 'Học tiếp chặng ' + p.n) : 'Bắt đầu học';
+    paintBar();
+  }
+  function paintBar() {
+    var st = cur.st;
+    if (mode === 'cuon') { elChang.textContent = 'Đang xem cả trang'; if (!elTen.textContent) elTen.textContent = L.ten || ''; return; }
+    if (!st) return;
+    elChang.textContent = st.kt ? 'Phần cuối' : 'Chặng ' + st.n + ' trên ' + (stations.length - 1);
+    elTen.textContent = st.title;
+    elVach.innerHTML = '';
+    st.seq.forEach(function (e, i) { elVach.appendChild(el('i', i < cur.b ? 'qua' : i === cur.b ? 'dang' : '')); });
+    var p = stations[idx(st) - 1], n = stations[idx(st) + 1], cuoi = cur.b === st.seq.length - 1;
+    elLui.textContent = cur.b > 0 ? 'Trước' : p ? 'Chặng trước' : 'Về lộ trình';
+    elToi.textContent = !cuoi ? (!st.kt && st.seq[cur.b + 1] === st.tk ? 'Tổng kết chặng' : 'Tiếp') : n ? (n.kt ? 'Làm bài kiểm tra' : 'Sang chặng ' + n.n) : 'Về lộ trình';
+    var coDoc = B.classList.contains('co-doc') && !st.kt && st.seq[cur.b] !== st.tk;
+    elNghe.hidden = !coDoc; elViTri.hidden = coDoc;
+    elViTri.textContent = 'Thẻ ' + (cur.b + 1) + '/' + st.seq.length;
+    if (coDoc) elNghe.innerHTML = (dangDoc ? 'Dừng đọc' : 'Nghe đọc') + '<small>thẻ ' + (cur.b + 1) + '/' + st.seq.length + '</small>';
+  }
+
+  /* ---------- Đồng hồ 60 phút, cỡ chữ ---------- */
+  function clock() {
+    var bs = $$('.dong-ho'); if (!bs.length) return;
+    var left = 3600, endAt = 0, timer = null;
+    function each(f) { bs.forEach(f); }
+    function show() { var m = Math.floor(left / 60), s = left % 60, t = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s; each(function (b) { b.textContent = b.getAttribute('data-truoc') + t; }); }
+    function label(t) { each(function (b) { b.setAttribute('aria-label', t); }); }
+    function tick() {
+      left = Math.max(0, Math.round((endAt - Date.now()) / 1000)); show();
+      if (left === 0) { clearInterval(timer); timer = null; each(function (b) { b.classList.remove('chay'); b.classList.add('het'); b.textContent = 'Hết giờ'; }); label('Đã hết 60 phút. Bấm để đặt lại đồng hồ.'); }
+    }
+    each(function (b) {
+      b.setAttribute('data-truoc', b.closest('.cong-cu') ? 'Đồng hồ ' : '');
+      b.addEventListener('click', function () {
+        if (b.classList.contains('het')) { each(function (x) { x.classList.remove('het'); }); left = 3600; show(); label('Đồng hồ 60 phút. Bấm để bắt đầu.'); return; }
+        if (timer) { clearInterval(timer); timer = null; each(function (x) { x.classList.remove('chay'); }); label('Đồng hồ đang dừng. Bấm để chạy tiếp.'); }
+        else { endAt = Date.now() + left * 1000; timer = setInterval(tick, 500); each(function (x) { x.classList.add('chay'); }); label('Đồng hồ đang chạy. Bấm để tạm dừng.'); }
+      });
+    });
+    show();
+  }
+  function coChu() {
+    var b = $('#co-chu'); if (!b) return;
+    var ten = ['vừa', 'lớn', 'rất lớn'];
+    function ap() { H.classList.remove('co-1', 'co-2'); if (store.co) H.classList.add('co-' + store.co); b.textContent = 'Cỡ chữ: ' + ten[store.co || 0]; }
+    b.addEventListener('click', function () { store.co = ((store.co || 0) + 1) % 3; save(); ap(); });
+    ap();
+  }
+
+  /* ---------- Nghe đọc thẻ bằng giọng tiếng Việt của máy (nếu có) ---------- */
+  var dangDoc = false;
+  function dungDoc() { if (!dangDoc) return; dangDoc = false; try { speechSynthesis.cancel(); } catch (e) {} }
+  function chuCuaThe(e) {
+    var c = e.cloneNode(true);
+    $$('svg,.thu,.tq,.may,.quiz,button.goi-y,.goi-y-nd,script,style', c).forEach(function (x) { x.parentNode.removeChild(x); });
+    $$('sup', c).forEach(function (x) { x.textContent = ' mũ ' + x.textContent + ' '; });
+    $$('li,p,h3,h4,td,th,div', c).forEach(function (x) { x.appendChild(D.createTextNode('. ')); });
+    return c.textContent.replace(/⋮/g, ' chia hết cho ').replace(/∈/g, ' thuộc ').replace(/∉/g, ' không thuộc ').replace(/≤/g, ' nhỏ hơn hoặc bằng ').replace(/≥/g, ' lớn hơn hoặc bằng ')
+      .replace(/\(−(\d)/g, '(âm $1').replace(/(^|[\s=])−(\d)/g, '$1âm $2').replace(/ − /g, ' trừ ').replace(/ · /g, ' nhân ').replace(/ : /g, ' chia ').replace(/ \+ /g, ' cộng ').replace(/ = /g, ' bằng ')
+      .replace(/</g, ' nhỏ hơn ').replace(/>/g, ' lớn hơn ').replace(/→/g, ' thành ').replace(/[{}]/g, ' ').replace(/(\s*\.\s*)+/g, '. ').replace(/\s+/g, ' ').trim();
+  }
+  function docThe() {
+    if (dangDoc) { dungDoc(); paintBar(); return; }
+    var st = cur.st; if (!st) return;
+    var v = giong(/^vi/i), parts = chuCuaThe(st.seq[cur.b]).match(/[^.!?]+[.!?]*/g) || [];
+    if (!parts.length) return;
+    dangDoc = true; paintBar();
+    try {
+      speechSynthesis.cancel();
+      parts.forEach(function (p, i) {
+        var u = new SpeechSynthesisUtterance(p.trim()); u.lang = v ? v.lang : 'vi-VN'; if (v) u.voice = v; u.rate = 0.9;
+        if (i === parts.length - 1) u.onend = function () { dangDoc = false; paintBar(); };
+        speechSynthesis.speak(u);
+      });
+    } catch (e) { dangDoc = false; paintBar(); }
+  }
+  function initGiong() {
+    if (!coGiong) return;
+    if ($('[data-say]')) { B.classList.add('co-loa'); U.coLoa = true; }
+    D.addEventListener('click', function (e) { var t = e.target.closest ? e.target.closest('[data-say]') : null; if (t) say(t.getAttribute('data-say')); });
+    if (L.id === 'anh6') return;
+    function xet() { if (giong(/^vi/i) && !B.classList.contains('co-doc')) { B.classList.add('co-doc'); paintBar(); } }
+    try { speechSynthesis.getVoices(); speechSynthesis.addEventListener('voiceschanged', xet); } catch (e) {}
+    xet();
+  }
+
+  /* ---------- Sự kiện ---------- */
+  function wire() {
+    elLui.addEventListener('click', prev);
+    elToi.addEventListener('click', next);
+    elNghe.addEventListener('click', docThe);
+    $('#mo-ben').addEventListener('click', function () { B.classList.add('mo-ben'); });
+    $('.ben-dong').addEventListener('click', function () { B.classList.remove('mo-ben'); });
+    $('#man').addEventListener('click', function () { B.classList.remove('mo-ben'); });
+    $('#che-do').addEventListener('click', function () { setMode(mode === 'the' ? 'cuon' : 'the'); });
+    $('#bat-dau').addEventListener('click', function (e) {
+      if (mode !== 'the') return;
+      e.preventDefault();
+      var p = store.pos && byId[store.pos.c];
+      if (p) go(p, store.pos.b); else go(stations[0], 0);
+    });
+    D.addEventListener('click', function (e) {
+      var a = e.target.closest ? e.target.closest('a[href^="#"]') : null;
+      if (!a || a.id === 'bat-dau') return;
+      var h = a.getAttribute('href').slice(1), m;
+      if (mode !== 'the') { B.classList.remove('mo-ben'); return; }
+      if ((m = /^chang-(\d+)$/.exec(h)) && byId['c' + m[1]]) { e.preventDefault(); go(byId['c' + m[1]], 0); }
+      else if (h === 'kiem-tra' && byId.kt) { e.preventDefault(); go(byId.kt, 0); }
+      else if (h === 'nha') { e.preventDefault(); home(); }
+    });
+    D.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') { B.classList.remove('mo-ben'); return; }
+      if (mode !== 'the' || !cur.st || e.altKey || e.ctrlKey || e.metaKey) return;
+      var t = e.target, tag = t && t.tagName;
+      if (tag === 'INPUT' || tag === 'SELECT' || tag === 'TEXTAREA') return;
+      if (e.key === 'ArrowRight') { e.preventDefault(); next(); }
+      else if (e.key === 'ArrowLeft') { e.preventDefault(); prev(); }
+    });
+    window.addEventListener('hashchange', route);
+    if ('IntersectionObserver' in window) {
+      var io = new IntersectionObserver(function (es) {
+        if (mode !== 'cuon') return;
+        es.forEach(function (e) { if (e.isIntersecting) { var s = stations.filter(function (x) { return x.sec === e.target; })[0]; if (s) elTen.textContent = (s.kt ? '' : 'Chặng ' + s.n + ': ') + s.title; } });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      stations.forEach(function (s) { io.observe(s.sec); });
+    }
+  }
+
+  /* ---------- Khởi động ---------- */
+  try {
+    initGiong();
+    initTQ();
+    $$('.may[data-gens]').forEach(runGens);
+    xepBang();
+    buildModel();
+    stations.forEach(function (st) { if (!st.kt) renderStation(st); });
+    var kt = $('#bai-kt'); if (kt) runExam(kt);
+    wire(); clock(); coChu();
+    B.classList.add(mode === 'the' ? 'che-the' : 'che-cuon', 'o-nha');
+    if (mode === 'cuon') { B.classList.remove('che-the'); stations.forEach(function (s) { if (!s.kt) renderTK(s, true); }); }
+    nhanCheDo();
+    paint();
+    route();
+  } catch (err) {
+    B.classList.remove('che-the', 'o-nha', 'o-the');
+    if (window.console) console.error(err);
+  }
+  window.__lop6 = { tests: tests, stations: stations, go: go, home: home, next: next, prev: prev, setMode: function (m) { setMode(m); }, store: function () { return store; }, cur: cur };
+})();
+
+</script>
+</body>
+</html>

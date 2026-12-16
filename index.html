@@ -3,417 +3,74 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Học Tập Cùng Con — Ôn Tập Lớp 6 Trong 60 Phút (Toán, Văn, Anh, KHTN)</title>
-<meta name="description" content="Cổng ôn tập miễn phí dành cho học sinh Lớp 6 (GDPT 2018) và phụ huynh đồng hành: Toán 6, Ngữ văn 6, Tiếng Anh 6, Khoa học tự nhiên 6. Mỗi môn 60 phút, chấm điểm ngay, lưu tiến độ trên máy.">
+<title>Lớp 6 học kì 1: mỗi môn 60 phút — Học Tập Cùng Con</title>
+<meta name="description" content="Ôn tập Lớp 6 học kì 1 (Toán, Tiếng Anh, Ngữ văn, Lịch sử và Địa lí) theo sách Kết nối tri thức với cuộc sống: mỗi môn 60 phút với đồ dùng trực quan, bài tập máy chấm ngay và bài kiểm tra thang 10.">
 <meta name="robots" content="index, follow, max-image-preview:large">
 <meta name="theme-color" content="#2C2A72">
 <link rel="canonical" href="https://hoctapcungcon.github.io/">
-<link rel="icon" type="image/svg+xml" href="./favicon.svg">
-<meta property="og:type" content="website">
-<meta property="og:locale" content="vi_VN">
-<meta property="og:site_name" content="Học Tập Cùng Con">
-<meta property="og:title" content="Học Tập Cùng Con — Ôn Tập Lớp 6 Trong 60 Phút">
-<meta property="og:description" content="Toán 6, Ngữ văn 6, Tiếng Anh 6, Khoa học tự nhiên 6: kiến thức bảng xanh, bài tập chấm ngay, máy ra đề vô hạn và góc đồng hành dành cho bố mẹ.">
-<meta property="og:url" content="https://hoctapcungcon.github.io/">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Học Tập Cùng Con",
-  "url": "https://hoctapcungcon.github.io/",
-  "inLanguage": "vi",
-  "description": "Cổng ôn tập tương tác 60 phút mỗi môn dành cho học sinh THCS (trọng tâm Lớp 6) và phụ huynh đồng hành tại nhà."
-}
-</script>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
-<link rel="stylesheet" href="./assets/lop6.css">
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;600;700&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
+<style>
+:root{--muc:#2C2A72;--chu:#22223A;--mo:#55577A;--ke:#D9DEF2;--le:#F2A3B3;--dung:#157F4B;color-scheme:light;
+--tay:"Patrick Hand","Mali","Comic Sans MS","Trebuchet MS",sans-serif;--than:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;color:var(--chu);font:400 17px/1.6 var(--than);background-color:#fff;background-image:linear-gradient(#E6EAF7 1px,transparent 1px),linear-gradient(90deg,#E6EAF7 1px,transparent 1px);background-size:26px 26px;min-height:100vh}
+main{max-width:860px;margin-inline:auto;padding:36px 18px 48px 24px;border-left:2px solid var(--le);display:grid;gap:22px}
+h1{margin:0;font:400 clamp(2.2rem,7vw,3.4rem)/1.1 var(--tay);color:var(--muc);text-wrap:balance}
+p{margin:0;max-width:62ch}
+.mon{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:14px}
+.mon a{display:grid;gap:6px;align-content:start;background:#fff;border:2px solid var(--ke);border-left:10px solid var(--c);border-radius:12px;padding:16px 18px;color:var(--chu);text-decoration:none}
+.mon a:hover,.mon a:focus-visible{border-color:var(--c);outline:none}
+.mon b{font:400 1.8rem/1.1 var(--tay);color:var(--muc)}
+.mon span{font-size:.93rem;color:var(--mo);line-height:1.45}
+.mon .tiendo{display:inline-block;margin-top:4px;font-size:.82rem;font-weight:700;color:var(--dung)}
+.ghi{background:#fff;border:1.5px solid var(--ke);border-radius:12px;padding:16px 20px}
+.ghi h2{margin:0 0 6px;font:700 1.1rem/1.3 var(--than);color:var(--muc)}
+.ghi ul{margin:0;padding-left:1.2em;display:grid;gap:6px}
+</style>
 </head>
 <body>
-<div class="thanh-tren"><div class="khung">
-  <a class="ten-trang" href="./">📓 Học Tập Cùng Con</a>
-  <nav class="links" aria-label="Điều hướng chính">
-    <a href="#mon-hoc">4 Môn Lớp 6</a>
-    <a href="#dong-hanh">Góc Bố Mẹ</a>
-    <a href="#lich-tuan">Lịch 7 ngày</a>
-    <a href="#lo-trinh">Lộ trình THCS</a>
-  </nav>
-</div></div>
-
-<header class="mo-dau"><div class="khung">
-  <div>
-    <p class="lop">Dành cho học sinh THCS • Trọng tâm Lớp 6 (Chương trình GDPT 2018)</p>
-    <h1>Học Tập Cùng Con: chắc gốc Lớp 6 mỗi ngày 60 phút</h1>
-    <p class="gt">Mỗi môn cô đọng thành 6 chặng cốt lõi theo đúng mạch sách mới: bảng xanh công thức, ví dụ từng bước, lỗi hay sai, máy ra đề tự luyện và bài kiểm tra thang 10. Không cần tài khoản, tiến độ lưu riêng trên máy của gia đình.</p>
-  </div>
-  <div class="so-diem">
-    <div class="diem-do" id="diem-tb">?<small>TB 4 môn</small></div>
-    <span id="tom-tat-diem">Chưa có điểm kiểm tra. Hãy chọn 1 môn bên dưới!</span>
-  </div>
-  <ol class="cach-hoc">
-    <li><b>Chọn môn cần ôn hôm nay</b>Mỗi môn chia sẵn 6 chặng rõ thời lượng, học không bị ngợp.</li>
-    <li><b>Con tự làm, máy chấm ngay</b>Làm sai có giải thích tiếng Việt dễ hiểu, bấm làm lại thoải mái.</li>
-    <li><b>Bố mẹ hỏi nhanh 3 phút</b>Dùng bộ câu hỏi gợi mở bên dưới để kiểm tra con hiểu bản chất.</li>
-  </ol>
-</div></header>
-
 <main>
-<section class="muc-trang" id="mon-hoc"><div class="khung">
-  <div class="tieu-de-muc">
-    <h2>Kho ôn tập Lớp 6 — Học kì 1 (4 môn trọng tâm)</h2>
-    <p>Tiến độ tự động đồng bộ từ trình duyệt của bạn</p>
+  <div>
+    <p style="font-weight:600;color:var(--mo)">Học Tập Cùng Con • Sách Kết nối tri thức với cuộc sống, tập 1</p>
+    <h1>Lớp 6 học kì 1: mỗi môn 60 phút</h1>
   </div>
-
-  <div class="tong-quan-con" aria-live="polite">
-    <div class="chi-so"><b id="tong-chang">0 / 24</b><span>Chặng đã hoàn thành</span></div>
-    <div class="chi-so"><b id="tong-kt">0 / 4</b><span>Bài kiểm tra đã nộp</span></div>
-    <div class="chi-so"><b id="tong-ngay">0 / 7</b><span>Ngày theo lịch tuần</span></div>
-    <div class="chi-so"><button type="button" class="nut phu" id="nut-xoa-tien-do">Đặt lại tiến độ</button></div>
+  <p>Chọn một môn để bắt đầu. Mỗi môn chia thành các chặng, mỗi chặng gồm nhiều thẻ ngắn: xem một thẻ, tự tay thử với đồ dùng trực quan, làm ngay một câu có máy chấm. Sai lần đầu thì có gợi ý và được làm lại. Cuối giờ có bài kiểm tra chấm thang 10.</p>
+  <div class="mon">
+    <a href="Toan6_HK1.html" data-key="lop6hk1-toan6-v1" data-total="5" style="--c:#1B5FD0"><b>Toán</b><span>5 chặng: số tự nhiên, lũy thừa, chia hết, số nguyên, hình học. Có chú ếch trên trục số, sàng số nguyên tố, kéo đổi kích thước hình, máy ra đề luyện không giới hạn.</span><span class="tiendo"></span></a>
+    <a href="TiengAnh6_HK1.html" data-key="lop6hk1-anh6-v1" data-total="6" style="--c:#C2410C"><b>Tiếng Anh</b><span>6 chặng: Unit 1 đến Unit 6. Thẻ lật từ vựng, nghe và chọn hình, máy chia động từ, trò chơi giới từ, có nút nghe.</span><span class="tiendo"></span></a>
+    <a href="NguVan6_HK1.html" data-key="lop6hk1-van6-v1" data-total="6" style="--c:#A5306A"><b>Ngữ văn</b><span>6 chặng: 5 bài học, 15 văn bản, tiếng Việt, cách viết bài văn. Có máy soi thơ lục bát, kéo dài câu, trò chơi biện pháp tu từ.</span><span class="tiendo"></span></a>
+    <a href="LichSu_DiaLi6_HK1.html" data-key="lop6hk1-sudia6-v1" data-total="7" style="--c:#0F766E"><b>Lịch sử và Địa lí</b><span>7 chặng: 4 chặng Lịch sử, 3 chặng Địa lí. Có máy tính thế kỉ, tìm điểm theo toạ độ, đổi tỉ lệ bản đồ, mô hình bốn mùa.</span><span class="tiendo"></span></a>
   </div>
-
-  <div class="mon-luoi">
-    <article class="mon-the" data-sub="toan6" style="--mon-mau:#1B5FD0;--mon-nen:#E6EEFC">
-      <div>
-        <div class="mon-dau">
-          <div class="mon-icon" aria-hidden="true">📐</div>
-          <div class="mon-ten">
-            <h3>Toán 6 (Học kì 1)</h3>
-            <small>6 chặng • 20 câu kiểm tra • 5 máy ra đề</small>
-          </div>
-          <div class="diem-nho" data-score>—</div>
-        </div>
-        <p class="mon-tom-tat" style="margin-top:10px">Tập hợp &amp; Lũy thừa, Chia hết &amp; Số nguyên tố, ƯCLN–BCNN, Số nguyên ℤ, Hình học trực quan và Tính đối xứng. Có máy sinh bài tập vô hạn giải từng bước.</p>
-        <div class="mon-tag-hang" style="margin-top:10px">
-          <span class="tag">Số học ℤ</span><span class="tag">ƯCLN–BCNN</span><span class="tag">Chu vi &amp; Diện tích</span><span class="tag">Đối xứng</span>
-        </div>
-      </div>
-      <div style="display:grid;gap:8px;margin-top:8px">
-        <div class="thanh-tien-do"><i data-bar></i></div>
-        <div class="mon-chan">
-          <span class="mon-tien-do" data-status>Chưa làm chặng nào (0/6)</span>
-          <a class="nut" href="./toan-6/" style="background:#1B5FD0;border-color:#1B5FD0">Vào học Toán 6 →</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="mon-the" data-sub="van6" style="--mon-mau:#9D174D;--mon-nen:#FCE7F3">
-      <div>
-        <div class="mon-dau">
-          <div class="mon-icon" aria-hidden="true">✍️</div>
-          <div class="mon-ten">
-            <h3>Ngữ văn 6 (Học kì 1)</h3>
-            <small>6 chặng • 20 câu kiểm tra • 2 máy luyện nhanh</small>
-          </div>
-          <div class="diem-nho" data-score>—</div>
-        </div>
-        <p class="mon-tom-tat" style="margin-top:10px">Truyền thuyết &amp; Cổ tích, Thơ lục bát, Kí (Hồi kí &amp; Du kí), Từ ghép–Từ láy, Thành ngữ, Biện pháp tu từ (Ẩn dụ vs Hoán dụ) và Dàn ý viết văn kể trải nghiệm.</p>
-        <div class="mon-tag-hang" style="margin-top:10px">
-          <span class="tag">Đọc hiểu</span><span class="tag">Thơ lục bát</span><span class="tag">Từ láy/ghép</span><span class="tag">Ẩn dụ–Hoán dụ</span>
-        </div>
-      </div>
-      <div style="display:grid;gap:8px;margin-top:8px">
-        <div class="thanh-tien-do"><i data-bar></i></div>
-        <div class="mon-chan">
-          <span class="mon-tien-do" data-status>Chưa làm chặng nào (0/6)</span>
-          <a class="nut" href="./ngu-van-6/" style="background:#9D174D;border-color:#9D174D">Vào học Ngữ văn 6 →</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="mon-the" data-sub="anh6" style="--mon-mau:#C2410C;--mon-nen:#FDEBDD">
-      <div>
-        <div class="mon-dau">
-          <div class="mon-icon" aria-hidden="true">🗣️</div>
-          <div class="mon-ten">
-            <h3>Tiếng Anh 6 (Global Success)</h3>
-            <small>6 Unit • Phát âm trực tiếp • 20 câu kiểm tra</small>
-          </div>
-          <div class="diem-nho" data-score>—</div>
-        </div>
-        <p class="mon-tom-tat" style="margin-top:10px">Trọn bộ Unit 1–6 (Global Success tập 1): thẻ từ vựng có hình &amp; loa phát âm tiếng Anh, ngữ pháp viết thành công thức, cặp âm hay nhầm và bài tập sắp xếp câu.</p>
-        <div class="mon-tag-hang" style="margin-top:10px">
-          <span class="tag">Unit 1–6</span><span class="tag">Nghe phát âm</span><span class="tag">Hiện tại đơn/tiếp diễn</span><span class="tag">So sánh hơn</span>
-        </div>
-      </div>
-      <div style="display:grid;gap:8px;margin-top:8px">
-        <div class="thanh-tien-do"><i data-bar></i></div>
-        <div class="mon-chan">
-          <span class="mon-tien-do" data-status>Chưa làm chặng nào (0/6)</span>
-          <a class="nut" href="./tieng-anh-6/" style="background:#C2410C;border-color:#C2410C">Vào học Tiếng Anh 6 →</a>
-        </div>
-      </div>
-    </article>
-
-    <article class="mon-the" data-sub="khtn6" style="--mon-mau:#157F4B;--mon-nen:#E1F5E9">
-      <div>
-        <div class="mon-dau">
-          <div class="mon-icon" aria-hidden="true">🔬</div>
-          <div class="mon-ten">
-            <h3>Khoa học tự nhiên 6 (HK1)</h3>
-            <small>6 chặng • 20 câu kiểm tra • Máy đổi đơn vị</small>
-          </div>
-          <div class="diem-nho" data-score>—</div>
-        </div>
-        <p class="mon-tom-tat" style="margin-top:10px">Kính hiển vi, Phép đo (GHĐ–ĐCNN), Các thể của chất &amp; Chuyển thể, Oxygen &amp; Không khí, Tách chất (Lọc–Cô cạn–Chiết) và Tế bào thực vật/động vật.</p>
-        <div class="mon-tag-hang" style="margin-top:10px">
-          <span class="tag">Đo SI &amp; GHĐ</span><span class="tag">Chuyển thể</span><span class="tag">Tách chất</span><span class="tag">Tế bào</span>
-        </div>
-      </div>
-      <div style="display:grid;gap:8px;margin-top:8px">
-        <div class="thanh-tien-do"><i data-bar></i></div>
-        <div class="mon-chan">
-          <span class="mon-tien-do" data-status>Chưa làm chặng nào (0/6)</span>
-          <a class="nut" href="./khtn-6/" style="background:#157F4B;border-color:#157F4B">Vào học KHTN 6 →</a>
-        </div>
-      </div>
-    </article>
+  <div class="ghi">
+    <h2>Dành cho thầy cô và phụ huynh</h2>
+    <ul>
+      <li>Mở trực tiếp trên trình duyệt Chrome, Edge hoặc Safari, trên máy tính hay điện thoại đều được. Có thể học cùng con ở nhà hoặc chiếu lên lớp.</li>
+      <li>Dùng được trên điện thoại, máy tính bảng và máy tính. Trên điện thoại, bấm nút ba gạch ở góc trên để mở danh sách chặng và chuyển môn. Trên máy tính có thể dùng phím mũi tên trái, phải để chuyển thẻ.</li>
+      <li>Đồng hồ 60 phút nằm ở thanh trên cùng (điện thoại) hoặc cột bên trái (máy tính). Bấm vào để chạy hoặc tạm dừng. Cạnh đó có nút đổi cỡ chữ và nút “Xem cả trang” cho ai thích cuộn một mạch.</li>
+      <li>Điểm và tiến độ lưu ngay trên trình duyệt của máy đang dùng. Mỗi học sinh nên học trên một máy hoặc một trình duyệt riêng.</li>
+      <li>Nút nghe ở môn Tiếng Anh dùng giọng đọc có sẵn của máy, nên giọng có thể khác nhau giữa các máy.</li>
+      <li>Trang này tóm tắt và luyện tập. Học sinh vẫn cần sách giáo khoa, nhất là để đọc các văn bản Ngữ văn và luyện nghe, nói tiếng Anh.</li>
+    </ul>
   </div>
-</div></section>
-
-<section class="muc-trang" id="dong-hanh"><div class="khung">
-  <div class="tieu-de-muc">
-    <h2>Góc Bố Mẹ Đồng Hành</h2>
-    <p>Không cần nhớ hết kiến thức cấp 2, chỉ cần hỏi đúng 3 câu cốt lõi</p>
-  </div>
-
-  <div class="khoi">
-    <div class="pomo-hop">
-      <div>
-        <h3>Đồng hồ học tập cùng con (Pomodoro)</h3>
-        <p style="margin-bottom:8px">Bấm chọn phiên học vừa sức rồi cất điện thoại sang một bên trong lúc đồng hồ chạy:</p>
-        <div class="pomo-nut">
-          <button type="button" class="nut" data-pomo="1500">25 phút tập trung</button>
-          <button type="button" class="nut phu" data-pomo="300">5 phút giải lao</button>
-          <button type="button" class="nut phu" data-pomo="3600">60 phút thi thử</button>
-          <button type="button" class="nut phu" id="pomo-toggle">Bắt đầu</button>
-        </div>
-      </div>
-      <div style="text-align:center">
-        <div class="pomo-so" id="pomo-hien">25:00</div>
-        <small id="pomo-trang-thai">Sẵn sàng đồng hành</small>
-      </div>
-    </div>
-
-    <div class="hai-cot">
-      <div class="the">
-        <h3>Hỏi nhanh Toán 6 (3 phút)</h3>
-        <ul>
-          <li><b>Lũy thừa:</b> “2<sup>3</sup> bằng 6 hay bằng 8? Số 2026<sup>0</sup> bằng mấy?” <br><small>Đáp án: 8 (2·2·2) và 1.</small></li>
-          <li><b>Dấu ngoặc số nguyên:</b> “Bỏ ngoặc có dấu trừ đằng trước thì dấu bên trong thế nào?” <br><small>Đáp án: Phải đổi dấu tất cả số hạng bên trong.</small></li>
-          <li><b>Bài toán đố:</b> “Khi nào tìm ƯCLN, khi nào tìm BCNN?” <br><small>Đáp án: Chia đều nhiều phần nhất → ƯCLN; cùng lặp lại sau ít nhất mấy ngày → BCNN.</small></li>
-        </ul>
-      </div>
-      <div class="the">
-        <h3>Hỏi nhanh Ngữ văn 6 (3 phút)</h3>
-        <ul>
-          <li><b>Từ láy vs Từ ghép:</b> “Từ <i>tươi tốt</i>, <i>mặt mũi</i> giống âm đầu vậy là từ láy hay từ ghép?” <br><small>Đáp án: Từ ghép! Vì cả hai tiếng đều có nghĩa rõ.</small></li>
-          <li><b>Ẩn dụ vs Hoán dụ:</b> “Thử đặt chữ nào vào giữa để phân biệt?” <br><small>Đáp án: Nếu nói “giống như” hợp lí → Ẩn dụ; nếu là vật đi kèm/bộ phận → Hoán dụ.</small></li>
-          <li><b>Thơ lục bát:</b> “Tiếng thứ 6 câu 6 vần với tiếng thứ mấy câu 8?” <br><small>Đáp án: Tiếng thứ 6 câu 8.</small></li>
-        </ul>
-      </div>
-      <div class="the">
-        <h3>Hỏi nhanh Tiếng Anh 6 (3 phút)</h3>
-        <ul>
-          <li><b>Hiện tại đơn:</b> “Khi nào dùng <i>don't</i>, khi nào dùng <i>doesn't</i>? Sau <i>doesn't</i> động từ có thêm s không?” <br><small>Đáp án: He/She/It dùng doesn't; động từ giữ nguyên mẫu.</small></li>
-          <li><b>Hiện tại tiếp diễn:</b> “Thấy <i>Look!</i> hoặc <i>now</i> thì chia thì gì?” <br><small>Đáp án: am / is / are + V-ing.</small></li>
-          <li><b>So sánh hơn:</b> “<i>good</i> và <i>bad</i> chuyển sang so sánh hơn thế nào?” <br><small>Đáp án: better và worse (bất quy tắc).</small></li>
-        </ul>
-      </div>
-      <div class="the">
-        <h3>Hỏi nhanh KHTN 6 (3 phút)</h3>
-        <ul>
-          <li><b>Dụng cụ đo:</b> “GHĐ và ĐCNN khác nhau thế nào? Đặt mắt nhìn vạch chia sao cho đúng?” <br><small>Đáp án: GHĐ là số lớn nhất; ĐCNN là khoảng giữa 2 vạch liên tiếp; nhìn vuông góc.</small></li>
-          <li><b>Tách chất:</b> “Tách cát, muối và dầu ăn khỏi nước lần lượt dùng cách gì?” <br><small>Đáp án: Lọc (cát), Cô cạn (muối), Chiết (dầu ăn).</small></li>
-          <li><b>Tế bào:</b> “Tế bào thực vật có hai thứ gì mà tế bào động vật không có?” <br><small>Đáp án: Thành tế bào và Lục lạp.</small></li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</div></section>
-
-<section class="muc-trang" id="lich-tuan"><div class="khung">
-  <div class="tieu-de-muc">
-    <h2>Kế hoạch 7 ngày ôn thi Học kì 1 cùng con</h2>
-    <p>Tick vào từng ngày khi hai bố mẹ – con hoàn thành (tự động lưu)</p>
-  </div>
-  <div class="lich-luoi" id="lich-7ngay">
-    <label class="ngay-o"><input type="checkbox" data-day="d1"><div><b>Ngày 1 • Thứ Hai</b><span>Toán 6: Chặng 1–3 (Số tự nhiên, Lũy thừa, ƯCLN–BCNN)</span></div></label>
-    <label class="ngay-o"><input type="checkbox" data-day="d2"><div><b>Ngày 2 • Thứ Ba</b><span>Tiếng Anh 6: Unit 1–3 + Nghe phát âm thẻ từ</span></div></label>
-    <label class="ngay-o"><input type="checkbox" data-day="d3"><div><b>Ngày 3 • Thứ Tư</b><span>Ngữ văn 6: Chặng 1–3 (Truyền thuyết, Lục bát, Kí)</span></div></label>
-    <label class="ngay-o"><input type="checkbox" data-day="d4"><div><b>Ngày 4 • Thứ Năm</b><span>KHTN 6: Chặng 1–3 (Phép đo, Đổi đơn vị, Chuyển thể)</span></div></label>
-    <label class="ngay-o"><input type="checkbox" data-day="d5"><div><b>Ngày 5 • Thứ Sáu</b><span>Toán 6: Chặng 4–6 (Số nguyên ℤ, Hình phẳng, Đối xứng)</span></div></label>
-    <label class="ngay-o"><input type="checkbox" data-day="d6"><div><b>Ngày 6 • Thứ Bảy</b><span>Văn 6 + Anh 6 + KHTN 6: Hoàn thành các chặng 4–6</span></div></label>
-    <label class="ngay-o"><input type="checkbox" data-day="d7"><div><b>Ngày 7 • Chủ Nhật</b><span>Làm 4 bài kiểm tra cuối giờ &amp; ôn lại các câu sai</span></div></label>
-  </div>
-</div></section>
-
-<section class="muc-trang" id="lo-trinh"><div class="khung">
-  <div class="tieu-de-muc">
-    <h2>Lộ trình phát triển cấp THCS</h2>
-    <p>Xây dựng từng bước chắc chắn từ Lớp 6 đến Lớp 9</p>
-  </div>
-  <div class="lo-trinh-luoi">
-    <div class="cap-the dang-mo">
-      <span class="cap-trang-thai">Đang mở đầy đủ HK1</span>
-      <h3>Lớp 6 — Khởi đầu THCS</h3>
-      <p>Đã có 4 môn trọng tâm HK1 (Toán, Ngữ văn, Tiếng Anh, KHTN). Sắp mở tiếp: Lịch sử &amp; Địa lí 6, Tin học 6 và bộ ôn HK2.</p>
-    </div>
-    <div class="cap-the">
-      <span class="cap-trang-thai">Dự kiến giai đoạn 2</span>
-      <h3>Lớp 7 — Tăng tốc</h3>
-      <p>Số hữu tỉ, Tỉ lệ thức, Hình học tam giác bằng nhau, Tiếng Anh 7 Global Success, Văn nghị luận.</p>
-    </div>
-    <div class="cap-the">
-      <span class="cap-trang-thai">Dự kiến giai đoạn 3</span>
-      <h3>Lớp 8 — Chuyển tiếp</h3>
-      <p>Hằng đẳng thức đáng nhớ, Phân thức đại số, Định lí Thalès, Phản ứng hóa học &amp; Áp suất.</p>
-    </div>
-    <div class="cap-the">
-      <span class="cap-trang-thai">Dự kiến giai đoạn 4</span>
-      <h3>Lớp 9 — Chinh phục vào 10</h3>
-      <p>Hệ phương trình, Phương trình bậc hai, Đường tròn, Tổng ôn đề thi tuyển sinh vào lớp 10.</p>
-    </div>
-  </div>
-</div></section>
 </main>
-
-<footer class="chan"><div class="khung">
-  <h2>Về Học Tập Cùng Con (hoctapcungcon.github.io)</h2>
-  <p>Dự án học liệu mở hoàn toàn miễn phí, không quảng cáo, không theo dõi người dùng. Mọi dữ liệu điểm số và lịch học chỉ lưu cục bộ trong trình duyệt (<code>localStorage</code>) trên thiết bị của gia đình bạn.</p>
-  <p>Mã nguồn công khai tại <a href="https://github.com/hoctapcungcon/hoctapcungcon.github.io">github.com/hoctapcungcon/hoctapcungcon.github.io</a>.</p>
-</div></footer>
-
 <script>
 (function () {
-  'use strict';
-  var subs = ['toan6', 'van6', 'anh6', 'khtn6'];
   function fmt10(x) { return (Math.round(x * 10) / 10).toString().replace('.', ','); }
-
-  function readSub(id) {
-    try { return JSON.parse(localStorage.getItem('lop6hk1-' + id + '-v1') || '{}') || {}; } catch (e) { return {}; }
-  }
-
-  function renderProgress() {
-    var totalDone = 0, totalKT = 0, sumBest = 0;
-    subs.forEach(function (id) {
-      var card = document.querySelector('.mon-the[data-sub="' + id + '"]');
-      if (!card) return;
-      var st = readSub(id);
-      var ch = st.c || {};
-      var doneCount = Object.keys(ch).length;
-      if (doneCount > 6) doneCount = 6;
-      totalDone += doneCount;
-
-      var bar = card.querySelector('[data-bar]');
-      var statusEl = card.querySelector('[data-status]');
-      var scoreEl = card.querySelector('[data-score]');
-      if (bar) bar.style.width = Math.round((doneCount / 6) * 100) + '%';
-      if (statusEl) {
-        statusEl.textContent = doneCount === 6
-          ? 'Đã hoàn thành 6/6 chặng!'
-          : (doneCount > 0 ? 'Đang học dở (' + doneCount + '/6 chặng)' : 'Chưa làm chặng nào (0/6)');
-      }
-      if (st.kt && typeof st.kt.best === 'number') {
-        totalKT++;
-        sumBest += st.kt.best;
-        if (scoreEl) scoreEl.innerHTML = fmt10(st.kt.best) + '<small style="display:block;font:600 .65rem/1 var(--than)">điểm</small>';
-      } else if (scoreEl) {
-        scoreEl.textContent = '—';
-      }
-    });
-
-    var tc = document.getElementById('tong-chang');
-    var tk = document.getElementById('tong-kt');
-    var tb = document.getElementById('diem-tb');
-    var tt = document.getElementById('tom-tat-diem');
-    if (tc) tc.textContent = totalDone + ' / 24';
-    if (tk) tk.textContent = totalKT + ' / 4';
-    if (tb) tb.innerHTML = totalKT ? fmt10(sumBest / totalKT) + '<small>TB ' + totalKT + ' môn</small>' : '?<small>TB 4 môn</small>';
-    if (tt) {
-      tt.textContent = totalKT
-        ? 'Đã hoàn thành ' + totalDone + '/24 chặng và kiểm tra ' + totalKT + '/4 môn.'
-        : (totalDone > 0 ? 'Con đã học được ' + totalDone + '/24 chặng. Tiếp tục nhé!' : 'Chưa có điểm kiểm tra. Hãy chọn 1 môn bên dưới!');
-    }
-  }
-
-  /* Lịch 7 ngày */
-  var LICH_KEY = 'hoctapcungcon-lich7-v1';
-  var lichState = {};
-  try { lichState = JSON.parse(localStorage.getItem(LICH_KEY) || '{}') || {}; } catch (e) { lichState = {}; }
-  function renderLich() {
-    var done = 0;
-    document.querySelectorAll('#lich-7ngay input[data-day]').forEach(function (cb) {
-      var d = cb.getAttribute('data-day');
-      cb.checked = !!lichState[d];
-      cb.closest('.ngay-o').classList.toggle('xong', cb.checked);
-      if (cb.checked) done++;
-    });
-    var tn = document.getElementById('tong-ngay');
-    if (tn) tn.textContent = done + ' / 7';
-  }
-  document.querySelectorAll('#lich-7ngay input[data-day]').forEach(function (cb) {
-    cb.addEventListener('change', function () {
-      lichState[cb.getAttribute('data-day')] = cb.checked;
-      try { localStorage.setItem(LICH_KEY, JSON.stringify(lichState)); } catch (e) {}
-      renderLich();
-    });
+  document.querySelectorAll('.mon a[data-key]').forEach(function (a) {
+    try {
+      var st = JSON.parse(localStorage.getItem(a.getAttribute('data-key')) || '{}') || {};
+      var done = Object.keys(st.c || {}).length;
+      var total = a.getAttribute('data-total');
+      var parts = [];
+      if (done > 0) parts.push('Đã xong ' + done + '/' + total + ' chặng');
+      if (st.kt && typeof st.kt.best === 'number') parts.push('Điểm KT: ' + fmt10(st.kt.best));
+      var el = a.querySelector('.tiendo');
+      if (el && parts.length) el.textContent = parts.join(' • ');
+    } catch (e) {}
   });
-
-  var resetBtn = document.getElementById('nut-xoa-tien-do');
-  if (resetBtn) {
-    resetBtn.addEventListener('click', function () {
-      if (!window.confirm('Xóa toàn bộ điểm và tiến độ 4 môn + lịch 7 ngày trên máy này?')) return;
-      subs.forEach(function (id) { try { localStorage.removeItem('lop6hk1-' + id + '-v1'); } catch (e) {} });
-      lichState = {};
-      try { localStorage.removeItem(LICH_KEY); } catch (e) {}
-      renderProgress();
-      renderLich();
-    });
-  }
-
-  /* Đồng hồ Pomodoro */
-  var pomoSec = 1500, pomoEnd = 0, pomoTimer = null;
-  var pomoHien = document.getElementById('pomo-hien');
-  var pomoSt = document.getElementById('pomo-trang-thai');
-  var pomoToggle = document.getElementById('pomo-toggle');
-  function showPomo() {
-    var m = Math.floor(pomoSec / 60), s = pomoSec % 60;
-    if (pomoHien) pomoHien.textContent = (m < 10 ? '0' : '') + m + ':' + (s < 10 ? '0' : '') + s;
-  }
-  function stopPomo(msg) {
-    if (pomoTimer) { clearInterval(pomoTimer); pomoTimer = null; }
-    if (pomoToggle) pomoToggle.textContent = 'Bắt đầu';
-    if (pomoSt && msg) pomoSt.textContent = msg;
-  }
-  document.querySelectorAll('[data-pomo]').forEach(function (b) {
-    b.addEventListener('click', function () {
-      pomoSec = parseInt(b.getAttribute('data-pomo'), 10) || 1500;
-      stopPomo('Đã đặt ' + Math.round(pomoSec / 60) + ' phút — bấm Bắt đầu');
-      showPomo();
-    });
-  });
-  if (pomoToggle) {
-    pomoToggle.addEventListener('click', function () {
-      if (pomoTimer) {
-        stopPomo('Đang tạm dừng');
-      } else {
-        if (pomoSec <= 0) pomoSec = 1500;
-        pomoEnd = Date.now() + pomoSec * 1000;
-        pomoToggle.textContent = 'Tạm dừng';
-        if (pomoSt) pomoSt.textContent = 'Đang chạy — giữ tập trung!';
-        pomoTimer = setInterval(function () {
-          pomoSec = Math.max(0, Math.round((pomoEnd - Date.now()) / 1000));
-          showPomo();
-          if (pomoSec === 0) stopPomo('Hết giờ! Nghỉ giải lao nhẹ nhé.');
-        }, 500);
-      }
-    });
-  }
-
-  renderProgress();
-  renderLich();
-  showPomo();
 })();
 </script>
 </body>

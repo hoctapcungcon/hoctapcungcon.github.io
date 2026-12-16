@@ -1,12 +1,9 @@
 # Học Tập Cùng Con (`hoctapcungcon.github.io`)
 
-Cổng ôn tập tương tác miễn phí dành cho học sinh THCS (trọng tâm **Lớp 6 — GDPT 2018**) và phụ huynh đồng hành tại nhà.
+Bộ ôn tập tương tác **Lớp 6 học kì 1: mỗi môn 60 phút** (theo sách *Kết nối tri thức với cuộc sống*, tập 1):
 
-## Cấu trúc trang web
-
-- `/` (`index.html`): Trang chủ cổng học tập cùng con — Bảng theo dõi tiến độ 4 môn (`localStorage`), đồng hồ Pomodoro, kế hoạch ôn 7 ngày và bộ câu hỏi 3 phút cho bố mẹ.
-- `/toan-6/`: Toán 6 Học kì 1 trong 60 phút (6 chặng + 5 máy sinh đề vô hạn + kiểm tra 20 câu).
-- `/ngu-van-6/`: Ngữ văn 6 Học kì 1 trong 60 phút (6 chặng + 2 máy luyện nhanh cấu tạo từ & biện pháp tu từ + kiểm tra 20 câu).
-- `/tieng-anh-6/`: Tiếng Anh 6 Học kì 1 trong 60 phút (Global Success tập 1, 6 Unit + phát âm trình duyệt + kiểm tra 20 câu).
-- `/khtn-6/`: Khoa học tự nhiên 6 Học kì 1 trong 60 phút (6 chặng + máy đổi đơn vị & tách chất + kiểm tra 20 câu).
-- `/assets/`: `lop6.css` và `lop6.js` dùng chung cho toàn hệ thống.
+- `/` (`index.html`, mở từ `Lop6_HK1_Mo_dau.html`): Trang chọn môn & hướng dẫn cho thầy cô, phụ huynh.
+- `/Toan6_HK1.html`: Toán 6 học kì 1 (5 chặng + đồ dùng trực quan + máy ra đề + kiểm tra cuối giờ).
+- `/TiengAnh6_HK1.html`: Tiếng Anh 6 học kì 1 (6 chặng Unit 1–6 + thẻ lật + nút nghe + kiểm tra cuối giờ).
+- `/NguVan6_HK1.html`: Ngữ văn 6 học kì 1 (6 chặng + máy soi thơ lục bát + trò chơi biện pháp tu từ + kiểm tra cuối giờ).
+- `/LichSu_DiaLi6_HK1.html`: Lịch sử và Địa lí 6 học kì 1 (7 chặng + máy tính thế kỉ + tọa độ + mô hình bốn mùa + kiểm tra cuối giờ).
