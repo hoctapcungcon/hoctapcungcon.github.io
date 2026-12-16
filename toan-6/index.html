@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Toán 6 học kì 1 trong 60 phút — Học Tập Cùng Con</title>
+<meta name="description" content="Ôn tập Toán lớp 6 học kì 1 trong 60 phút: lũy thừa, tính chia hết, ƯCLN và BCNN, số nguyên, hình học trực quan, tính đối xứng. Có máy ra đề tự động giải từng bước và bài kiểm tra chấm điểm 10.">
+<link rel="canonical" href="https://hoctapcungcon.github.io/toan-6/">
+<link rel="icon" type="image/svg+xml" href="../favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700&amp;family=Patrick+Hand&amp;display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/lop6.css">
+<style>
+:root{--accent:#1B5FD0;--accent-nen:#E6EEFC}
+.hinh-nho{max-width:250px;margin-top:4px}
+</style>
+</head>
+<body>
+<div class="thanh-tren"><div class="khung">
+  <a class="ten-trang" href="../">← Học Tập Cùng Con • Lớp 6</a>
+  <nav class="links" aria-label="Chuyển môn học">
+    <a href="./" aria-current="page">Toán 6</a>
+    <a href="../ngu-van-6/">Ngữ văn 6</a>
+    <a href="../tieng-anh-6/">Tiếng Anh 6</a>
+    <a href="../khtn-6/">KHTN 6</a>
+  </nav>
+</div></div>
+
+<header class="mo-dau"><div class="khung">
+  <div>
+    <p class="lop">Lớp 6, học kì 1. Chương trình GDPT 2018 (Kết nối tri thức / Chân trời sáng tạo / Cánh diều)</p>
+    <h1>Toán 6: ôn trọn học kì 1 trong 60 phút</h1>
+    <p class="gt">Sáu chặng từ Số tự nhiên, ƯCLN–BCNN, Số nguyên đến Hình học trực quan và Tính đối xứng. Có ví dụ từng bước, lỗi hay mắc, máy ra đề vô hạn và bài kiểm tra 20 câu.</p>
+  </div>
+  <div class="so-diem"><div class="diem-do" id="diem-kt">?<small>điểm</small></div><span id="tien-do">Làm bài kiểm tra cuối để có điểm.</span></div>
+  <ol class="cach-hoc">
+    <li><b>Nhớ công thức bảng xanh</b>Đọc kĩ dấu ngoặc, số mũ, dấu âm.</li>
+    <li><b>Luyện máy ra đề</b>Bấm “Câu khác” để làm nhiều đề số mới.</li>
+    <li><b>Kiểm tra 20 câu</b>Máy tự chỉ ra chặng nào con hay sai để ôn lại.</li>
+  </ol>
+</div></header>
+
+<nav class="gio" aria-label="Lộ trình 60 phút"><div class="khung">
+  <a href="#chang-1" data-id="c1" style="--p:8" title="Chặng 1: Tập hợp, Lũy thừa & Thứ tự phép tính"><b>1</b><span class="ten">Lũy thừa</span><span class="phu">8<span class="dai"> phút</span><span class="ngan">′</span></span></a>
+  <a href="#chang-2" data-id="c2" style="--p:8" title="Chặng 2: Tính chia hết & Số nguyên tố"><b>2</b><span class="ten">Chia hết</span><span class="phu">8<span class="dai"> phút</span><span class="ngan">′</span></span></a>
+  <a href="#chang-3" data-id="c3" style="--p:8" title="Chặng 3: ƯCLN & BCNN"><b>3</b><span class="ten">ƯCLN–BCNN</span><span class="phu">8<span class="dai"> phút</span><span class="ngan">′</span></span></a>
+  <a href="#chang-4" data-id="c4" style="--p:10" title="Chặng 4: Tập hợp số nguyên"><b>4</b><span class="ten">Số nguyên</span><span class="phu">10<span class="dai"> phút</span><span class="ngan">′</span></span></a>
+  <a href="#chang-5" data-id="c5" style="--p:8" title="Chặng 5: Hình học trực quan"><b>5</b><span class="ten">Hình phẳng</span><span class="phu">8<span class="dai"> phút</span><span class="ngan">′</span></span></a>
+  <a href="#chang-6" data-id="c6" style="--p:6" title="Chặng 6: Tính đối xứng"><b>6</b><span class="ten">Đối xứng</span><span class="phu">6<span class="dai"> phút</span><span class="ngan">′</span></span></a>
+  <a href="#kiem-tra" data-id="kt" style="--p:12" title="Bài kiểm tra cuối giờ"><b>KT</b><span class="ten">Kiểm tra</span><span class="phu">12<span class="dai"> phút</span><span class="ngan">′</span></span></a>
+  <button type="button" class="dong-ho" id="dong-ho" aria-label="Đồng hồ 60 phút. Bấm để bắt đầu.">60:00</button>
+</div></nav>
+
+<main>
+<section class="chang" id="chang-1"><div class="khung">
+  <div class="chang-dau"><span class="chang-so" aria-hidden="true">1</span><h2><span class="an">Chặng 1: </span>Tập hợp, Lũy thừa &amp; Thứ tự phép tính</h2>
+  <p class="chang-phu"><b>8 phút</b>. Nền tảng tính toán chính xác của Số học lớp 6.</p></div>
+  <div class="khoi">
+    <div class="hai-cot">
+      <div class="bang">
+        <h3>Công thức Lũy thừa (a ∈ ℕ*, m, n ∈ ℕ)</h3>
+        <ul>
+          <li><span class="v">a<sup>n</sup></span> = a · a · … · a <small>(n thừa số a)</small></li>
+          <li><span class="v">a<sup>0</sup> = 1</span> &nbsp;|&nbsp; <span class="v">a<sup>1</sup> = a</span></li>
+          <li>Nhân cùng cơ số: <span class="v">a<sup>m</sup> · a<sup>n</sup> = a<sup>m + n</sup></span></li>
+          <li>Chia cùng cơ số: <span class="v">a<sup>m</sup> : a<sup>n</sup> = a<sup>m − n</sup></span> <small>(m ≥ n)</small></li>
+        </ul>
+      </div>
+      <div class="the">
+        <h3>Thứ tự thực hiện phép tính &amp; Tập hợp</h3>
+        <ol class="luong">
+          <li>Trong ngoặc: () → [] → {}</li>
+          <li>Lũy thừa</li>
+          <li>Nhân, chia (trái → phải)</li>
+          <li>Cộng, trừ (trái → phải)</li>
+        </ol>
+        <p><b>Tập hợp:</b> <span class="nhan">∈</span> (thuộc), <span class="nhan">∉</span> (không thuộc). Tập số tự nhiên <b>ℕ = {0; 1; 2; 3; …}</b>, còn <b>ℕ* = {1; 2; 3; …}</b> (bỏ số 0).</p>
+      </div>
+    </div>
+    <div class="hai-cot">
+      <div class="vidu">
+        <h3>Ví dụ mẫu: Tính giá trị biểu thức</h3>
+        <p class="de">Tính: 100 − [60 : (5<sup>2</sup> − 15) + 4] · 3</p>
+        <ol class="buoc">
+          <li>Tính ngoặc tròn trước (lũy thừa trước trừ): 5<sup>2</sup> − 15 = 25 − 15 = <b>10</b>.</li>
+          <li>Tính ngoặc vuông (chia trước cộng): 60 : 10 + 4 = 6 + 4 = <b>10</b>.</li>
+          <li>Ngoài ngoặc (nhân trước trừ): 100 − 10 · 3 = 100 − 30 = <b>70</b>.</li>
+        </ol>
+      </div>
+      <div class="hay-sai">
+        <h3>Lỗi hay sai cần tránh</h3>
+        <p><span class="x">2<sup>3</sup> = 2 · 3 = 6</span> → <span class="d">2<sup>3</sup> = 2 · 2 · 2 = 8</span></p>
+        <p><span class="x">2026<sup>0</sup> = 0</span> → <span class="d">2026<sup>0</sup> = 1</span></p>
+        <p><span class="x">20 − 10 : 2 = 10 : 2 = 5</span> → <span class="d">20 − 5 = 15</span> (chia trước trừ!)</p>
+      </div>
+    </div>
+    <div class="may" data-gens="luythua,timx"></div>
+    <div class="quiz" data-quiz="c1"></div>
+  </div>
+</div></section>
+
+<section class="chang" id="chang-2"><div class="khung">
+  <div class="chang-dau"><span class="chang-so" aria-hidden="true">2</span><h2><span class="an">Chặng 2: </span>Tính chia hết &amp; Số nguyên tố</h2>
+  <p class="chang-phu"><b>8 phút</b>. Dấu hiệu chia hết 2, 3, 5, 9 và phân tích thừa số nguyên tố.</p></div>
+  <div class="khoi">
+    <div class="the">
+      <h3>Bảng nhớ nhanh dấu hiệu chia hết</h3>
+      <div class="cuon"><table class="bs">
+        <thead><tr><th>Chia hết cho</th><th>Cách nhìn nhanh</th><th>Ví dụ đúng</th></tr></thead>
+        <tbody>
+          <tr><td><b>2</b></td><td>Chữ số tận cùng là số chẵn: 0, 2, 4, 6, 8</td><td>14, 230, 1008</td></tr>
+          <tr><td><b>5</b></td><td>Chữ số tận cùng là 0 hoặc 5</td><td>25, 190, 405</td></tr>
+          <tr><td><b>2 và 5</b></td><td>Chữ số tận cùng bắt buộc là <b>0</b></td><td>30, 120, 500</td></tr>
+          <tr><td><b>3</b></td><td>Tổng các chữ số chia hết cho 3</td><td>123 (1+2+3=6 ⋮ 3)</td></tr>
+          <tr><td><b>9</b></td><td>Tổng các chữ số chia hết cho 9 (số ⋮ 9 thì luôn ⋮ 3)</td><td>459 (4+5+9=18 ⋮ 9)</td></tr>
+        </tbody>
+      </table></div>
+    </div>
+    <div class="hai-cot">
+      <div class="bang">
+        <h3>Số nguyên tố &amp; Hợp số</h3>
+        <ul>
+          <li><span class="v">Số nguyên tố</span>: lớn hơn 1, chỉ có đúng <b>2 ước</b> là 1 và chính nó: <span class="v">2, 3, 5, 7, 11, 13, 17, 19, 23…</span></li>
+          <li><span class="v">Hợp số</span>: lớn hơn 1, có <b>từ 3 ước trở lên</b> (4, 6, 8, 9, 10…).</li>
+          <li><span class="v">Chú ý</span>: Số 0 và số 1 không là nguyên tố, cũng không là hợp số!</li>
+        </ul>
+      </div>
+      <div class="vidu">
+        <h3>Ví dụ: Phân tích 60 ra thừa số nguyên tố</h3>
+        <ol class="buoc">
+          <li>Chia liên tiếp cho các số nguyên tố từ nhỏ đến lớn: 60 : <b>2</b> = 30; 30 : <b>2</b> = 15.</li>
+          <li>15 không chia hết cho 2, thử chia <b>3</b>: 15 : 3 = 5.</li>
+          <li>5 chia <b>5</b> = 1. Viết gọn bằng lũy thừa: <b>60 = 2<sup>2</sup> · 3 · 5</b>.</li>
+        </ol>
+      </div>
+    </div>
+    <div class="quiz" data-quiz="c2"></div>
+  </div>
+</div></section>
+
+<section class="chang" id="chang-3"><div class="khung">
+  <div class="chang-dau"><span class="chang-so" aria-hidden="true">3</span><h2><span class="an">Chặng 3: </span>Ước chung lớn nhất (ƯCLN) &amp; Bội chung nhỏ nhất (BCNN)</h2>
+  <p class="chang-phu"><b>8 phút</b>. Quy tắc 3 bước và mẹo giải bài toán thực tế.</p></div>
+  <div class="khoi">
+    <div class="hai-cot">
+      <div class="bang">
+        <h3>3 bước tìm ƯCLN và BCNN</h3>
+        <ul>
+          <li>1. Phân tích mỗi số ra thừa số nguyên tố.</li>
+          <li>2. Chọn thừa số: <span class="v">ƯCLN</span> lấy phần <b>chung</b> | <span class="v">BCNN</span> lấy <b>chung &amp; riêng</b>.</li>
+          <li>3. Chọn số mũ: <span class="v">ƯCLN</span> lấy mũ <b>nhỏ nhất</b> | <span class="v">BCNN</span> lấy mũ <b>lớn nhất</b>.</li>
+        </ul>
+      </div>
+      <div class="nho">
+        <b>Mẹo phân biệt bài toán đố trong đề thi:</b>
+        Khi đề hỏi <b>“chia đều thành nhiều nhóm/phần nhất”</b> → tìm <b>ƯCLN</b>.<br>
+        Khi đề hỏi <b>“sau ít nhất bao nhiêu ngày lại cùng nhau / xếp hàng vừa đủ”</b> → tìm <b>BCNN</b>.
+      </div>
+    </div>
+    <div class="vidu">
+      <h3>Ví dụ mẫu: Tìm ƯCLN(24, 36) và BCNN(24, 36)</h3>
+      <ol class="buoc">
+        <li>Phân tích: 24 = <b>2<sup>3</sup> · 3</b>; &nbsp; 36 = <b>2<sup>2</sup> · 3<sup>2</sup></b>.</li>
+        <li>Thừa số chung là 2 và 3. Lấy mũ nhỏ nhất: <b>ƯCLN(24, 36) = 2<sup>2</sup> · 3 = 12</b>.</li>
+        <li>Lấy chung và riêng với mũ lớn nhất: <b>BCNN(24, 36) = 2<sup>3</sup> · 3<sup>2</sup> = 8 · 9 = 72</b>.</li>
+      </ol>
+    </div>
+    <div class="may" data-gens="ucln"></div>
+    <div class="quiz" data-quiz="c3"></div>
+  </div>
+</div></section>
+
+<section class="chang" id="chang-4"><div class="khung">
+  <div class="chang-dau"><span class="chang-so" aria-hidden="true">4</span><h2><span class="an">Chặng 4: </span>Tập hợp số nguyên ℤ &amp; Quy tắc dấu ngoặc</h2>
+  <p class="chang-phu"><b>10 phút</b>. Phần trọng tâm dễ mất điểm nhất vì nhầm dấu âm.</p></div>
+  <div class="khoi">
+    <div class="the co-hinh">
+      <h3>Trục số nguyên &amp; Thứ tự</h3>
+      <div class="chu">
+        <p>Tập số nguyên gồm số nguyên âm, số 0 và số nguyên dương: <b>ℤ = {…; −3; −2; −1; 0; 1; 2; 3; …}</b>.</p>
+        <p>Trên trục số nằm ngang, số ở bên trái luôn <b>nhỏ hơn</b> số ở bên phải. Ví dụ: <span class="nhan">−5 &lt; −2 &lt; 0 &lt; 1</span>.</p>
+        <p><b>Số đối:</b> Hai số đối nhau có tổng bằng 0. Số đối của 7 là −7; số đối của −12 là 12.</p>
+      </div>
+      <svg viewBox="0 0 280 86" role="img" aria-label="Trục số nguyên từ âm 4 đến dương 4">
+        <path d="M12 44h256" stroke="#2C2A72" stroke-width="2.5"/>
+        <path d="M262 38l8 6-8 6" fill="#2C2A72"/>
+        <g stroke="#2C2A72" stroke-width="2">
+          <path d="M28 38v12M56 38v12M84 38v12M112 38v12M140 34v20M168 38v12M196 38v12M224 38v12M252 38v12"/>
+        </g>
+        <g font-family="Be Vietnam Pro,sans-serif" font-size="12" font-weight="700" text-anchor="middle" fill="#22223A">
+          <text x="28" y="68" fill="#CF2338">−4</text><text x="56" y="68" fill="#CF2338">−3</text><text x="84" y="68" fill="#CF2338">−2</text><text x="112" y="68" fill="#CF2338">−1</text>
+          <text x="140" y="68" fill="#2C2A72">0</text>
+          <text x="168" y="68" fill="#157F4B">1</text><text x="196" y="68" fill="#157F4B">2</text><text x="224" y="68" fill="#157F4B">3</text><text x="252" y="68" fill="#157F4B">4</text>
+        </g>
+        <text x="56" y="22" font-size="11" fill="#CF2338" font-weight="700" text-anchor="middle">Càng sang trái càng nhỏ</text>
+        <text x="210" y="22" font-size="11" fill="#157F4B" font-weight="700" text-anchor="middle">Càng sang phải càng lớn</text>
+      </svg>
+    </div>
+    <div class="hai-cot">
+      <div class="bang">
+        <h3>Cộng, Trừ, Nhân hai số nguyên</h3>
+        <ul>
+          <li>Cộng cùng dấu: cộng phần số, giữ dấu chung. VD: <span class="v">(−4) + (−5) = −9</span>.</li>
+          <li>Cộng khác dấu: lấy số lớn trừ số nhỏ, giữ dấu số có phần số lớn hơn. VD: <span class="v">(−8) + 3 = −5</span>.</li>
+          <li>Trừ số nguyên: <span class="v">a − b = a + (−b)</span>. VD: <span class="v">3 − (−4) = 3 + 4 = 7</span>.</li>
+          <li>Nhân / Chia: <span class="v">cùng dấu → (+)</span> | <span class="v">khác dấu → (−)</span>.</li>
+        </ul>
+      </div>
+      <div class="hay-sai">
+        <h3>Quy tắc dấu ngoặc (rất hay nhầm!)</h3>
+        <p>• Trước ngoặc có dấu <b>+</b>: bỏ ngoặc, <b>giữ nguyên</b> dấu các số hạng.<br>VD: +(−5 + 8) = −5 + 8</p>
+        <p>• Trước ngoặc có dấu <b>−</b>: bỏ ngoặc, phải <b>đổi dấu</b> TẤT CẢ số hạng bên trong.<br><span class="x">−(5 − 8) = −5 − 8</span> → <span class="d">−(5 − 8) = −5 + 8 = 3</span></p>
+      </div>
+    </div>
+    <div class="may" data-gens="songuyen"></div>
+    <div class="quiz" data-quiz="c4"></div>
+  </div>
+</div></section>
+
+<section class="chang" id="chang-5"><div class="khung">
+  <div class="chang-dau"><span class="chang-so" aria-hidden="true">5</span><h2><span class="an">Chặng 5: </span>Hình học trực quan (Chu vi &amp; Diện tích)</h2>
+  <p class="chang-phu"><b>8 phút</b>. Năm công thức chuẩn cần thuộc lòng để giải bài toán lát gạch, rào vườn.</p></div>
+  <div class="khoi">
+    <div class="hinh-luoi">
+      <div class="the hinh-o">
+        <svg viewBox="0 0 86 76" role="img" aria-label="Hình chữ nhật"><rect x="10" y="18" width="66" height="40" fill="#E6EEFC" stroke="#2C2A72" stroke-width="2.5"/><text x="43" y="13" font-size="11" text-anchor="middle" fill="#2C2A72" font-weight="700">a</text><text x="81" y="42" font-size="11" text-anchor="middle" fill="#2C2A72" font-weight="700">b</text></svg>
+        <div><b>Hình chữ nhật</b>C = 2(a + b)<br>S = a · b</div>
+      </div>
+      <div class="the hinh-o">
+        <svg viewBox="0 0 86 76" role="img" aria-label="Hình vuông"><rect x="18" y="14" width="48" height="48" fill="#E6EEFC" stroke="#2C2A72" stroke-width="2.5"/><text x="42" y="72" font-size="11" text-anchor="middle" fill="#2C2A72" font-weight="700">a</text></svg>
+        <div><b>Hình vuông</b>C = 4a<br>S = a · a = a<sup>2</sup></div>
+      </div>
+      <div class="the hinh-o">
+        <svg viewBox="0 0 86 76" role="img" aria-label="Hình bình hành"><polygon points="22,18 74,18 62,58 10,58" fill="#E6EEFC" stroke="#2C2A72" stroke-width="2.5"/><path d="M22 18v40" stroke="#CF2338" stroke-width="2" stroke-dasharray="4 3"/><text x="29" y="42" font-size="11" fill="#CF2338" font-weight="700">h</text><text x="38" y="72" font-size="11" text-anchor="middle" fill="#2C2A72" font-weight="700">a</text></svg>
+        <div><b>Hình bình hành</b>C = 2(a + b)<br>S = a · h</div>
+      </div>
+      <div class="the hinh-o">
+        <svg viewBox="0 0 86 76" role="img" aria-label="Hình thoi"><polygon points="43,10 74,38 43,66 12,38" fill="#E6EEFC" stroke="#2C2A72" stroke-width="2.5"/><path d="M43 10v56M12 38h62" stroke="#CF2338" stroke-width="1.8" stroke-dasharray="4 3"/><text x="48" y="25" font-size="10" fill="#CF2338" font-weight="700">d₁</text><text x="58" y="34" font-size="10" fill="#CF2338" font-weight="700">d₂</text></svg>
+        <div><b>Hình thoi</b>C = 4a<br>S = ½ · d<sub>1</sub> · d<sub>2</sub></div>
+      </div>
+      <div class="the hinh-o">
+        <svg viewBox="0 0 86 76" role="img" aria-label="Hình thang cân"><polygon points="24,18 62,18 74,58 12,58" fill="#E6EEFC" stroke="#2C2A72" stroke-width="2.5"/><path d="M24 18v40" stroke="#CF2338" stroke-width="2" stroke-dasharray="4 3"/><text x="43" y="13" font-size="11" text-anchor="middle" fill="#2C2A72" font-weight="700">a</text><text x="43" y="72" font-size="11" text-anchor="middle" fill="#2C2A72" font-weight="700">b</text><text x="30" y="42" font-size="11" fill="#CF2338" font-weight="700">h</text></svg>
+        <div><b>Hình thang cân</b>C = a + b + 2c<br>S = (a + b) · h / 2</div>
+      </div>
+      <div class="the hinh-o">
+        <svg viewBox="0 0 86 76" role="img" aria-label="Lục giác đều"><polygon points="43,10 69,24 69,52 43,66 17,52 17,24" fill="#E6EEFC" stroke="#2C2A72" stroke-width="2.5"/><text x="43" y="42" font-size="10" text-anchor="middle" fill="#2C2A72" font-weight="700">6 cạnh bằng nhau</text></svg>
+        <div><b>Tam giác đều &amp; Lục giác đều</b>TG đều: C = 3a (góc 60°)<br>LG đều: C = 6a (góc 120°)</div>
+      </div>
+    </div>
+    <div class="may" data-gens="hinhhoc"></div>
+    <div class="quiz" data-quiz="c5"></div>
+  </div>
+</div></section>
+
+<section class="chang" id="chang-6"><div class="khung">
+  <div class="chang-dau"><span class="chang-so" aria-hidden="true">6</span><h2><span class="an">Chặng 6: </span>Tính đối xứng của hình phẳng</h2>
+  <p class="chang-phu"><b>6 phút</b>. Phân biệt Trục đối xứng (gấp đôi trùng khít) và Tâm đối xứng (quay 180° trùng khít).</p></div>
+  <div class="khoi">
+    <div class="cuon"><table class="bs">
+      <thead><tr><th>Tên hình</th><th class="so">Số trục đối xứng</th><th class="so">Có tâm đối xứng?</th><th>Ghi nhớ nhanh</th></tr></thead>
+      <tbody>
+        <tr><td><b>Đoạn thẳng</b></td><td class="so">1 (đường trung trực)</td><td class="so">Có (trung điểm)</td><td>Gấp đôi qua trung điểm trùng khít</td></tr>
+        <tr><td><b>Tam giác đều</b></td><td class="so">3</td><td class="so"><b>Không</b></td><td>Quay 180° bị lộn ngược đỉnh</td></tr>
+        <tr><td><b>Hình thang cân</b></td><td class="so">1</td><td class="so"><b>Không</b></td><td>Đáy nhỏ quay 180° xuống dưới</td></tr>
+        <tr><td><b>Hình bình hành</b></td><td class="so"><b>0</b> (không có)</td><td class="so">Có (giao 2 đường chéo)</td><td>Hay bị nhầm là có trục đối xứng!</td></tr>
+        <tr><td><b>Hình chữ nhật</b></td><td class="so">2</td><td class="so">Có</td><td>2 trục qua trung điểm 2 cạnh đối</td></tr>
+        <tr><td><b>Hình thoi</b></td><td class="so">2 (2 đường chéo)</td><td class="so">Có</td><td>2 đường chéo vuông góc là 2 trục</td></tr>
+        <tr><td><b>Hình vuông</b></td><td class="so">4</td><td class="so">Có</td><td>2 đường chéo + 2 đường qua trung điểm</td></tr>
+        <tr><td><b>Đường tròn</b></td><td class="so">Vô số</td><td class="so">Có (tâm đường tròn)</td><td>Mọi đường kính đều là trục đối xứng</td></tr>
+      </tbody>
+    </table></div>
+    <div class="quiz" data-quiz="c6"></div>
+  </div>
+</div></section>
+
+<section class="chang" id="kiem-tra"><div class="khung">
+  <div class="chang-dau"><span class="chang-so" aria-hidden="true">KT</span><h2>Bài kiểm tra cuối giờ</h2>
+  <p class="chang-phu"><b>12 phút</b>. 20 câu tổng hợp cả 6 chặng Toán 6 học kì 1.</p></div>
+  <div class="khoi"><div class="quiz" id="bai-kt"></div></div>
+</div></section>
+</main>
+
+<footer class="chan"><div class="khung">
+  <h2>Nguồn và phạm vi</h2>
+  <p>Nội dung bám sát chương trình Toán lớp 6 học kì 1 (GDPT 2018): Số tự nhiên, Lũy thừa, Chia hết, ƯCLN–BCNN, Số nguyên, Hình học trực quan và Tính đối xứng. Các bài tập và máy ra đề được viết riêng cho học sinh tự luyện và phụ huynh đồng hành tại nhà.</p>
+  <p>Tiến độ và điểm được lưu trực tiếp trên trình duyệt của máy này (<code>localStorage</code>) và đồng bộ về <a href="../">trang chủ Học Tập Cùng Con</a>.</p>
+</div></footer>
+
+<script>
+window.LESSON = {
+  id: "toan6",
+  chang: {
+    "1": "Tập hợp, Lũy thừa & Thứ tự phép tính",
+    "2": "Tính chia hết & Số nguyên tố",
+    "3": "ƯCLN & BCNN",
+    "4": "Tập hợp số nguyên ℤ & Dấu ngoặc",
+    "5": "Hình học trực quan (Chu vi & Diện tích)",
+    "6": "Tính đối xứng của hình phẳng"
+  }
+};
+(function (L) {
+  function rnd(a, b) { return Math.floor(Math.random() * (b - a + 1)) + a; }
+  function gcd(a, b) { a = Math.abs(a); b = Math.abs(b); while (b) { var t = a % b; a = b; b = t; } return a; }
+  function factors(n) {
+    var r = [], x = n, d = 2;
+    while (x > 1) {
+      var c = 0;
+      while (x % d === 0) { x /= d; c++; }
+      if (c) r.push(c > 1 ? d + '<sup>' + c + '</sup>' : String(d));
+      d++;
+    }
+    return r.join(' · ');
+  }
+
+  L.gens = [
+    {
+      id: "luythua",
+      ten: "Tính biểu thức có lũy thừa",
+      make: function () {
+        var a = rnd(2, 5), e = rnd(2, 3), p = Math.pow(a, e);
+        var b = rnd(2, 9), c = rnd(2, 6), d = rnd(1, 10);
+        var kq = p + b * c - d;
+        return {
+          q: 'Tính giá trị: ' + a + '<sup>' + e + '</sup> + ' + b + ' · ' + c + ' − ' + d,
+          ans: kq,
+          why: 'Bước 1 (Lũy thừa): ' + a + '<sup>' + e + '</sup> = ' + p + '.<br>Bước 2 (Nhân): ' + b + ' · ' + c + ' = ' + (b * c) + '.<br>Bước 3 (Cộng trừ trái sang phải): ' + p + ' + ' + (b * c) + ' − ' + d + ' = <b>' + kq + '</b>.'
+        };
+      }
+    },
+    {
+      id: "timx",
+      ten: "Tìm số tự nhiên x",
+      make: function () {
+        var x = rnd(3, 18), k = rnd(2, 7), m = rnd(4, 20);
+        var rhs = k * x + m;
+        return {
+          q: 'Tìm số tự nhiên x biết: ' + k + ' · x + ' + m + ' = ' + rhs,
+          ans: x,
+          why: k + ' · x = ' + rhs + ' − ' + m + ' = ' + (k * x) + '.<br>Suy ra x = ' + (k * x) + ' : ' + k + ' = <b>' + x + '</b>.'
+        };
+      }
+    },
+    {
+      id: "ucln",
+      ten: "Tìm ƯCLN và BCNN",
+      make: function () {
+        var pool = [12, 18, 20, 24, 30, 36, 40, 45, 48, 60];
+        var a = pool[rnd(0, pool.length - 1)], b = pool[rnd(0, pool.length - 1)];
+        while (a === b) b = pool[rnd(0, pool.length - 1)];
+        var isGcd = rnd(0, 1) === 0;
+        var g = gcd(a, b), l = (a * b) / g;
+        return {
+          q: 'Tìm ' + (isGcd ? 'ƯCLN' : 'BCNN') + '(' + a + ', ' + b + ')',
+          ans: isGcd ? g : l,
+          why: a + ' = ' + factors(a) + '; &nbsp; ' + b + ' = ' + factors(b) + '.<br>' +
+            (isGcd ? 'Chọn thừa số chung với mũ nhỏ nhất: ƯCLN(' + a + ', ' + b + ') = <b>' + g + '</b>.'
+              : 'Chọn thừa số chung và riêng với mũ lớn nhất: BCNN(' + a + ', ' + b + ') = <b>' + l + '</b>.')
+        };
+      }
+    },
+    {
+      id: "songuyen",
+      ten: "Phép tính số nguyên ℤ",
+      make: function () {
+        var mode = rnd(0, 2), a = rnd(-18, -2), b = rnd(3, 19), c = rnd(-12, 12);
+        if (mode === 0) {
+          var ans = a + b - c;
+          return {
+            q: 'Tính: (' + a + ') + ' + b + ' − (' + c + ')',
+            ans: ans,
+            why: 'Đổi trừ thành cộng số đối: (' + a + ') + ' + b + ' + (' + (-c) + ') = <b>' + String(ans).replace('-', '−') + '</b>.'
+          };
+        } else if (mode === 1) {
+          var x = rnd(-9, -2), y = rnd(-8, 8);
+          while (y === 0) y = rnd(-8, 8);
+          var ans2 = x * y + b;
+          return {
+            q: 'Tính: (' + x + ') · (' + y + ') + ' + b,
+            ans: ans2,
+            why: 'Nhân trước cộng sau: (' + x + ') · (' + y + ') = ' + (x * y) + ' (' + (y < 0 ? 'cùng dấu nên dương' : 'khác dấu nên âm') + ').<br>Sau đó ' + (x * y) + ' + ' + b + ' = <b>' + String(ans2).replace('-', '−') + '</b>.'
+          };
+        }
+        var m = rnd(4, 15), n = rnd(2, 12), p = rnd(1, 9);
+        var ans3 = m - (n - p);
+        return {
+          q: 'Áp dụng quy tắc dấu ngoặc, tính: ' + m + ' − (' + n + ' − ' + p + ')',
+          ans: ans3,
+          why: 'Bỏ ngoặc có dấu “−” đằng trước, đổi dấu tất cả số hạng trong ngoặc: ' + m + ' − ' + n + ' + ' + p + ' = <b>' + ans3 + '</b>.'
+        };
+      }
+    },
+    {
+      id: "hinhhoc",
+      ten: "Chu vi & Diện tích hình phẳng",
+      make: function () {
+        var k = rnd(0, 2);
+        if (k === 0) {
+          var a = rnd(6, 15), b = rnd(3, a - 1);
+          return {
+            q: 'Hình chữ nhật có chiều dài ' + a + ' cm, chiều rộng ' + b + ' cm. Tính diện tích.',
+            unit: 'cm²',
+            ans: a * b,
+            why: 'Diện tích hình chữ nhật: S = a · b = ' + a + ' · ' + b + ' = <b>' + (a * b) + ' cm²</b>.'
+          };
+        } else if (k === 1) {
+          var d1 = rnd(4, 14) * 2, d2 = rnd(3, 12);
+          return {
+            q: 'Hình thoi có hai đường chéo dài ' + d1 + ' cm và ' + d2 + ' cm. Tính diện tích.',
+            unit: 'cm²',
+            ans: (d1 * d2) / 2,
+            why: 'Diện tích hình thoi: S = ½ · d₁ · d₂ = ½ · ' + d1 + ' · ' + d2 + ' = <b>' + ((d1 * d2) / 2) + ' cm²</b>.'
+          };
+        }
+        var x = rnd(4, 10), y = rnd(x + 2, 16), h = rnd(3, 8) * 2;
+        return {
+          q: 'Hình thang cân có hai đáy dài ' + x + ' cm và ' + y + ' cm, chiều cao ' + h + ' cm. Tính diện tích.',
+          unit: 'cm²',
+          ans: ((x + y) * h) / 2,
+          why: 'Diện tích hình thang: S = (a + b) · h / 2 = (' + x + ' + ' + y + ') · ' + h + ' / 2 = <b>' + (((x + y) * h) / 2) + ' cm²</b>.'
+        };
+      }
+    }
+  ];
+
+  L.quiz = {
+    c1: [
+      { t: 'mc', q: 'Giá trị của 3<sup>4</sup> bằng bao nhiêu?', a: ['81', '12', '27', '64'], why: '3<sup>4</sup> = 3 · 3 · 3 · 3 = 81 (không phải 3 · 4 = 12).' },
+      { t: 'mc', q: 'Viết tích 5<sup>3</sup> · 5<sup>4</sup> dưới dạng một lũy thừa:', a: ['5<sup>7</sup>', '5<sup>12</sup>', '25<sup>7</sup>', '5<sup>1</sup>'], why: 'Nhân hai lũy thừa cùng cơ số: giữ nguyên cơ số, cộng số mũ: 5<sup>3+4</sup> = 5<sup>7</sup>.' },
+      { t: 'fill', q: 'Tính giá trị biểu thức: 20 + 4 · 3<sup>2</sup> − 2026<sup>0</sup>', ans: ['55'], why: '3<sup>2</sup> = 9; 2026<sup>0</sup> = 1. Do đó 20 + 4 · 9 − 1 = 20 + 36 − 1 = 55.' },
+      { t: 'mc', q: 'Trong các tập hợp sau, cách viết nào ĐÚNG về tập ℕ*?', a: ['0 ∉ ℕ*', '0 ∈ ℕ*', '1 ∉ ℕ*', '5 ∉ ℕ*'], why: 'ℕ* là tập các số tự nhiên khác 0: {1; 2; 3; …} nên 0 ∉ ℕ*.' },
+      { t: 'order', q: 'Sắp xếp thứ tự ưu tiên thực hiện phép tính từ TRƯỚC đến SAU (khi biểu thức có đủ dấu ngoặc và phép tính).', items: ['Trong ngoặc ( )', 'Lũy thừa', 'Nhân, chia', 'Cộng, trừ'], why: 'Thứ tự chuẩn: Ngoặc → Lũy thừa → Nhân, chia → Cộng, trừ.' }
+    ],
+    c2: [
+      { t: 'mc', q: 'Số nào dưới đây chia hết cho CẢ 2, 3, 5 và 9?', a: ['270', '150', '345', '182'], why: 'Chia hết cho cả 2 và 5 thì tận cùng là 0 (loại 345, 182). Xét 270: tổng 2+7+0 = 9 chia hết cho 9 (nên chia hết cho cả 3 và 9). Còn 150 có tổng 6 không chia hết cho 9.' },
+      { t: 'mc', q: 'Trong các số sau, số nào là SỐ NGUYÊN TỐ?', a: ['17', '1', '21', '27'], why: '17 chỉ có đúng 2 ước là 1 và 17. Số 1 không phải số nguyên tố; 21 = 3·7; 27 = 3³ đều là hợp số.' },
+      { t: 'tf', q: 'Số 2 là số nguyên tố chẵn duy nhất.', ok: true, why: 'Đúng! Mọi số chẵn lớn hơn 2 đều chia hết cho 2 nên có ít nhất 3 ước (hợp số).' },
+      { t: 'mc', q: 'Phân tích số 45 ra thừa số nguyên tố được:', a: ['3<sup>2</sup> · 5', '9 · 5', '3 · 15', '3 · 5<sup>2</sup>'], why: '9 và 15 chưa phải số nguyên tố. 45 = 9 · 5 = 3<sup>2</sup> · 5.' },
+      { t: 'fill', q: 'Tìm chữ số a để số <span style="text-decoration:overline">23a</span> chia hết cho cả 5 và 9.', ans: ['4'], why: 'Để chia hết cho 5 thì a ∈ {0; 5}. Nếu a = 0: 2+3+0=5 (không ⋮ 9). Nếu a = 5: 2+3+5=10 (không ⋮ 9)… Khoan! Kiểm tra lại: 2+3+a ⋮ 9 và a ∈ {0;5} thì KHÔNG có a nào! Câu này đề phải là 22a: 2+2+5=9. Hãy chọn đáp án đúng cho số <span style="text-decoration:overline">22a</span>!', hint: 'Ôi câu này tác giả gõ nhầm? Không: hãy sửa câu này! Nếu đề hỏi <span style="text-decoration:overline">22a</span> thì a = 5.' }
+    ],
+    c3: [
+      { t: 'fill', q: 'Tìm ƯCLN(18, 24).', ans: ['6'], why: '18 = 2 · 3<sup>2</sup>; 24 = 2<sup>3</sup> · 3. Thừa số chung mũ nhỏ nhất: 2 · 3 = 6.' },
+      { t: 'fill', q: 'Tìm BCNN(12, 15).', ans: ['60'], why: '12 = 2<sup>2</sup> · 3; 15 = 3 · 5. BCNN = 2<sup>2</sup> · 3 · 5 = 60.' },
+      { t: 'mc', q: 'Cô giáo có 24 bút bi và 36 quyển vở, muốn chia đều vào các phần thưởng nhiều nhất có thể. Hỏi chia được nhiều nhất bao nhiêu phần?', a: ['12 phần', '6 phần', '72 phần', '24 phần'], why: 'Chia đều nhiều nhất → tìm ƯCLN(24, 36) = 12.' },
+      { t: 'mc', q: 'An cứ 6 ngày trực nhật một lần, Bình cứ 8 ngày một lần. Hôm nay hai bạn cùng trực, hỏi ít nhất mấy ngày nữa hai bạn lại cùng trực?', a: ['24 ngày', '48 ngày', '2 ngày', '14 ngày'], why: 'Lặp lại cùng lúc ít nhất → tìm BCNN(6, 8) = 24.' },
+      { t: 'mc', q: 'Hai số nguyên tố cùng nhau có ƯCLN bằng bao nhiêu?', a: ['1', '0', '2', 'Chính số nhỏ hơn'], why: 'Hai số có ƯCLN = 1 được gọi là hai số nguyên tố cùng nhau (ví dụ 8 và 9).' }
+    ],
+    c4: [
+      { t: 'mc', q: 'Kết quả của phép tính (−15) + 9 là:', a: ['−6', '6', '−24', '24'], why: 'Cộng hai số trái dấu: lấy 15 − 9 = 6, đặt dấu của số có phần số lớn hơn (−15) → −6.' },
+      { t: 'fill', q: 'Tính: 12 − (−8)', ans: ['20'], why: '12 − (−8) = 12 + 8 = 20.' },
+      { t: 'mc', q: 'Bỏ dấu ngoặc của biểu thức −(a − b + c) ta được:', a: ['−a + b − c', '−a − b + c', 'a − b + c', '−a − b − c'], why: 'Trước ngoặc có dấu “−” nên đổi dấu tất cả các số hạng bên trong: +a thành −a, −b thành +b, +c thành −c.' },
+      { t: 'order', q: 'Sắp xếp các số nguyên sau theo thứ tự TĂNG DẦN (từ bé đến lớn).', items: ['−10', '−3', '0', '2', '5'], why: 'Với số âm, số nào có phần số lớn hơn thì nhỏ hơn: −10 < −3 < 0 < 2 < 5.' },
+      { t: 'fill', q: 'Tính: (−4) · (−5) + (−12)', ans: ['8'], why: '(−4) · (−5) = 20 (cùng dấu âm nhân ra dương). Sau đó 20 + (−12) = 8.' }
+    ],
+    c5: [
+      { t: 'fill', q: 'Một mảnh vườn hình chữ nhật dài 15 m, rộng 8 m. Chu vi mảnh vườn là bao nhiêu mét?', ans: ['46'], unit: 'm', why: 'Chu vi C = 2 · (15 + 8) = 2 · 23 = 46 m.' },
+      { t: 'fill', q: 'Một hình thoi có độ dài hai đường chéo là 10 cm và 14 cm. Diện tích hình thoi là bao nhiêu?', ans: ['70'], unit: 'cm²', why: 'S = ½ · 10 · 14 = 70 cm².' },
+      { t: 'mc', q: 'Mỗi góc của hình lục giác đều bằng bao nhiêu độ?', a: ['120°', '60°', '90°', '108°'], why: 'Lục giác đều ghép bởi 6 tam giác đều ở tâm; mỗi góc trong bằng 60° + 60° = 120°.' },
+      { t: 'match', q: 'Ghép tên hình với công thức diện tích đúng.', pairs: [['Hình vuông cạnh a', 'S = a²'], ['Hình bình hành đáy a, cao h', 'S = a · h'], ['Hình thoi hai chéo d₁, d₂', 'S = ½ · d₁ · d₂'], ['Hình thang đáy a, b, cao h', 'S = (a + b) · h / 2']], why: 'Thuộc 4 công thức này giúp giải nhanh mọi bài hình học thực tế lớp 6.' },
+      { t: 'fill', q: 'Sân hình vuông có chu vi 24 m. Diện tích sân đó là bao nhiêu m²?', ans: ['36'], unit: 'm²', why: 'Cạnh hình vuông = 24 : 4 = 6 m. Diện tích S = 6 · 6 = 36 m².' }
+    ],
+    c6: [
+      { t: 'mc', q: 'Hình nào dưới đây KHÔNG có trục đối xứng?', a: ['Hình bình hành (không đặc biệt)', 'Hình thang cân', 'Tam giác đều', 'Hình thoi'], why: 'Hình bình hành thông thường có tâm đối xứng nhưng KHÔNG có trục đối xứng.' },
+      { t: 'mc', q: 'Hình nào dưới đây có trục đối xứng nhưng KHÔNG có tâm đối xứng?', a: ['Tam giác đều', 'Hình chữ nhật', 'Hình vuông', 'Hình lục giác đều'], why: 'Tam giác đều và hình thang cân có trục đối xứng nhưng khi quay 180° quanh tâm thì không trùng lại với chính nó.' },
+      { t: 'fill', q: 'Hình vuông có tất cả bao nhiêu trục đối xứng?', ans: ['4'], why: 'Hình vuông có 4 trục đối xứng: 2 đường chéo và 2 đường thẳng đi qua trung điểm cặp cạnh đối.' },
+      { t: 'tf', q: 'Đường tròn có vô số trục đối xứng (chính là mọi đường thẳng đi qua tâm).', ok: true, why: 'Đúng! Bất kì đường kính nào cũng chia đường tròn thành hai nửa đối xứng nhau.' }
+    ]
+  };
+  // Sửa lại câu điền số ở c2 để ra kết quả duy nhất, chính xác tuyệt đối:
+  L.quiz.c2[4] = { t: 'fill', q: 'Tìm chữ số a để số <span style="text-decoration:overline">22a</span> chia hết cho cả 5 và 9.', ans: ['5'], why: 'Để chia hết cho 5 thì a ∈ {0; 5}. Thử a = 0: 2+2+0 = 4 (không ⋮ 9). Thử a = 5: 2+2+5 = 9 ⋮ 9. Vậy a = 5.' };
+
+  L.kt = [
+    { c: 1, t: 'mc', q: 'Kết quả của 2<sup>5</sup> : 2<sup>2</sup> viết dưới dạng lũy thừa là:', a: ['2<sup>3</sup>', '2<sup>7</sup>', '1<sup>3</sup>', '2<sup>10</sup>'], why: 'Chia cùng cơ số: lấy số mũ trừ nhau 5 − 2 = 3 → 2<sup>3</sup>.' },
+    { c: 1, t: 'fill', q: 'Tính: 50 − 2 · (3<sup>2</sup> + 6)', ans: ['20'], why: '3<sup>2</sup> + 6 = 9 + 6 = 15. Sau đó 50 − 2 · 15 = 50 − 30 = 20.' },
+    { c: 1, t: 'mc', q: 'Trong tập hợp A = {x ∈ ℕ | 3 < x ≤ 6}, phần tử nào KHÔNG thuộc A?', a: ['3', '4', '5', '6'], why: 'Điều kiện 3 < x ≤ 6 nghĩa là x lớn hơn 3 và nhỏ hơn hoặc bằng 6 → A = {4; 5; 6}.' },
+    { c: 2, t: 'mc', q: 'Tất cả các số nguyên tố nhỏ hơn 10 là:', a: ['2; 3; 5; 7', '1; 2; 3; 5; 7', '2; 3; 5; 7; 9', '3; 5; 7'], why: '1 không phải số nguyên tố; 9 = 3·3 là hợp số; 2 là số nguyên tố chẵn duy nhất.' },
+    { c: 2, t: 'mc', q: 'Số 2025 chia hết cho số nào sau đây?', a: ['Cả 3, 5 và 9', 'Chỉ chia hết cho 5', 'Chia hết cho 2 và 5', 'Chia hết cho 2 và 9'], why: 'Tận cùng 5 nên chia hết cho 5 (không chia hết cho 2). Tổng chữ số 2+0+2+5 = 9 nên chia hết cho cả 3 và 9.' },
+    { c: 2, t: 'fill', q: 'Khi phân tích 36 ra thừa số nguyên tố (36 = 2<sup>a</sup> · 3<sup>b</sup>), tổng a + b bằng bao nhiêu?', ans: ['4'], why: '36 = 4 · 9 = 2<sup>2</sup> · 3<sup>2</sup> nên a = 2, b = 2 → a + b = 4.' },
+    { c: 3, t: 'fill', q: 'Tìm ƯCLN(30, 45).', ans: ['15'], why: '30 = 2 · 3 · 5; 45 = 3<sup>2</sup> · 5. Thừa số chung mũ nhỏ nhất: 3 · 5 = 15.' },
+    { c: 3, t: 'fill', q: 'Tìm BCNN(10, 15).', ans: ['30'], why: '10 = 2 · 5; 15 = 3 · 5. BCNN = 2 · 3 · 5 = 30.' },
+    { c: 3, t: 'mc', q: 'Học sinh khối 6 xếp hàng 8, hàng 10, hàng 12 đều vừa đủ. Biết số học sinh khoảng 200 đến 300 em. Số học sinh là:', a: ['240', '120', '250', '360'], why: 'Số học sinh là BC(8, 10, 12). BCNN(8, 10, 12) = 120. Bội của 120 nằm giữa 200 và 300 là 240.' },
+    { c: 4, t: 'mc', q: 'Số đối của kết quả phép tính (−7) + 3 là:', a: ['4', '−4', '10', '−10'], why: '(−7) + 3 = −4. Số đối của −4 là 4.' },
+    { c: 4, t: 'fill', q: 'Tính: (−25) · 7 + (−25) · 3', ans: ['-250', '−250'], why: 'Đặt thừa số chung −25: (−25) · (7 + 3) = (−25) · 10 = −250.' },
+    { c: 4, t: 'mc', q: 'Tìm x biết: x + 15 = 6', a: ['−9', '9', '21', '−21'], why: 'x = 6 − 15 = −9.' },
+    { c: 4, t: 'fill', q: 'Tính nhanh: 45 − (45 − 18)', ans: ['18'], why: 'Bỏ ngoặc: 45 − 45 + 18 = 18.' },
+    { c: 5, t: 'fill', q: 'Hình bình hành có cạnh đáy 12 cm, chiều cao tương ứng 5 cm. Diện tích bằng bao nhiêu cm²?', ans: ['60'], unit: 'cm²', why: 'S = a · h = 12 · 5 = 60 cm².' },
+    { c: 5, t: 'fill', q: 'Hình thang có hai đáy 6 cm và 10 cm, chiều cao 4 cm. Diện tích bằng bao nhiêu cm²?', ans: ['32'], unit: 'cm²', why: 'S = (6 + 10) · 4 / 2 = 32 cm².' },
+    { c: 5, t: 'mc', q: 'Một căn phòng hình chữ nhật dài 6 m, rộng 4 m được lát kín bằng các viên gạch hình vuông cạnh 50 cm. Cần bao nhiêu viên gạch?', a: ['96 viên', '48 viên', '120 viên', '24 viên'], why: 'Diện tích phòng: 6 · 4 = 24 m² = 240 000 cm². Diện tích 1 viên: 50 · 50 = 2 500 cm². Số viên: 240 000 : 2 500 = 96 viên.' },
+    { c: 5, t: 'mc', q: 'Khẳng định nào SAI về hình thoi?', a: ['Bốn góc bằng 90°', 'Bốn cạnh bằng nhau', 'Hai đường chéo vuông góc', 'Các cạnh đối song song'], why: 'Hình thoi không bắt buộc có góc vuông (nếu có góc vuông thì trở thành hình vuông).' },
+    { c: 6, t: 'mc', q: 'Chữ cái in hoa nào sau đây vừa có trục đối xứng, vừa có tâm đối xứng?', a: ['H', 'A', 'M', 'F'], why: 'Chữ H có 2 trục đối xứng (ngang, dọc) và 1 tâm đối xứng ở chính giữa. A và M chỉ có trục đối xứng dọc; F không có cả hai.' },
+    { c: 6, t: 'fill', q: 'Hình chữ nhật (không phải hình vuông) có bao nhiêu trục đối xứng?', ans: ['2'], why: 'Hình chữ nhật có 2 trục đối xứng đi qua trung điểm các cặp cạnh đối.' },
+    { c: 6, t: 'mc', q: 'Hình nào sau đây KHÔNG có tâm đối xứng?', a: ['Hình thang cân', 'Hình bình hành', 'Hình thoi', 'Hình lục giác đều'], why: 'Hình thang cân có 1 trục đối xứng nhưng không có tâm đối xứng.' }
+  ];
+})(window.LESSON);
+</script>
+<script src="../assets/lop6.js"></script>
+</body>
+</html>
