@@ -1,19 +1,22 @@
-# Học Tập Cùng Con (`hoctapcungcon.github.io`)
+# Ôn tập cả năm theo bộ sách Kết nối tri thức với cuộc sống
 
-Bộ ôn tập tương tác song ngữ Việt – Anh **cả năm từ Lớp 1 đến Lớp 12** theo bộ sách *Kết nối tri thức với cuộc sống* (và *Global Success*), miễn phí, không quảng cáo, không cần tài khoản.
+Trang ôn tập song ngữ Việt – Anh, tự soạn, miễn phí, không quảng cáo. Đây không phải sản phẩm của Nhà xuất bản Giáo dục Việt Nam và không thay cho sách giáo khoa.
 
-> Đây là tài liệu tự soạn, không phải sản phẩm của Nhà xuất bản Giáo dục Việt Nam và không thay cho sách giáo khoa.
+## Đăng lên GitHub Pages
 
-## Cấu trúc trang web (112 trang)
+1. Đăng nhập github.com, tạo kho mới (New repository), để chế độ Public. Đặt tên kho là `tên-tài-khoản.github.io`.
+2. Trong kho, chọn **Add file > Upload files**. Kéo `index.html` vào trước, rồi bấm **Commit changes**.
+3. Làm lại bước 2 với từng thư mục `lop1`, `lop2` … `lop12`. Kéo cả thư mục, mỗi lần một thư mục, chờ tải xong mới bấm **Commit changes**.
+4. Vào **Settings > Pages**, phần Source chọn **Deploy from a branch**, nhánh **main**, thư mục **/ (root)**, rồi bấm **Save**.
+5. Chờ vài phút rồi mở `https://tên-tài-khoản.github.io`.
 
-- `/` (`index.html`): Trang chọn lớp (**Tiểu học Lớp 1–5**, **THCS Lớp 6–9**, **THPT Lớp 10–12**) kèm theo dõi tiến độ học tiếp.
-- **Tiểu học (Lớp 1 – Lớp 5)**: `/lop1/` · `/lop2/` · `/lop3/` · `/lop4/` · `/lop5/` (5 trang tổng quan + 34 môn cả năm).
-- **THCS (Lớp 6 – Lớp 9)**: `/lop6/` · `/lop7/` · `/lop8/` · `/lop9/` (4 trang tổng quan + 32 môn cả năm, 8 môn/lớp, kèm lộ trình 14 ngày).
-- **THPT (Lớp 10 – Lớp 12)**: `/lop10/` · `/lop11/` · `/lop12/` (3 trang tổng quan + 33 môn cả năm, 11 môn/lớp, kèm lộ trình 14 ngày).
+Giữ nguyên tên file và tên thư mục, vì các trang liên kết với nhau theo tên.
 
-## Điều hướng & chuyển hướng
+## Cần biết
 
-- Trang chủ có thanh vào nhanh trực tiếp **Lớp 1 → Lớp 12**.
-- Mỗi trang tổng quan lớp có thanh chuyển nhanh giữa cả 12 lớp.
-- Mỗi trang môn học có thanh menu chuyển nhanh về **Tất cả các lớp**, **Trang chủ lớp** và các môn cùng lớp (riêng Lớp 6–12 có thêm menu trong cột lộ trình bên trái và link **Lộ trình 14 ngày**).
-- Các đường dẫn Lớp 6 cũ ở thư mục gốc (`/*6_Full.html`, `/*6_HK1.html`, `/Lop6_*_Mo_dau.html`) tự động chuyển hướng sang `/lop6/`.
+- Tiến độ học lưu trên trình duyệt của từng người. Người khác không xem được. Đổi máy hoặc xoá dữ liệu trình duyệt thì tiến độ không theo được.
+- Điểm bài tự luận là điểm máy gợi ý.
+- Nhiều ảnh có giấy phép phi thương mại: giữ nguyên phần ghi nguồn ảnh, không bán lại, không gắn quảng cáo.
+- Đã đăng lớp 6–12 từ trước thì chỉ cần tải thêm `lop1` … `lop5` và `index.html` mới lên cùng kho.
+- Trang Tiếng Việt lớp 1–5 nặng 42–61 MB vì chứa sẵn cả hai giọng đọc trong một tệp. GitHub chỉ nhận tệp tới 25 MB khi tải qua trình duyệt, nên tải thư mục `lop1` … `lop5` lên bằng GitHub Desktop (giới hạn 100 MB mỗi tệp).
+- Giọng tiếng Việt lớp 1–5: mô hình mở Kokoro-Vietnamese (contextboxai), giấy phép Apache 2.0. Tác giả không nêu giọng mẫu lấy từ ai.
