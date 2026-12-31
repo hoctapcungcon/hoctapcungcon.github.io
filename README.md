@@ -4,11 +4,16 @@ Trang ôn tập song ngữ Việt – Anh, tự soạn, miễn phí, không qu�
 
 ## Đăng lên GitHub Pages
 
-1. Đăng nhập github.com, tạo kho mới (New repository), để chế độ Public. Đặt tên kho là `tên-tài-khoản.github.io`.
-2. Trong kho, chọn **Add file > Upload files**. Kéo `index.html` vào trước, rồi bấm **Commit changes**.
-3. Làm lại bước 2 với từng thư mục `lop1`, `lop2` … `lop12`. Kéo cả thư mục, mỗi lần một thư mục, chờ tải xong mới bấm **Commit changes**.
-4. Vào **Settings > Pages**, phần Source chọn **Deploy from a branch**, nhánh **main**, thư mục **/ (root)**, rồi bấm **Save**.
-5. Chờ vài phút rồi mở `https://tên-tài-khoản.github.io`.
+Trình duyệt chỉ nhận tệp tới 25 MB, trong khi 6 trang Tiếng Việt lớp 1–5 nặng 39–55 MB. Vì vậy dùng ứng dụng GitHub Desktop cho cả bộ.
+
+1. Cài GitHub Desktop từ desktop.github.com, đăng nhập tài khoản GitHub.
+2. Đã có kho: **File > Clone repository**, chọn kho đó. Chưa có kho: **File > New repository**, đặt tên `tên-tài-khoản.github.io`, rồi **Publish repository** và bỏ chọn **Keep this code private**.
+3. Bấm **Repository > Show in Explorer**. Chép vào thư mục vừa mở: `.nojekyll`, `index.html`, `README.md` và 12 thư mục `lop1` … `lop12`. Chọn **Replace** khi được hỏi.
+4. Quay lại GitHub Desktop, ghi vài chữ ở ô Summary, bấm **Commit to main**, rồi **Push origin** và chờ tải xong.
+5. Trên github.com, mở kho, vào **Settings > Pages**: Source chọn **Deploy from a branch**, nhánh **main**, thư mục **/ (root)**, bấm **Save**.
+6. Chờ khoảng 10 phút rồi mở `https://tên-tài-khoản.github.io`.
+
+GitHub Pages giới hạn trang đăng 1 GB.
 
 Giữ nguyên tên file và tên thư mục, vì các trang liên kết với nhau theo tên.
 
@@ -17,6 +22,8 @@ Giữ nguyên tên file và tên thư mục, vì các trang liên kết với nh
 - Tiến độ học lưu trên trình duyệt của từng người. Người khác không xem được. Đổi máy hoặc xoá dữ liệu trình duyệt thì tiến độ không theo được.
 - Điểm bài tự luận là điểm máy gợi ý.
 - Nhiều ảnh có giấy phép phi thương mại: giữ nguyên phần ghi nguồn ảnh, không bán lại, không gắn quảng cáo.
-- Đã đăng lớp 6–12 từ trước thì chỉ cần tải thêm `lop1` … `lop5` và `index.html` mới lên cùng kho.
-- Trang Tiếng Việt lớp 1–5 nặng 42–61 MB vì chứa sẵn cả hai giọng đọc trong một tệp. GitHub chỉ nhận tệp tới 25 MB khi tải qua trình duyệt, nên tải thư mục `lop1` … `lop5` lên bằng GitHub Desktop (giới hạn 100 MB mỗi tệp).
-- Giọng tiếng Việt lớp 1–5: mô hình mở Kokoro-Vietnamese (contextboxai), giấy phép Apache 2.0. Tác giả không nêu giọng mẫu lấy từ ai.
+- Thanh chuyển môn đã có sẵn trong từng trang lớp 6–12 (Tất cả lớp, Lớp, Lộ trình 14 ngày và các môn). Khi đăng, chép nguyên file; không chèn thêm menu nào khác.
+- Khi cập nhật, tải đè cả `index.html`, `README.md` và 12 thư mục `lop1` … `lop12`.
+- Trang Tiếng Việt lớp 1–5 nặng 39–55 MB vì chứa sẵn cả hai giọng đọc trong một tệp.
+- Giọng tiếng Việt (lớp 1–5 và lời clip lớp 6–12): mô hình mở Kokoro-Vietnamese (contextboxai), giấy phép Apache 2.0. Tác giả không nêu giọng mẫu lấy từ ai. Giọng tiếng Anh: Kokoro-82M, giọng Heart, giấy phép Apache 2.0.
+- Nút Nghe trên thẻ học lớp 6–12 dùng giọng đọc của máy người xem. Máy không có giọng tiếng Việt thì trang báo và không đọc, để khỏi đọc sai. Trình duyệt Microsoft Edge có sẵn giọng Việt.
